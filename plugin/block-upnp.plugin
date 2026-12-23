@@ -1,0 +1,11 @@
+#!name=拦截UPnP
+#!desc=拦截本机发出的 UPnP/SSDP 发现与 NAT-PMP 端口映射请求。注意：仅对经过 Loon 隧道的流量有效，iOS 本地组播流量可能绕过隧道；其他设备的 UPnP 管不到，彻底关闭请在路由器上关 UPnP。
+#!author=肉包
+
+[Rule]
+# SSDP 组播发现（UPnP 设备发现）
+IP-CIDR,239.255.255.250/32,REJECT,no-resolve
+# SSDP 单播/组播 UDP 1900 端口
+AND,((PROTOCOL,UDP),(DEST-PORT,1900)),REJECT
+# NAT-PMP 端口映射 UDP 5351
+AND,((PROTOCOL,UDP),(DEST-PORT,5351)),REJECT

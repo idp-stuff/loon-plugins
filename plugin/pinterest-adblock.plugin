@@ -1,0 +1,11 @@
+#!name=Pinterest 去广告
+#!desc=网络层剔除 Pinterest 赞助/Promoted 广告 Pin（移植自 Greasyfork 608943，作者 BExhei）。需开启 MitM 并信任证书，DOM 兜底和角标统计在 Loon 里无法实现，已去掉。
+#!author=肉包（移植）
+#!system=iOS,iPadOS
+#!tag=Pinterest,去广告
+
+[Script]
+http-response ^https://([a-z0-9-]+\.)*pinterest\.[a-z.]{2,10}/(resource/|api/|graphql|_ngjs/resource/|v3/) script-path=https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/script/pinterest-adblock.js, requires-body=true, timeout=10, tag=Pinterest去广告
+
+[Mitm]
+hostname = *.pinterest.com, pinterest.com, *.pinterest.co.uk, *.pinterest.ca, *.pinterest.com.au, *.pinterest.com.mx, *.pinterest.com.br, *.pinterest.de, *.pinterest.fr, *.pinterest.es, *.pinterest.it, *.pinterest.co.jp, *.pinterest.co.kr, *.pinterest.com.hk, *.pinterest.com.tw, *.pinterest.nz, *.pinterest.se, *.pinterest.dk, *.pinterest.at, *.pinterest.ch, *.pinterest.pt, *.pinterest.nl, *.pinterest.ph, *.pinterest.id
