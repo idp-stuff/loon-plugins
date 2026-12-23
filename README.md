@@ -13,9 +13,6 @@
 | 插件 | 说明 | 导入链接 |
 |---|---|---|
 | Pinterest 去广告 | 网络层剔除赞助/Promoted 广告 Pin，需开启 MitM 并信任证书。移植自 Greasyfork 608943（作者 BExhei，MIT） | [pinterest-adblock.plugin](https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/plugin/pinterest-adblock.plugin) |
-| 拦截 UPnP | 拦截本机 SSDP 发现与 NAT-PMP 端口映射请求（仅限经过 Loon 隧道的流量） | [block-upnp.plugin](https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/plugin/block-upnp.plugin) |
-| 抖音直连 | 抖音及字节系域名直连并绕过 TUN | [douyin-direct.plugin](https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/plugin/douyin-direct.plugin) |
-| iOS 屏蔽系统更新 | 只 REJECT mesu/gdmf 两个更新检查域名，最小拦截、不误伤 | [ios-block-ota.plugin](https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/plugin/ios-block-ota.plugin) |
 
 ## 规则集
 
