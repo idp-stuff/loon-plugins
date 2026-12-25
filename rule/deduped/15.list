@@ -1,6 +1,0 @@
-# NAME: Tailscale
-# Deduped from original subscription, 3 -> 2 rules
-# No policy in file; assign policy when subscribing in Loon
-
-DOMAIN-SUFFIX,tailscale.com
-DOMAIN-SUFFIX,tailscale.io
