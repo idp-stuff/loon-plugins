@@ -1,7 +1,0 @@
-# NAME: 4chan
-# Deduped from original subscription, 3 -> 3 rules
-# No policy in file; assign policy when subscribing in Loon
-
-DOMAIN-SUFFIX,4cdn.org
-DOMAIN-SUFFIX,4chan.org
-DOMAIN-SUFFIX,4channel.org
