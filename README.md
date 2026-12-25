@@ -18,8 +18,6 @@
 
 | 规则集 | 说明 | 链接 |
 |---|---|---|
-| 穿越火线：枪战王者 | cfm.qq.com / cf.qq.com 及 cfm 关键字 | [crossfire-mobile.list](https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/rule/crossfire-mobile.list) |
-| 12367 | nia.gov.cn 及 12367 关键字 | [12367.list](https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/rule/12367.list) |
 | Wiki | Wikimedia + WikiCN + TranslateWiki + WikiDot + WikiHow 合并，40 条 | [wiki.list](https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/rule/wiki.list) |
 
 ## 使用
