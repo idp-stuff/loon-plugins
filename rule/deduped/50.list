@@ -1,6 +1,0 @@
-# NAME: 12367
-# Deduped from original subscription, 2 -> 2 rules
-# No policy in file; assign policy when subscribing in Loon
-
-DOMAIN-SUFFIX,nia.gov.cn
-DOMAIN-KEYWORD,12367
