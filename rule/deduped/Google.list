@@ -1,9 +1,8 @@
 # NAME: Google
-# Deduped from original subscription, 1244 -> 1113 rules
+# Deduped from original subscription, 1244 -> 1103 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,2mdn.net
-DOMAIN,adservice.google.com
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
@@ -39,7 +38,6 @@ DOMAIN,clientservices.googleapis.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,connectivitycheck.gstatic.com
-DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN,csi.gstatic.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,dg-meta.video.google.com
@@ -54,9 +52,7 @@ DOMAIN,firebaseapptesters.googleapis.com
 DOMAIN,firebasedynamiclinks-ipv4.googleapis.com
 DOMAIN,firebasedynamiclinks-ipv6.googleapis.com
 DOMAIN,firebasedynamiclinks.googleapis.com
-DOMAIN,firebaseinappmessaging.googleapis.com
 DOMAIN,firebaseinstallations.googleapis.com
-DOMAIN,firebaselogging-pa.googleapis.com
 DOMAIN,firebaselogging.googleapis.com
 DOMAIN,firebaseperusertopics-pa.googleapis.com
 DOMAIN,firebaseremoteconfig.googleapis.com
@@ -70,10 +66,7 @@ DOMAIN,g3.gstatic.com
 DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,google-analytics-cn.com
-DOMAIN,google-analytics.com
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
-DOMAIN,googleadservices-cn.com
-DOMAIN,googleadservices.com
 DOMAIN,googleanalytics.com
 DOMAIN,googleapis-cn.com
 DOMAIN,googleapps-cn.com
@@ -84,7 +77,6 @@ DOMAIN,googlesyndication-cn.com
 DOMAIN,googlesyndication.com
 DOMAIN,googletagmanager-cn.com
 DOMAIN,googletagmanager.com
-DOMAIN,googletagservices-cn.com
 DOMAIN,googletagservices.com
 DOMAIN,googletraveladservices-cn.com
 DOMAIN,googletraveladservices.com
@@ -429,7 +421,6 @@ DOMAIN-SUFFIX,doubleclick-net.com
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.ne.jp
-DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,doubleclick1.xyz
 DOMAIN-SUFFIX,doubleclick2.xyz
 DOMAIN-SUFFIX,doubleclick3.xyz
@@ -468,7 +459,6 @@ DOMAIN-SUFFIX,froogle.com
 DOMAIN-SUFFIX,fuchsia.dev
 DOMAIN-SUFFIX,g-tun.com
 DOMAIN-SUFFIX,g.ai
-DOMAIN-SUFFIX,g.cn
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,g.dev
 DOMAIN-SUFFIX,g.page

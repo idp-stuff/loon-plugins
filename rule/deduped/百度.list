@@ -1,5 +1,5 @@
 # NAME: 百度
-# Deduped from original subscription, 341 -> 79 rules
+# Deduped from original subscription, 341 -> 78 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN-SUFFIX,911dns.cn
@@ -47,7 +47,6 @@ DOMAIN-SUFFIX,hongmeiti.cn
 DOMAIN-SUFFIX,hongmeiti.com.cn
 DOMAIN-SUFFIX,jingling.cn
 DOMAIN-SUFFIX,jomocdn.cn
-DOMAIN-SUFFIX,jomodns.cn
 DOMAIN-SUFFIX,jpaas.cn
 DOMAIN-SUFFIX,kanduoduo.com.cn
 DOMAIN-SUFFIX,miaowu.baidu.com

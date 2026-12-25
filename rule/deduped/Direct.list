@@ -1,5 +1,5 @@
 # NAME: Direct
-# Deduped from original subscription, 296 -> 201 rules
+# Deduped from original subscription, 296 -> 199 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,analytics.95516.com
@@ -8,7 +8,6 @@ DOMAIN,aterm.me
 DOMAIN,bdtj.tagtic.cn
 DOMAIN,captive.apple.com
 DOMAIN,console.gl-inet.com
-DOMAIN,errlog.umeng.com
 DOMAIN,fairplay.l.qq.com
 DOMAIN,hotspot.cslwifi.com
 DOMAIN,injections.adguard.org
@@ -26,7 +25,6 @@ DOMAIN,res.cdn.office.net
 DOMAIN,rewards.hypixel.net
 DOMAIN,router.asus.com
 DOMAIN,setmeup.arubanetworks.com
-DOMAIN,tracking.miui.com
 DOMAIN,vd.l.qq.com
 DOMAIN-SUFFIX,10.in-addr.arpa
 DOMAIN-SUFFIX,16.172.in-addr.arpa

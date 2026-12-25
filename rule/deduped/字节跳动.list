@@ -1,9 +1,7 @@
 # NAME: 字节跳动
-# Deduped from original subscription, 1069 -> 293 rules
+# Deduped from original subscription, 1069 -> 289 rules
 # No policy in file; assign policy when subscribing in Loon
 
-DOMAIN,ads3-normal.zijieapi.com
-DOMAIN,ads5-normal.zijieapi.com
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,log3-applog-hl.fqnovel.com
 DOMAIN,log3-applog.fqnovel.com
@@ -50,13 +48,11 @@ DOMAIN-SUFFIX,byteactivity16.com
 DOMAIN-SUFFIX,byteapk.cn
 DOMAIN-SUFFIX,bytecdn.cn
 DOMAIN-SUFFIX,bytedance.cn
-DOMAIN-SUFFIX,byteglb.com
 DOMAIN-SUFFIX,bytegqpo.net
 DOMAIN-SUFFIX,bytehouse.cn
 DOMAIN-SUFFIX,byteinspire.cn
 DOMAIN-SUFFIX,bytelb.com
 DOMAIN-SUFFIX,bytelove.cn
-DOMAIN-SUFFIX,byteoversea.net
 DOMAIN-SUFFIX,byteplus-api-test.com.cn
 DOMAIN-SUFFIX,byteplus-api.com.cn
 DOMAIN-SUFFIX,byteplusapi-test.com

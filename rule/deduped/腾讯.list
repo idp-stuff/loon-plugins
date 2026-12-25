@@ -1,5 +1,5 @@
 # NAME: 腾讯
-# Deduped from original subscription, 2781 -> 876 rules
+# Deduped from original subscription, 2781 -> 875 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,wetv.qq.com
@@ -227,7 +227,6 @@ DOMAIN-SUFFIX,gaqcloud.cn
 DOMAIN-SUFFIX,gaqcloud.com.cn
 DOMAIN-SUFFIX,gaqcloudbackup.cn
 DOMAIN-SUFFIX,gaqcloudbackup.com.cn
-DOMAIN-SUFFIX,gdtimg.com
 DOMAIN-SUFFIX,ger.file.myqcloud.com
 DOMAIN-SUFFIX,gitdrone.cn
 DOMAIN-SUFFIX,globaltenpay.cn

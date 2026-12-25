@@ -1,5 +1,5 @@
 # NAME: 海外云服务
-# Deduped from original subscription, 2814 -> 2808 rules
+# Deduped from original subscription, 2814 -> 2807 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN-SUFFIX,1fhjlv1.oloadcdn.net
@@ -31,7 +31,6 @@ DOMAIN-SUFFIX,gounlimited.to
 DOMAIN-SUFFIX,imgix.com
 DOMAIN-SUFFIX,imgix.net
 DOMAIN-SUFFIX,jsdelivr.com
-DOMAIN-SUFFIX,jsdelivr.net
 DOMAIN-SUFFIX,limelight.com
 DOMAIN-SUFFIX,lldns.net
 DOMAIN-SUFFIX,llnw-trials.com

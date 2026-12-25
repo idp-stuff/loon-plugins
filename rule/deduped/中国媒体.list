@@ -1,5 +1,5 @@
 # NAME: 中国媒体
-# Deduped from original subscription, 361 -> 167 rules
+# Deduped from original subscription, 361 -> 166 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
@@ -58,7 +58,6 @@ DOMAIN,apiintl.biliapi.net
 DOMAIN,dldir1.qq.com
 DOMAIN,iacc.qq.com
 DOMAIN,ins-eeww7kom.ias.tencent-cloud.net
-DOMAIN,ios.video.mpush.qq.com
 DOMAIN,rdelivery.qq.com
 DOMAIN,ts.qq.com
 DOMAIN,upos-hz-mirrorakam.akamaized.net

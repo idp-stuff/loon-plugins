@@ -1,9 +1,8 @@
 # NAME: Spotify
-# Deduped from original subscription, 40 -> 18 rules
+# Deduped from original subscription, 40 -> 17 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,adeventtracker.spotify.com
-DOMAIN,adstudio-assets.scdn.co
 DOMAIN,audio4-ak-spotify-com.akamaized.net
 DOMAIN,bloodhound.spotify.com
 DOMAIN,cdn-spotify-experiments.conductrics.com

@@ -1,5 +1,5 @@
 # NAME: Apple
-# Deduped from original subscription, 1957 -> 1952 rules
+# Deduped from original subscription, 1957 -> 1945 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,a1.mzstatic.com
@@ -101,8 +101,6 @@ DOMAIN,entitlements-edge.itunes.apple.com
 DOMAIN,experiments.apple.com
 DOMAIN,fides-pol.apple.com
 DOMAIN,fpinit.itunes.apple.com
-DOMAIN,gs-loc-cn.apple.com
-DOMAIN,gs-loc.apple.com
 DOMAIN,gsp10-ssl-cn.ls.apple.com
 DOMAIN,gsp11-cn.ls.apple.com
 DOMAIN,gsp12-cn.ls.apple.com
@@ -112,16 +110,11 @@ DOMAIN,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
 DOMAIN,gsp5-cn.ls.apple.com
 DOMAIN,gsp85-cn-ssl.ls.apple.com
 DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN,gspe11-2-cn-ssl.ls.apple.com
-DOMAIN,gspe12-cn-ssl.ls.apple.com
 DOMAIN,gspe19-2-cn-ssl.ls-apple.com.akadns.net
-DOMAIN,gspe19-2-cn-ssl.ls.apple.com
-DOMAIN,gspe19-cn-ssl.ls.apple.com
 DOMAIN,gspe19-cn.ls-apple.com.akadns.net
 DOMAIN,gspe19-cn.ls.apple.com
 DOMAIN,gspe21-ssl.ls.apple.com
 DOMAIN,gspe35-ssl.ls.apple.com
-DOMAIN,gspe79-cn-ssl.ls.apple.com
 DOMAIN,gspe85-cn-ssl.ls.apple.com
 DOMAIN,guzzoni-apple-com.v.aaplimg.com
 DOMAIN,guzzoni.apple.com

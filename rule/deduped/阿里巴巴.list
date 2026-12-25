@@ -1,5 +1,5 @@
 # NAME: 阿里巴巴
-# Deduped from original subscription, 1626 -> 331 rules
+# Deduped from original subscription, 1626 -> 322 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,account-cn.alibabacloud.com
@@ -21,7 +21,6 @@ DOMAIN-SUFFIX,ae-rus.net
 DOMAIN-SUFFIX,aedns.ru
 DOMAIN-SUFFIX,aeplatform.ru
 DOMAIN-SUFFIX,aestatic.net
-DOMAIN-SUFFIX,aliapp.org
 DOMAIN-SUFFIX,alibaba.cn
 DOMAIN-SUFFIX,alibaba.com.cn
 DOMAIN-SUFFIX,alibabacloudsso.com
@@ -76,7 +75,6 @@ DOMAIN-SUFFIX,dianwoda.cn
 DOMAIN-SUFFIX,dingstore.cn
 DOMAIN-SUFFIX,dingtalk.cn
 DOMAIN-SUFFIX,doctoryou.cn
-DOMAIN-SUFFIX,dratio.com
 DOMAIN-SUFFIX,eleme.cn
 DOMAIN-SUFFIX,elemecdn.cn
 DOMAIN-SUFFIX,feizhu.cn
@@ -116,12 +114,6 @@ DOMAIN-SUFFIX,limgs.cn
 DOMAIN-SUFFIX,log-global.aliyuncs.com
 DOMAIN-SUFFIX,log.umtrack.com
 DOMAIN-SUFFIX,longliugame.cn
-DOMAIN-SUFFIX,lydaas.cn
-DOMAIN-SUFFIX,lydaas.com.cn
-DOMAIN-SUFFIX,lydaas.net
-DOMAIN-SUFFIX,lydass.cn
-DOMAIN-SUFFIX,lydass.com.cn
-DOMAIN-SUFFIX,lydass.net
 DOMAIN-SUFFIX,m-now.cn
 DOMAIN-SUFFIX,mappcloud.com
 DOMAIN-SUFFIX,mashort.cn
@@ -203,7 +195,6 @@ DOMAIN-SUFFIX,uc123.com
 DOMAIN-SUFFIX,ucfly.com
 DOMAIN-SUFFIX,ulogs.umeng.com
 DOMAIN-SUFFIX,ulogs.umengcloud.com
-DOMAIN-SUFFIX,umtrack.com
 DOMAIN-SUFFIX,utoken.umeng.com
 DOMAIN-SUFFIX,v6-adashx.ut.amap.com
 DOMAIN-SUFFIX,v6-adashx.ut.cainiao.com

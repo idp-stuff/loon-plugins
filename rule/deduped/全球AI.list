@@ -1,5 +1,5 @@
 # NAME: 全球AI
-# Deduped from original subscription, 873 -> 696 rules
+# Deduped from original subscription, 873 -> 694 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,agent.xfyun.cn
@@ -545,8 +545,6 @@ DOMAIN-SUFFIX,pixverse.ai
 DOMAIN-SUFFIX,plannotator.ai
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
-DOMAIN-SUFFIX,ppio.cn
-DOMAIN-SUFFIX,ppio.com
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,producer.ai
 DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
