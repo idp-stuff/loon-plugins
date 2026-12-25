@@ -1,5 +1,0 @@
-# NAME: 微软代理
-# Deduped from original subscription, 83 -> 1 rules
-# No policy in file; assign policy when subscribing in Loon
-
-DOMAIN-KEYWORD,hotmail
