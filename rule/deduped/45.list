@@ -1,8 +1,0 @@
-# NAME: 苹果直连
-# Deduped from original subscription, 35 -> 4 rules
-# No policy in file; assign policy when subscribing in Loon
-
-DOMAIN,appleintelligencefeedback.care.apple.com
-DOMAIN-SUFFIX,cn-ssl.ls.apple.com
-DOMAIN-SUFFIX,cn.apple.com
-DOMAIN-SUFFIX,cn.ls.apple.com
