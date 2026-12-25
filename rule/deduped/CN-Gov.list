@@ -1,0 +1,9 @@
+# NAME: CN-Gov
+# Deduped from original subscription, 16 -> 5 rules
+# No policy in file; assign policy when subscribing in Loon
+
+DOMAIN-SUFFIX,91huayi.cn
+DOMAIN-SUFFIX,gov.cn
+DOMAIN-SUFFIX,heart301.cn
+DOMAIN-SUFFIX,huayi.cn
+DOMAIN-SUFFIX,shiyanma.org.cn
