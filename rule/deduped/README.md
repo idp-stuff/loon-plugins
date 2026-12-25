@@ -26,6 +26,7 @@
 - [Github.list](Github.list)（Github）：74 -> 6
 - [Discord.list](Discord.list)（海外网址）：31 -> 31
 - [全球社交媒体.list](全球社交媒体.list)（海外网址）：627 -> 614
+- [Pinterest.list](Pinterest.list)（海外网址）：23 -> 23
 - [Global网盘.list](Global网盘.list)（海外网址）：59 -> 45
 - [全球学术.list](全球学术.list)（海外网址）：372 -> 235
 - [全国登陆.list](全国登陆.list)（海外网址）：21 -> 16
