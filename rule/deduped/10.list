@@ -1,0 +1,33 @@
+# NAME: 维基百科
+# Deduped from original subscription, 40 -> 29 rules
+# No policy in file; assign policy when subscribing in Loon
+
+DOMAIN-SUFFIX,mediawiki.org
+DOMAIN-SUFFIX,toolforge.org
+DOMAIN-SUFFIX,w.wiki
+DOMAIN-SUFFIX,wikibooks.org
+DOMAIN-SUFFIX,wikidata.org
+DOMAIN-SUFFIX,wikileaks.org
+DOMAIN-SUFFIX,wikimedia.org
+DOMAIN-SUFFIX,wikimediacloud.org
+DOMAIN-SUFFIX,wikimediafoundation.org
+DOMAIN-SUFFIX,wikinews.org
+DOMAIN-SUFFIX,wikipedia.com
+DOMAIN-SUFFIX,wikipedia.org
+DOMAIN-SUFFIX,wikiquote.org
+DOMAIN-SUFFIX,wikisource.org
+DOMAIN-SUFFIX,wikiversity.org
+DOMAIN-SUFFIX,wikivoyage.org
+DOMAIN-SUFFIX,wiktionary.org
+DOMAIN-SUFFIX,wmcloud.org
+DOMAIN-SUFFIX,wmflabs.org
+DOMAIN-SUFFIX,wmfusercontent.org
+DOMAIN,app.moegirl.org.cn
+DOMAIN,storage.moegirl.org.cn
+DOMAIN-SUFFIX,mcmod.cn
+DOMAIN-SUFFIX,qiuwenbaike.cn
+DOMAIN-SUFFIX,translatewiki.net
+DOMAIN-SUFFIX,translatewiki.org
+DOMAIN-SUFFIX,wdfiles.com
+DOMAIN-SUFFIX,wikidot.com
+DOMAIN-SUFFIX,wikihow.com

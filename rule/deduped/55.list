@@ -1,0 +1,10 @@
+# NAME: 工商银行
+# Deduped from original subscription, 57 -> 6 rules
+# No policy in file; assign policy when subscribing in Loon
+
+DOMAIN-SUFFIX,95588.com.cn
+DOMAIN-SUFFIX,dccnet.com.cn
+DOMAIN-SUFFIX,icbc.com.cn
+DOMAIN-SUFFIX,icbccs.com.cn
+DOMAIN-SUFFIX,icbccstz.com.cn
+DOMAIN-SUFFIX,icbcmanila.com.cn

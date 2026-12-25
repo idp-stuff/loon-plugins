@@ -1,0 +1,23 @@
+# NAME: Muse
+# Deduped from original subscription, 142 -> 19 rules
+# No policy in file; assign policy when subscribing in Loon
+
+DOMAIN-SUFFIX,metamail.com
+DOMAIN-SUFFIX,cdninstagram.net
+DOMAIN-SUFFIX,instagram.net
+DOMAIN-SUFFIX,fbmessages.com
+DOMAIN-SUFFIX,facebookdevelopers.com
+DOMAIN-SUFFIX,internalfb.com
+DOMAIN,fbexternal-a.akamaihd.net
+DOMAIN,fbstatic-a.akamaihd.net
+DOMAIN,instagramstatic-a.akamaihd.net
+DOMAIN-SUFFIX,facebook.at
+DOMAIN-SUFFIX,facebook.be
+DOMAIN-SUFFIX,facebook.com.ar
+DOMAIN-SUFFIX,facebook.com.au
+DOMAIN-SUFFIX,facebook.com.br
+DOMAIN-SUFFIX,instagram.com.al
+DOMAIN-SUFFIX,instagram.com.bo
+DOMAIN-SUFFIX,instagram.com.br
+DOMAIN-SUFFIX,facebookcareers.com
+DOMAIN-SUFFIX,metacareers.com

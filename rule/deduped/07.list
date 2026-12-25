@@ -1,0 +1,6 @@
+# NAME: Wise
+# Deduped from original subscription, 2 -> 2 rules
+# No policy in file; assign policy when subscribing in Loon
+
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,wise.com

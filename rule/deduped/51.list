@@ -1,0 +1,7 @@
+# NAME: 穿越火线枪战王者
+# Deduped from original subscription, 3 -> 3 rules
+# No policy in file; assign policy when subscribing in Loon
+
+DOMAIN-SUFFIX,cfm.qq.com
+DOMAIN-SUFFIX,cf.qq.com
+DOMAIN-KEYWORD,cfm

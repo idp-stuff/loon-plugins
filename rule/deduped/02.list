@@ -1,0 +1,18 @@
+# NAME: 隐私保护
+# Deduped from original subscription, 15 -> 14 rules
+# No policy in file; assign policy when subscribing in Loon
+
+DOMAIN,fzapp.chanct.cn
+DOMAIN,oss.chanct.cn
+DOMAIN-KEYWORD,96110
+DOMAIN-KEYWORD,fzapp
+DOMAIN-SUFFIX,gjfzzx.gov.cn
+DOMAIN-SUFFIX,96110.gov.cn
+DOMAIN-SUFFIX,mps.gov.cn
+DOMAIN-SUFFIX,miit.gov.cn
+DOMAIN-SUFFIX,12321.cn
+DOMAIN-SUFFIX,12377.cn
+DOMAIN-SUFFIX,12389.gov.cn
+DOMAIN-SUFFIX,caict.ac.cn
+DOMAIN-SUFFIX,110.cqqgsafe.com
+IP-CIDR,219.143.187.136/32,no-resolve
