@@ -1,5 +1,0 @@
-# NAME: LOLM
-# Deduped from original subscription, 3 -> 1 rules
-# No policy in file; assign policy when subscribing in Loon
-
-DOMAIN-SUFFIX,wr.pvp.net
