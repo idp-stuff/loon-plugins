@@ -1,5 +1,6 @@
 # NAME: Facebook
-# Deduped from original subscription, 592 -> 80 rules
+# Deduped from original subscription, 592 -> 98 rules
+# Meta services except Meta AI / Muse
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN-SUFFIX,binoculus.com
@@ -14,7 +15,6 @@ DOMAIN-SUFFIX,instagr.am
 DOMAIN-SUFFIX,ip6.static.sl-reverse.com
 DOMAIN-SUFFIX,m.me
 DOMAIN-SUFFIX,messenger.com
-DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,nbabot.net
 DOMAIN-SUFFIX,ocul.us
 DOMAIN-SUFFIX,oculus-china.com
@@ -82,3 +82,22 @@ IP-CIDR,69.171.224.0/19,no-resolve
 IP-CIDR,69.63.176.0/20,no-resolve
 IP-CIDR,74.119.76.0/22,no-resolve
 IP-ASN,32934,no-resolve
+DOMAIN-SUFFIX,metamail.com
+DOMAIN-SUFFIX,cdninstagram.net
+DOMAIN-SUFFIX,instagram.net
+DOMAIN-SUFFIX,fbmessages.com
+DOMAIN-SUFFIX,facebookdevelopers.com
+DOMAIN-SUFFIX,internalfb.com
+DOMAIN,fbexternal-a.akamaihd.net
+DOMAIN,fbstatic-a.akamaihd.net
+DOMAIN,instagramstatic-a.akamaihd.net
+DOMAIN-SUFFIX,facebook.at
+DOMAIN-SUFFIX,facebook.be
+DOMAIN-SUFFIX,facebook.com.ar
+DOMAIN-SUFFIX,facebook.com.au
+DOMAIN-SUFFIX,facebook.com.br
+DOMAIN-SUFFIX,instagram.com.al
+DOMAIN-SUFFIX,instagram.com.bo
+DOMAIN-SUFFIX,instagram.com.br
+DOMAIN-SUFFIX,facebookcareers.com
+DOMAIN-SUFFIX,metacareers.com

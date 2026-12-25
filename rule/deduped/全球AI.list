@@ -1,5 +1,6 @@
 # NAME: 全球AI
-# Deduped from original subscription, 873 -> 694 rules
+# Deduped from original subscription, 694 -> 688 rules
+# Meta AI / Muse domains moved to Muse set
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,agent.xfyun.cn
@@ -293,7 +294,6 @@ DOMAIN-SUFFIX,apis.google.com
 DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,artificialanalysis.ai
-DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,augmentcode.com
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,aws.dev
@@ -454,7 +454,6 @@ DOMAIN-SUFFIX,leonardo.ai
 DOMAIN-SUFFIX,lf3-static.bytednsdoc.com
 DOMAIN-SUFFIX,libtv.com
 DOMAIN-SUFFIX,liveperson.net
-DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,llamameta.net
 DOMAIN-SUFFIX,lmarena.ai
 DOMAIN-SUFFIX,lmstudio.ai
@@ -476,9 +475,6 @@ DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
 DOMAIN-SUFFIX,marscode.com
 DOMAIN-SUFFIX,mcpservertest.online
-DOMAIN-SUFFIX,meta.ai
-DOMAIN-SUFFIX,metaaiusercontent.com
-DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,metaso.cn
 DOMAIN-SUFFIX,miaoda.cn
 DOMAIN-SUFFIX,midjourney.com
@@ -498,7 +494,6 @@ DOMAIN-SUFFIX,mozilla.ai
 DOMAIN-SUFFIX,mureka.ai
 DOMAIN-SUFFIX,mureka.cn
 DOMAIN-SUFFIX,murf.ai
-DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,music.126.net
 DOMAIN-SUFFIX,music.163.com
 DOMAIN-SUFFIX,musicbuddy.cn
