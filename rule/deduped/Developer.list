@@ -1,5 +1,5 @@
 # NAME: Developer
-# Deduped from original subscription, 788 -> 512 rules
+# Deduped from original subscription, 790 -> 514 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,amp.akamaized.net
@@ -456,6 +456,7 @@ DOMAIN-SUFFIX,v0.com
 DOMAIN-SUFFIX,vagrantcloud.com
 DOMAIN-SUFFIX,vagrantup.com
 DOMAIN-SUFFIX,vaultproject.io
+DOMAIN-SUFFIX,vercel-analytics.com
 DOMAIN-SUFFIX,vercel-dns.com
 DOMAIN-SUFFIX,vercel-status.com
 DOMAIN-SUFFIX,vercel-storage.com
@@ -464,6 +465,7 @@ DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,vercel.dev
 DOMAIN-SUFFIX,vercel.events
+DOMAIN-SUFFIX,vercel.link
 DOMAIN-SUFFIX,vercel.live
 DOMAIN-SUFFIX,vercel.pub
 DOMAIN-SUFFIX,vercel.sh

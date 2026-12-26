@@ -1,5 +1,5 @@
 # NAME: AdGuardSDNSFilter
-# Deduped from original subscription, 188 -> 184 rules
+# Deduped from original subscription, 187 -> 183 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,5471782.fls.doubleclick.net
@@ -109,7 +109,6 @@ DOMAIN,links.getblueshift.com
 DOMAIN,logentries.com
 DOMAIN,login.sendpulse.com
 DOMAIN,ma135-r.analytics.edgekey.net
-DOMAIN,marketing.net.idealo-partner.com
 DOMAIN,media-consumer365.desigual.com
 DOMAIN,my.tealiumiq.com
 DOMAIN,netatmo.commander1.com

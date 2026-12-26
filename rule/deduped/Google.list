@@ -1,5 +1,5 @@
 # NAME: Google
-# Deduped from original subscription, 1244 -> 1103 rules
+# Deduped from original subscription, 1244 -> 1104 rules
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN,2mdn.net
@@ -459,6 +459,7 @@ DOMAIN-SUFFIX,froogle.com
 DOMAIN-SUFFIX,fuchsia.dev
 DOMAIN-SUFFIX,g-tun.com
 DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,g.cn
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,g.dev
 DOMAIN-SUFFIX,g.page
