@@ -18502,3 +18502,11 @@ IP-CIDR,119.92.238.50/32,no-resolve
 IP-CIDR,41.79.227.133/32,no-resolve
 IP-CIDR,122.2.174.30/32,no-resolve
 IP-CIDR,62.4.62.62/32,no-resolve
+# blackmatrix7 Speedtest merged 2026-12-28, deduped
+DOMAIN-SUFFIX,ooklaserver.net
+DOMAIN-SUFFIX,speed.cloudflare.com
+DOMAIN-SUFFIX,speed.dler.io
+DOMAIN-SUFFIX,speedtest.co
+DOMAIN-SUFFIX,speedtestcustom.com
+DOMAIN-KEYWORD,speedtest
+USER-AGENT,SpeedTest*
