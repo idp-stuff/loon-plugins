@@ -67,6 +67,7 @@
 - [BlockHttpDNS.list](BlockHttpDNS.list)（REJECT）：63 -> 46
 - [Hijacking.list](Hijacking.list)（REJECT）：228 -> 14
 - [STUN拦截.list](STUN拦截.list)（REJECT）：366 -> 350
+- [Global.list](Global.list)（海外网址）：26944 -> 20237
 - [DOH.list](DOH.list)（REJECT）：127 -> 126
 - [AdGuardSDNSFilter.list](AdGuardSDNSFilter.list)（REJECT）：188 -> 185
 - [DNS.list](DNS.list)（REJECT）：121 -> 87
