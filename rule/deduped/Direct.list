@@ -201,3 +201,8 @@ PROCESS-NAME,trojan-go
 PROCESS-NAME,uTorrent
 PROCESS-NAME,v2ray
 PROCESS-NAME,xray
+# Loyalsoldier private merged 2026-12-28, deduped
+DOMAIN-SUFFIX,internal
+DOMAIN-SUFFIX,lan
+DOMAIN-SUFFIX,localdomain
+DOMAIN-SUFFIX,localhost

@@ -1106,3 +1106,5 @@ PROCESS-NAME,com.android.vending
 PROCESS-NAME,com.google.android.gms
 PROCESS-NAME,com.google.android.gsf
 PROCESS-NAME,com.google.android.play.games
+# Loyalsoldier google merged 2026-12-28, deduped
+DOMAIN-SUFFIX,redirector.c.youtubeeducation.com
