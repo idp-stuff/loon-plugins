@@ -1,0 +1,19 @@
+# NAME: Hijacking
+# Source: blackmatrix7/ios_rule_script rule/Loon/Hijacking
+# Deduped against existing sets, 228 -> 14 rules
+# No policy in file; assign policy when subscribing in Loon
+
+DOMAIN,geo2.adobe.com
+DOMAIN-SUFFIX,189key.com
+DOMAIN-SUFFIX,alienskins.cn
+DOMAIN-SUFFIX,anydeskchina.cn
+DOMAIN-SUFFIX,folxchina.cn
+DOMAIN-SUFFIX,hypeapp.cn
+DOMAIN-SUFFIX,imazingchina.com
+DOMAIN-SUFFIX,officesoftcn.com
+DOMAIN-SUFFIX,tt114.net
+DOMAIN-SUFFIX,tuia.cn
+IP-CIDR,111.175.220.163/32,no-resolve
+IP-CIDR,111.175.220.164/32,no-resolve
+IP-CIDR,221.179.140.145/32,no-resolve
+IP-CIDR,222.186.61.96/31,no-resolve
