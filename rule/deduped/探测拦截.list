@@ -1,0 +1,12 @@
+# NAME: 探测拦截
+# System/app probe and special-use domains that should never leave the device
+# No policy in file; assign policy when subscribing in Loon
+
+DOMAIN-SUFFIX,resolver.arpa
+DOMAIN-SUFFIX,in-addr.arpa
+DOMAIN-SUFFIX,ip6.arpa
+DOMAIN-SUFFIX,home.arpa
+DOMAIN-SUFFIX,local
+DOMAIN-SUFFIX,invalid
+DOMAIN-SUFFIX,example
+DOMAIN-SUFFIX,test
