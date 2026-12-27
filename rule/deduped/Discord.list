@@ -1,6 +1,7 @@
 # NAME: Discord
 # Deduped from original subscription, 31 -> 31 rules
 # No policy in file; assign policy when subscribing in Loon
+# Single-app separation restored 2026-12-28
 
 DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
 DOMAIN,hammerandchisel.ssl.zendesk.com

@@ -1,6 +1,7 @@
 # NAME: 4chan
 # Deduped from original subscription, 3 -> 3 rules
 # No policy in file; assign policy when subscribing in Loon
+# Single-app separation restored 2026-12-28
 
 DOMAIN-SUFFIX,4cdn.org
 DOMAIN-SUFFIX,4chan.org

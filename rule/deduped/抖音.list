@@ -1,6 +1,7 @@
 # NAME: 抖音
 # Deduped from original subscription, 71 -> 71 rules
 # No policy in file; assign policy when subscribing in Loon
+# Single-app separation restored 2026-12-28
 
 .activity-wbsj.com
 .aihst8.com

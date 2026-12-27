@@ -1,6 +1,7 @@
 # NAME: Telegram
 # Deduped from original subscription, 69 -> 69 rules
 # No policy in file; assign policy when subscribing in Loon
+# Single-app separation restored 2026-12-28
 
 DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,comments.app

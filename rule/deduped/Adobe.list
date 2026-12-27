@@ -1,6 +1,7 @@
 # NAME: Adobe
 # Deduped from original subscription, 277 -> 262 rules
 # No policy in file; assign policy when subscribing in Loon
+# Single-app separation restored 2026-12-28
 
 DOMAIN,3dns-1.adobe.com
 DOMAIN,3dns-2.adobe.com
@@ -264,3 +265,18 @@ DOMAIN-SUFFIX,votolia.com
 DOMAIN-SUFFIX,worldsecureemail.com
 DOMAIN-SUFFIX,worldsecuresystems.com
 DOMAIN-KEYWORD,adobe
+DOMAIN-SUFFIX,2o7.net
+DOMAIN-SUFFIX,adobedtm.com
+DOMAIN-SUFFIX,adobesc.com
+DOMAIN-SUFFIX,adobetag.com
+DOMAIN-SUFFIX,bam.nr-data.net
+DOMAIN-SUFFIX,ctldl.windowsupdate.com
+DOMAIN-SUFFIX,demandbase.com
+DOMAIN-SUFFIX,demdex.net
+DOMAIN-SUFFIX,digicert.com
+DOMAIN-SUFFIX,marketo.com
+DOMAIN-SUFFIX,marketo.net
+DOMAIN-SUFFIX,newrelic.com
+DOMAIN-SUFFIX,omniroot.com
+DOMAIN-SUFFIX,omtrdc.net
+DOMAIN-SUFFIX,tubemogul.com

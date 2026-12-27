@@ -5,8 +5,6 @@
 DOMAIN,amp.akamaized.net
 DOMAIN,d29vzk4ow07wi7.cloudfront.net
 DOMAIN,developers.facebook.com
-DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
-DOMAIN,docker-pinata-support.s3.amazonaws.com
 DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 DOMAIN,homebrew.bintray.com
 DOMAIN,nix-community.github.io
@@ -69,7 +67,6 @@ DOMAIN-SUFFIX,codebuff.com
 DOMAIN-SUFFIX,codeforaliving.io
 DOMAIN-SUFFIX,compass.is
 DOMAIN-SUFFIX,componentkit.org
-DOMAIN-SUFFIX,compose-spec.io
 DOMAIN-SUFFIX,conda.io
 DOMAIN-SUFFIX,consul.io
 DOMAIN-SUFFIX,cpan.org
@@ -87,9 +84,6 @@ DOMAIN-SUFFIX,dev.to
 DOMAIN-SUFFIX,discourse-cdn.com
 DOMAIN-SUFFIX,discourse.group
 DOMAIN-SUFFIX,discourse.org
-DOMAIN-SUFFIX,docker.com
-DOMAIN-SUFFIX,docker.io
-DOMAIN-SUFFIX,dockerstatic.com
 DOMAIN-SUFFIX,docs.rs
 DOMAIN-SUFFIX,dotdeb.org
 DOMAIN-SUFFIX,draftjs.org
@@ -163,7 +157,6 @@ DOMAIN-SUFFIX,git-scm.com
 DOMAIN-SUFFIX,gitbook.com
 DOMAIN-SUFFIX,gitbook.io
 DOMAIN-SUFFIX,gitgud.io
-DOMAIN-SUFFIX,github1s.com
 DOMAIN-SUFFIX,gitlab-static.net
 DOMAIN-SUFFIX,gitlab.com
 DOMAIN-SUFFIX,gitlab.io
@@ -354,7 +347,6 @@ DOMAIN-SUFFIX,readthedocs.com
 DOMAIN-SUFFIX,readthedocs.io
 DOMAIN-SUFFIX,readthedocs.org
 DOMAIN-SUFFIX,recoiljs.org
-DOMAIN-SUFFIX,reddit.com
 DOMAIN-SUFFIX,redhat.com
 DOMAIN-SUFFIX,redhat.org
 DOMAIN-SUFFIX,redis.io

@@ -26,7 +26,6 @@ DOMAIN,adsapp.dahlmessenger.com
 DOMAIN,adsapp.stage.telega.info
 DOMAIN,adsapp.telega.info
 DOMAIN,adsdk.yandex.ru
-DOMAIN,adstudio-assets.scdn.co
 DOMAIN,adv.ozon.ru
 DOMAIN,adv.rustore.ru
 DOMAIN,advert-api-sandbox.wb.ru
@@ -11673,10 +11672,8 @@ DOMAIN-SUFFIX,muramura.tv
 DOMAIN-SUFFIX,muryouav.net
 DOMAIN-SUFFIX,musashinobank.co.jp
 DOMAIN-SUFFIX,muscache.com
-DOMAIN-SUFFIX,muscdn.com
 DOMAIN-SUFFIX,musclegirlflix.com
 DOMAIN-SUFFIX,mushroomtrack.com
-DOMAIN-SUFFIX,musical.ly
 DOMAIN-SUFFIX,musicbay.net
 DOMAIN-SUFFIX,musicbrainz.org
 DOMAIN-SUFFIX,musixmatch.com
@@ -16804,10 +16801,8 @@ DOMAIN-SUFFIX,tigerbrokers.nz
 DOMAIN-SUFFIX,tigervpn.com
 DOMAIN-SUFFIX,tiktok-minis.com
 DOMAIN-SUFFIX,tiktok-row.net
-DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiktokcdn-eu.com
 DOMAIN-SUFFIX,tiktokcdn-us.com
-DOMAIN-SUFFIX,tiktokcdn.com
 DOMAIN-SUFFIX,tiktokd.net
 DOMAIN-SUFFIX,tiktokd.org
 DOMAIN-SUFFIX,tiktokeu-cdn.com
@@ -16815,7 +16810,6 @@ DOMAIN-SUFFIX,tiktokglobalshopv.com
 DOMAIN-SUFFIX,tiktokminis.us
 DOMAIN-SUFFIX,tiktokshop.com
 DOMAIN-SUFFIX,tiktokstaticb.com
-DOMAIN-SUFFIX,tiktokv.com
 DOMAIN-SUFFIX,tiktokv.eu
 DOMAIN-SUFFIX,tiktokv.us
 DOMAIN-SUFFIX,tiktokvapp.com

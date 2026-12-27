@@ -1,6 +1,7 @@
 # NAME: Wise
 # Deduped from original subscription, 2 -> 2 rules
 # No policy in file; assign policy when subscribing in Loon
+# Single-app separation restored 2026-12-28
 
 DOMAIN-SUFFIX,transferwise.com
 DOMAIN-SUFFIX,wise.com

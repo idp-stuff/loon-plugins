@@ -85,7 +85,6 @@ DOMAIN-SUFFIX,abema.io
 DOMAIN-SUFFIX,abema.tv
 DOMAIN-SUFFIX,abematv.akamaized.net
 DOMAIN-SUFFIX,aboutamazon.com
-DOMAIN-SUFFIX,adobedtm.com
 DOMAIN-SUFFIX,adventuresbydisney.com
 DOMAIN-SUFFIX,adx.promo
 DOMAIN-SUFFIX,afewmomentswith.com
@@ -121,7 +120,6 @@ DOMAIN-SUFFIX,att.tv
 DOMAIN-SUFFIX,atttvnow.com
 DOMAIN-SUFFIX,attwatchtv.com
 DOMAIN-SUFFIX,atv-ps.amazon.com
-DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net
 DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net
 DOMAIN-SUFFIX,babble.com
 DOMAIN-SUFFIX,babyzone.com
@@ -153,7 +151,6 @@ DOMAIN-SUFFIX,boxun.com
 DOMAIN-SUFFIX,bravotv.com
 DOMAIN-SUFFIX,braze.com
 DOMAIN-SUFFIX,bucketeer.jp
-DOMAIN-SUFFIX,byspotify.com
 DOMAIN-SUFFIX,c4assets.com
 DOMAIN-SUFFIX,cabletv.com.hk
 DOMAIN-SUFFIX,callhulu.com
@@ -376,7 +373,6 @@ DOMAIN-SUFFIX,espnqa.com
 DOMAIN-SUFFIX,execute-api.ap-southeast-1.amazonaws.com
 DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,exhentai.org
-DOMAIN-SUFFIX,ext-twitch.tv
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,fetnet.net
 DOMAIN-SUFFIX,findyourlimits.com
@@ -602,7 +598,6 @@ DOMAIN-SUFFIX,hbomax.com
 DOMAIN-SUFFIX,hbomaxcdn.com
 DOMAIN-SUFFIX,hbonow.com
 DOMAIN-SUFFIX,hbounify-prod.evergent.com
-DOMAIN-SUFFIX,heads4-ak-spotify-com.akamaized.net
 DOMAIN-SUFFIX,hentaiverse.org
 DOMAIN-SUFFIX,hjholdings.jp
 DOMAIN-SUFFIX,hooloo.tv
@@ -687,7 +682,6 @@ DOMAIN-SUFFIX,japronx.tv
 DOMAIN-SUFFIX,japronx.vip
 DOMAIN-SUFFIX,joeswall.com
 DOMAIN-SUFFIX,joinmaidez.com
-DOMAIN-SUFFIX,jtvnw.net
 DOMAIN-SUFFIX,kakao.co.kr
 DOMAIN-SUFFIX,kakao.com
 DOMAIN-SUFFIX,kakaocdn.net
@@ -886,7 +880,6 @@ DOMAIN-SUFFIX,primevideo.tv
 DOMAIN-SUFFIX,prod.hjholdings.tv
 DOMAIN-SUFFIX,profile.line-scdn.net
 DOMAIN-SUFFIX,pronstore.com
-DOMAIN-SUFFIX,pscdn.co
 DOMAIN-SUFFIX,pubby.indazn.com
 DOMAIN-SUFFIX,pv-cdn.net
 DOMAIN-SUFFIX,q13.com
@@ -935,7 +928,6 @@ DOMAIN-SUFFIX,s-nbcnews.com
 DOMAIN-SUFFIX,s.yimg.jp
 DOMAIN-SUFFIX,s3-ap-southeast-1.amazonaws.com
 DOMAIN-SUFFIX,sbnation.com
-DOMAIN-SUFFIX,scdn.co
 DOMAIN-SUFFIX,screens-lab.jp
 DOMAIN-SUFFIX,seattlespheres.com
 DOMAIN-SUFFIX,sentry.io
@@ -958,17 +950,6 @@ DOMAIN-SUFFIX,speeddreamride.com
 DOMAIN-SUFFIX,speedfantasybid.com
 DOMAIN-SUFFIX,speedracegear.com
 DOMAIN-SUFFIX,speedxtra.com
-DOMAIN-SUFFIX,spoti.fi
-DOMAIN-SUFFIX,spotify-com.akamaized.net
-DOMAIN-SUFFIX,spotify-everywhere.com
-DOMAIN-SUFFIX,spotify.com
-DOMAIN-SUFFIX,spotify.design
-DOMAIN-SUFFIX,spotifycdn.com
-DOMAIN-SUFFIX,spotifycdn.net
-DOMAIN-SUFFIX,spotifycharts.com
-DOMAIN-SUFFIX,spotifycodes.com
-DOMAIN-SUFFIX,spotifyforbrands.com
-DOMAIN-SUFFIX,spotifyjobs.com
 DOMAIN-SUFFIX,star-brasil.com
 DOMAIN-SUFFIX,star-latam.com
 DOMAIN-SUFFIX,starwars.com
@@ -997,7 +978,6 @@ DOMAIN-SUFFIX,tidal-cms.s3.amazonaws.com
 DOMAIN-SUFFIX,tidal.com
 DOMAIN-SUFFIX,tidalhifi.com
 DOMAIN-SUFFIX,timestalks.com
-DOMAIN-SUFFIX,ttvnw.net
 DOMAIN-SUFFIX,tvb.com
 DOMAIN-SUFFIX,tvb.com.au
 DOMAIN-SUFFIX,tvbanywhere.com
@@ -1010,9 +990,6 @@ DOMAIN-SUFFIX,tver.co.jp
 DOMAIN-SUFFIX,tver.jp
 DOMAIN-SUFFIX,tvmedia.net.au
 DOMAIN-SUFFIX,twemoji.maxcdn.com
-DOMAIN-SUFFIX,twitch-ext.rootonline.de
-DOMAIN-SUFFIX,twitch.tv
-DOMAIN-SUFFIX,twitchcdn.net
 DOMAIN-SUFFIX,universalkids.com
 DOMAIN-SUFFIX,uplynk.com
 DOMAIN-SUFFIX,urduvoa.com
@@ -1123,8 +1100,6 @@ DOMAIN-SUFFIX,zeetv.co.uk
 DOMAIN-SUFFIX,zeetv.com
 DOMAIN-SUFFIX,zeeuk.com
 DOMAIN-SUFFIX,zeriamerikes.com
-DOMAIN-KEYWORD,-spotify-
-DOMAIN-KEYWORD,-spotify-com
 DOMAIN-KEYWORD,abematv.akamaized.net
 DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
 DOMAIN-KEYWORD,avoddashs
@@ -1141,9 +1116,7 @@ DOMAIN-KEYWORD,nivod
 DOMAIN-KEYWORD,nowtv100
 DOMAIN-KEYWORD,olevod
 DOMAIN-KEYWORD,rthklive
-DOMAIN-KEYWORD,spotify.com
 DOMAIN-KEYWORD,tiktokcdn
-DOMAIN-KEYWORD,ttvnw
 DOMAIN-KEYWORD,uk-live
 DOMAIN-KEYWORD,voddazn
 DOMAIN-KEYWORD,youtube
@@ -1157,7 +1130,6 @@ USER-AGENT,JOOX*
 USER-AGENT,LINE%20TV*
 USER-AGENT,Naver%20TV*
 USER-AGENT,PPlus*
-USER-AGENT,Spotify*
 USER-AGENT,TIDAL*dia
 USER-AGENT,TVer-Release*
 USER-AGENT,WeMusic*
@@ -1292,7 +1264,6 @@ IP-CIDR,34.192.0.0/16,no-resolve
 IP-CIDR,34.208.0.0/12,no-resolve
 IP-CIDR,34.248.0.0/13,no-resolve
 IP-CIDR,35.160.0.0/13,no-resolve
-IP-CIDR,35.186.224.47/32,no-resolve
 IP-CIDR,37.77.184.0/21,no-resolve
 IP-CIDR,37.77.184.0/24,no-resolve
 IP-CIDR,37.77.186.0/24,no-resolve
