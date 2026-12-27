@@ -1,5 +1,5 @@
 # NAME: AppleApn
-# Deduped from original subscription, 12 -> 10 rules
+# Deduped from original subscription, 12 -> 12 rules (10 deduped + push.apple.com/.cn added 2026-12-28)
 # No policy in file; assign policy when subscribing in Loon
 
 DOMAIN-KEYWORD,apple.com.edgekey.net
@@ -12,3 +12,5 @@ IP-CIDR6,2403:300:a42::/48,no-resolve
 IP-CIDR6,2403:300:a51::/48,no-resolve
 IP-CIDR6,2620:149:a44::/48,no-resolve
 IP-CIDR6,2a01:b740:a42::/48,no-resolve
+DOMAIN-SUFFIX,push.apple.com
+DOMAIN-SUFFIX,push.apple.com.cn
