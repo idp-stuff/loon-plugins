@@ -7,3 +7,14 @@ DOMAIN-SUFFIX,gov.cn
 DOMAIN-SUFFIX,heart301.cn
 DOMAIN-SUFFIX,huayi.cn
 DOMAIN-SUFFIX,shiyanma.org.cn
+# GovCN + 12306 + 12315 merged 2026-12-28, deduped
+DOMAIN-SUFFIX,12306.cn
+DOMAIN-SUFFIX,95306.cn
+DOMAIN-SUFFIX,china-railway.com.cn
+DOMAIN-SUFFIX,cre.cn
+DOMAIN-SUFFIX,crecc.com.cn
+DOMAIN-SUFFIX,creip.cn
+DOMAIN-SUFFIX,crscl.com.cn
+DOMAIN-SUFFIX,gzrailway.com.cn
+DOMAIN-SUFFIX,rails.cn
+DOMAIN-SUFFIX,12315.cn
