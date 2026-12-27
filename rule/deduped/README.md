@@ -66,7 +66,6 @@
 - [探测拦截.list](探测拦截.list)（REJECT）：8 -> 8
 - [BlockHttpDNS.list](BlockHttpDNS.list)（REJECT）：63 -> 46
 - [Hijacking.list](Hijacking.list)（REJECT）：228 -> 14
-- [Privacy.list](Privacy.list)（REJECT）：39936 -> 5857
 - [STUN.list](STUN.list)（REJECT）：366 -> 366
 - [DOH.list](DOH.list)（REJECT）：127 -> 126
 - [AdGuardSDNSFilter.list](AdGuardSDNSFilter.list)（REJECT）：188 -> 185
