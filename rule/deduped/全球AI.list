@@ -1,5 +1,5 @@
 # NAME: 全球AI
-# Deduped from original subscription, 694 -> 688 rules
+# Deduped from original subscription, 879 -> 694 rules
 # Meta AI / Muse domains moved to Muse set
 # No policy in file; assign policy when subscribing in Loon
 
@@ -9,6 +9,8 @@ DOMAIN,ai.developer.meta.com
 DOMAIN,ai.youdao.com
 DOMAIN,ai.zhaomi.cn
 DOMAIN,aicloud-fe.ydstatic.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
 DOMAIN,aigc.s3.amazonaws.com
 DOMAIN,aip.baidubce.com
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
@@ -99,6 +101,7 @@ DOMAIN,frontier-sg.capcut.com
 DOMAIN,frontier.jianying.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
+DOMAIN,geller-pa.googleapis.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,hunyuan.tencentcloudapi.com
 DOMAIN,idetoolkits-hostedfiles.amazonaws.com
@@ -109,6 +112,7 @@ DOMAIN,images.workoscdn.com
 DOMAIN,img-1336283408.cos.accelerate.myqcloud.com
 DOMAIN,integrate.api.nvidia.com
 DOMAIN,kieai.redpandaai.co
+DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,lf3-lv-buz.vlabstatic.com
 DOMAIN,liblibai-online.liblib.cloud
 DOMAIN,liblibai-web-static.liblib.cloud
@@ -155,6 +159,7 @@ DOMAIN,peiyin.xunfei.cn
 DOMAIN,peiyinshenqi-1254161078.file.myqcloud.com
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
+DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
 DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
 DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
@@ -169,6 +174,7 @@ DOMAIN,qcdn.zhaomi.cn
 DOMAIN,qianfan.baidubce.com
 DOMAIN,qncdn-file.zhaomi.cn
 DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,runway-static-assets.s3.amazonaws.com
 DOMAIN,seko-resource.sensetime.com
