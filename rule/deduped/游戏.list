@@ -161,10 +161,6 @@ DOMAIN-SUFFIX,battlenet.com.cn
 DOMAIN-SUFFIX,bejeweledstars.com
 DOMAIN-SUFFIX,bejewled-stars.com
 DOMAIN-SUFFIX,benefitsforeveryworld.com
-DOMAIN-SUFFIX,beth.games
-DOMAIN-SUFFIX,bethesda.net
-DOMAIN-SUFFIX,bethesdagamestudios.com
-DOMAIN-SUFFIX,bethsoft.com
 DOMAIN-SUFFIX,bioware.com
 DOMAIN-SUFFIX,biowarestore.com
 DOMAIN-SUFFIX,bistudio.com
@@ -194,7 +190,6 @@ DOMAIN-SUFFIX,boombeach.com
 DOMAIN-SUFFIX,bowsersinsidestory.com
 DOMAIN-SUFFIX,brawlstars.com
 DOMAIN-SUFFIX,brawlstarsgame.com
-DOMAIN-SUFFIX,callersbane.com
 DOMAIN-SUFFIX,callofduty.com
 DOMAIN-SUFFIX,callofdutyendowment.com
 DOMAIN-SUFFIX,callofdutyendowment.org
@@ -267,7 +262,6 @@ DOMAIN-SUFFIX,dlmobilegarena-a.akamaihd.net
 DOMAIN-SUFFIX,dodi-repacks.download
 DOMAIN-SUFFIX,dodi-repacks.site
 DOMAIN-SUFFIX,donkeykongcountryreturns.com
-DOMAIN-SUFFIX,doom.com
 DOMAIN-SUFFIX,dota2.com
 DOMAIN-SUFFIX,dota2.com.cn
 DOMAIN-SUFFIX,dota2.wmsj.cn
@@ -309,7 +303,6 @@ DOMAIN-SUFFIX,easyanticheat.net
 DOMAIN-SUFFIX,edge.steam-dns.top.comcast.net
 DOMAIN-SUFFIX,eft-store.com
 DOMAIN-SUFFIX,egdownload.fastly-edge.com
-DOMAIN-SUFFIX,elderscrolls.com
 DOMAIN-SUFFIX,electronicarts.com
 DOMAIN-SUFFIX,electronicarts.fr
 DOMAIN-SUFFIX,embark-studios.com
@@ -341,9 +334,6 @@ DOMAIN-SUFFIX,forgecdn.net
 DOMAIN-SUFFIX,fortnite-vod.akamaized.net
 DOMAIN-SUFFIX,fortnite.com
 DOMAIN-SUFFIX,forza.net
-DOMAIN-SUFFIX,forzamotorsport.net
-DOMAIN-SUFFIX,forzaracingchampionship.com
-DOMAIN-SUFFIX,forzarc.com
 DOMAIN-SUFFIX,frostbite.com
 DOMAIN-SUFFIX,futpromos.com
 DOMAIN-SUFFIX,futunited.com
@@ -352,7 +342,6 @@ DOMAIN-SUFFIX,gaijinent.com
 DOMAIN-SUFFIX,game-repack.site
 DOMAIN-SUFFIX,gamebanana.com
 DOMAIN-SUFFIX,gamedownloads-rockstargames-com.akamaized.net
-DOMAIN-SUFFIX,gamepass.com
 DOMAIN-SUFFIX,gamesfirsthelsinki.com
 DOMAIN-SUFFIX,gamesplanet.com
 DOMAIN-SUFFIX,gametap.com
@@ -385,7 +374,6 @@ DOMAIN-SUFFIX,hackyourconsole.com
 DOMAIN-SUFFIX,hayday.com
 DOMAIN-SUFFIX,haydaygame.com
 DOMAIN-SUFFIX,hearthstone.nosdn.127.net
-DOMAIN-SUFFIX,helpshift.com
 DOMAIN-SUFFIX,heroes.nos.netease.com
 DOMAIN-SUFFIX,heroesofdragonage.com
 DOMAIN-SUFFIX,heroesofthestorm.com
@@ -482,11 +470,9 @@ DOMAIN-SUFFIX,miitomo.com
 DOMAIN-SUFFIX,miitomo.com.cn
 DOMAIN-SUFFIX,miiverse.com
 DOMAIN-SUFFIX,minecraft-services.net
-DOMAIN-SUFFIX,minecraft.net
 DOMAIN-SUFFIX,minecraft.wiki
 DOMAIN-SUFFIX,minecraftforge.net
 DOMAIN-SUFFIX,minecraftservices.com
-DOMAIN-SUFFIX,minecraftshop.com
 DOMAIN-SUFFIX,mirrorsedge.com
 DOMAIN-SUFFIX,mirrorsedge.jp
 DOMAIN-SUFFIX,mirrorsedge.net
@@ -496,9 +482,7 @@ DOMAIN-SUFFIX,mo.co
 DOMAIN-SUFFIX,mobimon.com.tw
 DOMAIN-SUFFIX,modernwarships.com
 DOMAIN-SUFFIX,modrinth.com
-DOMAIN-SUFFIX,mojang.com
 DOMAIN-SUFFIX,molesports.com
-DOMAIN-SUFFIX,msgamestudios.com
 DOMAIN-SUFFIX,muvluv-girls-garden.com
 DOMAIN-SUFFIX,mysims.com
 DOMAIN-SUFFIX,mysimsracing.com
@@ -588,7 +572,6 @@ DOMAIN-SUFFIX,optifine.net
 DOMAIN-SUFFIX,origin-a.akamaihd.net
 DOMAIN-SUFFIX,origin.com
 DOMAIN-SUFFIX,origin.tv
-DOMAIN-SUFFIX,orithegame.com
 DOMAIN-SUFFIX,overwatch.nosdn.127.net
 DOMAIN-SUFFIX,pandanet-igs.com
 DOMAIN-SUFFIX,papermc.io
@@ -672,7 +655,6 @@ DOMAIN-SUFFIX,rbxtrk.com
 DOMAIN-SUFFIX,rdatasrv.net
 DOMAIN-SUFFIX,reachthefinals.com
 DOMAIN-SUFFIX,realityscan.com
-DOMAIN-SUFFIX,renovacionxboxlive.com
 DOMAIN-SUFFIX,resella.jp
 DOMAIN-SUFFIX,resellablue.com
 DOMAIN-SUFFIX,rgmerch.io
@@ -846,7 +828,6 @@ DOMAIN-SUFFIX,take2games.com
 DOMAIN-SUFFIX,tarkov.com
 DOMAIN-SUFFIX,teamfighttactics.com
 DOMAIN-SUFFIX,teamneedforspeed.com
-DOMAIN-SUFFIX,tellmewhygame.com
 DOMAIN-SUFFIX,tellstones.com
 DOMAIN-SUFFIX,thedreadwolfrises.com
 DOMAIN-SUFFIX,thelegendarystarfy.com
@@ -931,28 +912,6 @@ DOMAIN-SUFFIX,wplace.live
 DOMAIN-SUFFIX,wtmobile.com
 DOMAIN-SUFFIX,www4-static.gog-statics.com
 DOMAIN-SUFFIX,xbox
-DOMAIN-SUFFIX,xbox.co
-DOMAIN-SUFFIX,xbox.com
-DOMAIN-SUFFIX,xbox.eu
-DOMAIN-SUFFIX,xbox.org
-DOMAIN-SUFFIX,xbox360.co
-DOMAIN-SUFFIX,xbox360.com
-DOMAIN-SUFFIX,xbox360.eu
-DOMAIN-SUFFIX,xbox360.org
-DOMAIN-SUFFIX,xboxab.com
-DOMAIN-SUFFIX,xboxab.net
-DOMAIN-SUFFIX,xboxgamepass.com
-DOMAIN-SUFFIX,xboxgamestudios.com
-DOMAIN-SUFFIX,xboxlive.cn
-DOMAIN-SUFFIX,xboxlive.com
-DOMAIN-SUFFIX,xboxone.co
-DOMAIN-SUFFIX,xboxone.com
-DOMAIN-SUFFIX,xboxone.eu
-DOMAIN-SUFFIX,xboxplayanywhere.com
-DOMAIN-SUFFIX,xboxservice.com
-DOMAIN-SUFFIX,xboxservices.com
-DOMAIN-SUFFIX,xboxstudios.com
-DOMAIN-SUFFIX,xbx.lv
 DOMAIN-SUFFIX,xdsummit.com
 DOMAIN-SUFFIX,xenoblade.com
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn

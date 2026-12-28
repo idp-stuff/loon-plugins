@@ -21,7 +21,6 @@ DOMAIN,api.github.com
 DOMAIN,api.hunyuan.cloud.tencent.com
 DOMAIN,api.inferera.com
 DOMAIN,api.modelarts-maas.com
-DOMAIN,api.msn.com
 DOMAIN,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
 DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com
 DOMAIN,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
@@ -32,7 +31,6 @@ DOMAIN,ark.ap-southeast.bytepluses.com
 DOMAIN,ark.cn-beijing.volces.com
 DOMAIN,asia-northeast1-texttospeech.googleapis.com
 DOMAIN,asia-southeast1-texttospeech.googleapis.com
-DOMAIN,assets.msn.com
 DOMAIN,avatar-hci.xfyousheng.com
 DOMAIN,avatarcdn.xfyousheng.com
 DOMAIN,aws-language-servers.us-east-1.amazonaws.com
@@ -40,7 +38,6 @@ DOMAIN,aws-toolkit-language-servers.amazonaws.com
 DOMAIN,bailian.console.aliyun.com
 DOMAIN,bing-shopping.microsoft-falcon.io
 DOMAIN,biz.peiyinapp.com
-DOMAIN,browser-intake-datadoghq.com
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,build.nvidia.com
 DOMAIN,cbm01.cn-huabei-1.xf-yun.com
@@ -95,8 +92,6 @@ DOMAIN,forwarder.workos.com
 DOMAIN,frontend-apps-multi-region.workos.com
 DOMAIN,frontier-sg.capcut.com
 DOMAIN,frontier.jianying.com
-DOMAIN,gateway.bingviz.microsoft.net
-DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,hunyuan.tencentcloudapi.com
 DOMAIN,idetoolkits-hostedfiles.amazonaws.com
@@ -125,12 +120,9 @@ DOMAIN,nls-gateway-cn-shenzhen.aliyuncs.com
 DOMAIN,nls-meta.cn-shanghai.aliyuncs.com
 DOMAIN,northamerica-northeast1-texttospeech.googleapis.com
 DOMAIN,nos.netease.com
-DOMAIN,odc.officeapps.live.com
-DOMAIN,openai-api.arkoselabs.com
 DOMAIN,openai.qualtrics.com
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,openapi.youdao.com
 DOMAIN,openspeech.bytedance.com
 DOMAIN,openstorage.xfyousheng.com
@@ -159,7 +151,6 @@ DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
 DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com
 DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
 DOMAIN,production-copilot-host.webpubsub.azure.com
-DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,q-developer-integration.us-east-1.api.aws
 DOMAIN,qanything.ai
 DOMAIN,qanything.youdao.com
@@ -189,9 +180,7 @@ DOMAIN,sso.xfyun.cn
 DOMAIN,static-oiioii-sg.hogiai.cn
 DOMAIN,static-openstorage.xfyousheng.com
 DOMAIN,static.aiquickdraw.com
-DOMAIN,static.cloudflareinsights.com
 DOMAIN,storage.googleapis.com
-DOMAIN,sydney.bing.com
 DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
 DOMAIN,tempfile.aiquickdraw.com
 DOMAIN,tempfile.redpandaai.co
@@ -273,7 +262,6 @@ DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aihubmix.com
 DOMAIN-SUFFIX,aiva.ai
-DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,ampworkers.com
 DOMAIN-SUFFIX,ant.dev
@@ -291,7 +279,6 @@ DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,artificialanalysis.ai
 DOMAIN-SUFFIX,augmentcode.com
-DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,aws.dev
 DOMAIN-SUFFIX,awsapps.com
 DOMAIN-SUFFIX,awsstatic.com
@@ -307,8 +294,6 @@ DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,chatglm.cn
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,chatterfly.cn
 DOMAIN-SUFFIX,chatterflycdn.com
@@ -328,7 +313,6 @@ DOMAIN-SUFFIX,claudepages.dev
 DOMAIN-SUFFIX,claudestudio.com
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,clawhub.ai
-DOMAIN-SUFFIX,client-api.arkoselabs.com
 DOMAIN-SUFFIX,cline.bot
 DOMAIN-SUFFIX,clipdrop.co
 DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
@@ -423,13 +407,10 @@ DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,higgsfield.ai
 DOMAIN-SUFFIX,hivoice.cn
-DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,hunyuan.tencent.com
-DOMAIN-SUFFIX,identrust.com
 DOMAIN-SUFFIX,ideogram.ai
 DOMAIN-SUFFIX,inflection.ai
-DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,interface.feedback
 DOMAIN-SUFFIX,invideo.io
 DOMAIN-SUFFIX,jasper.ai
@@ -442,7 +423,6 @@ DOMAIN-SUFFIX,kiro.dev
 DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,krea.ai
 DOMAIN-SUFFIX,langchain.com
-DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,lcicat.org
 DOMAIN-SUFFIX,lcicollections.org
 DOMAIN-SUFFIX,leonardo.ai
@@ -502,19 +482,13 @@ DOMAIN-SUFFIX,notegpt.jp
 DOMAIN-SUFFIX,nousresearch.com
 DOMAIN-SUFFIX,novelai.net
 DOMAIN-SUFFIX,novita.ai
-DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaistatsig.com
-DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,observeit.net
 DOMAIN-SUFFIX,oiioii.ai
 DOMAIN-SUFFIX,oiioii.art
 DOMAIN-SUFFIX,oiioii.tv
 DOMAIN-SUFFIX,ollama.com
-DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
-DOMAIN-SUFFIX,openaiapi-site.azureedge.net
-DOMAIN-SUFFIX,openaicom.imgix.net
 DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
@@ -590,7 +564,6 @@ DOMAIN-SUFFIX,stableaudio.com
 DOMAIN-SUFFIX,starling.zijieapi.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,stepfun.ai
-DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,synthesia.io
@@ -620,7 +593,6 @@ DOMAIN-SUFFIX,tts.speech.azure.us
 DOMAIN-SUFFIX,tts.speech.microsoft.com
 DOMAIN-SUFFIX,tunee.ai
 DOMAIN-SUFFIX,tunee.net
-DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,typecast.ai
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,udio.com
@@ -665,8 +637,6 @@ DOMAIN-KEYWORD,sentry
 DOMAIN-KEYWORD,sift
 URL-REGEX,https://www\.google\.com/.*continue=https://gemini\.google\.com.+
 IP-CIDR,160.79.104.0/21,no-resolve
-IP-CIDR,24.199.123.28/32,no-resolve
-IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve
 IP-ASN,399358,no-resolve
