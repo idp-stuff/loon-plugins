@@ -761,3 +761,5 @@ USER-AGENT,OneDrive*
 USER-AGENT,OneDriveiOSApp*
 PROCESS-NAME,OneDrive
 PROCESS-NAME,OneDriveUpdater
+USER-AGENT,Microsoft*
+DOMAIN-KEYWORD,officecdn
