@@ -1044,7 +1044,3 @@ IP-CIDR,208.64.200.0/22,no-resolve
 IP-CIDR,208.78.164.0/22,no-resolve
 IP-CIDR,45.121.184.0/24,no-resolve
 # merged 2026-12-28
-DOMAIN-SUFFIX,cfm.qq.com
-DOMAIN-SUFFIX,cf.qq.com
-DOMAIN-KEYWORD,cfm
-DOMAIN-SUFFIX,wr.pvp.net
