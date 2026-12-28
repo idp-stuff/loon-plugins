@@ -9,13 +9,9 @@ DOMAIN,ai.developer.meta.com
 DOMAIN,ai.youdao.com
 DOMAIN,ai.zhaomi.cn
 DOMAIN,aicloud-fe.ydstatic.com
-DOMAIN,aicode.googleapis.com
-DOMAIN,aida.googleapis.com
 DOMAIN,aigc.s3.amazonaws.com
 DOMAIN,aip.baidubce.com
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
-DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
-DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,api-dx.xf-yun.com
@@ -101,7 +97,6 @@ DOMAIN,frontier-sg.capcut.com
 DOMAIN,frontier.jianying.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
-DOMAIN,geller-pa.googleapis.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,hunyuan.tencentcloudapi.com
 DOMAIN,idetoolkits-hostedfiles.amazonaws.com
@@ -112,7 +107,6 @@ DOMAIN,images.workoscdn.com
 DOMAIN,img-1336283408.cos.accelerate.myqcloud.com
 DOMAIN,integrate.api.nvidia.com
 DOMAIN,kieai.redpandaai.co
-DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,lf3-lv-buz.vlabstatic.com
 DOMAIN,liblibai-online.liblib.cloud
 DOMAIN,liblibai-web-static.liblib.cloud
@@ -159,7 +153,6 @@ DOMAIN,peiyin.xunfei.cn
 DOMAIN,peiyinshenqi-1254161078.file.myqcloud.com
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
-DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
 DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
 DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
@@ -174,7 +167,6 @@ DOMAIN,qcdn.zhaomi.cn
 DOMAIN,qianfan.baidubce.com
 DOMAIN,qncdn-file.zhaomi.cn
 DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
-DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,runway-static-assets.s3.amazonaws.com
 DOMAIN,seko-resource.sensetime.com
@@ -277,8 +269,6 @@ DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai-indeed.com
 DOMAIN-SUFFIX,ai.cloudflare.com
 DOMAIN-SUFFIX,ai.com
-DOMAIN-SUFFIX,ai.dev
-DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aihubmix.com
@@ -695,3 +685,13 @@ PROCESS-NAME,claude
 PROCESS-NAME,codex
 PROCESS-NAME,cursor
 PROCESS-NAME,windsurf
+
+# Updated 2026-12-28 daily check, deduped
+DOMAIN-SUFFIX,aicode.googleapis.com
+DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
