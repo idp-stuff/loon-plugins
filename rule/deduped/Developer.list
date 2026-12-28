@@ -36,8 +36,6 @@ DOMAIN-SUFFIX,atlassian.com
 DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,badgen.net
 DOMAIN-SUFFIX,bintray.com
-DOMAIN-SUFFIX,bisheng.cn
-DOMAIN-SUFFIX,bishengcompiler.cn
 DOMAIN-SUFFIX,bitvise.com
 DOMAIN-SUFFIX,blogoverflow.com
 DOMAIN-SUFFIX,bmonkeys.net
@@ -137,7 +135,6 @@ DOMAIN-SUFFIX,gitlab-static.net
 DOMAIN-SUFFIX,gitlab.com
 DOMAIN-SUFFIX,gitlab.io
 DOMAIN-SUFFIX,gitlab.net
-DOMAIN-SUFFIX,gneec.com.cn
 DOMAIN-SUFFIX,gnome.org
 DOMAIN-SUFFIX,gnu.org
 DOMAIN-SUFFIX,godbolt.org
@@ -149,10 +146,8 @@ DOMAIN-SUFFIX,haskell.org
 DOMAIN-SUFFIX,haskellstack.org
 DOMAIN-SUFFIX,hex.pm
 DOMAIN-SUFFIX,hexdocs.pm
-DOMAIN-SUFFIX,hiascend.cn
 DOMAIN-SUFFIX,hikunpeng.cn
 DOMAIN-SUFFIX,hikunpeng.com.cn
-DOMAIN-SUFFIX,hisilicon.com.cn
 DOMAIN-SUFFIX,hivepress.io
 DOMAIN-SUFFIX,hyper.is
 DOMAIN-SUFFIX,hyperscan.io
@@ -216,7 +211,6 @@ DOMAIN-SUFFIX,maven.org
 DOMAIN-SUFFIX,mcr.microsoft.com
 DOMAIN-SUFFIX,medium.com
 DOMAIN-SUFFIX,metacpan.org
-DOMAIN-SUFFIX,mindspore.cn
 DOMAIN-SUFFIX,mingw.org
 DOMAIN-SUFFIX,mobatek.net
 DOMAIN-SUFFIX,mochajs.org
