@@ -1,0 +1,12 @@
+# NAME: Apple智能
+# Apple Intelligence PCC + Siri ChatGPT, 2026-12-29
+# No policy in file
+
+DOMAIN,mask-api.icloud.com
+DOMAIN-SUFFIX,mask-api.icloud.com
+DOMAIN,mask-api.fe.apple-dns.net
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,openai.com
