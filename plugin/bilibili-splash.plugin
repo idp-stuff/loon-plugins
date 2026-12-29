@@ -9,7 +9,7 @@
 DOMAIN,cm.bilibili.com,REJECT
 
 [Script]
-http-response ^https://app\.bilibili\.com/x/v2/splash/(list|show|brand/list|event/list2) script-path=https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/script/bilibili-splash.js, requires-body=true, timeout=10, tag=B站开屏拦截
+http-response ^https://app\.bilibili\.com/x/v2/splash/list script-path=https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/script/bilibili-splash.js, requires-body=true, timeout=10, tag=B站开屏拦截
 
 [Mitm]
 hostname = app.bilibili.com
