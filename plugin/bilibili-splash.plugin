@@ -1,0 +1,15 @@
+#!name=B站开屏广告拦截
+#!desc=拦截 Bilibili 开屏广告（splash/list、splash/show）并 REJECT 广告投放域名 cm.bilibili.com。需开启 MitM 并信任证书。
+#!author=肉包
+#!icon=https://raw.githubusercontent.com/sooyaaabo/Loon/main/Icon/App-Icon/Bilibili.png
+#!system=iOS,iPadOS
+#!tag=Bilibili,去广告
+
+[Rule]
+DOMAIN,cm.bilibili.com,REJECT
+
+[Script]
+http-response ^https://app\.bilibili\.com/x/v2/splash/(list|show) script-path=https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/script/bilibili-splash.js, requires-body=true, timeout=10, tag=B站开屏拦截
+
+[Mitm]
+hostname = app.bilibili.com
