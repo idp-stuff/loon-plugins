@@ -1,1 +1,0 @@
-$done({response: {status: 200, headers: {"Content-Type": "application/json"}, body: JSON.stringify({code: 0, message: "0", ttl: 1, data: {list: [], max_time: 0, min_interval: 31536000, pull_interval: 31536000}})}});
