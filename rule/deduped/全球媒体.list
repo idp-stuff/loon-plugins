@@ -74,6 +74,9 @@ DOMAIN,vs-cmaf-push-uk-live.akamaized.net
 DOMAIN,youtubei.googleapis.com
 DOMAIN,yt3.ggpht.com
 DOMAIN-SUFFIX,112263.com
+DOMAIN-SUFFIX,123av.com
+DOMAIN-SUFFIX,123av.me
+DOMAIN-SUFFIX,123av.org
 DOMAIN-SUFFIX,20thcenturystudios.com.au
 DOMAIN-SUFFIX,20thcenturystudios.com.br
 DOMAIN-SUFFIX,20thcenturystudios.jp
@@ -668,6 +671,7 @@ DOMAIN-SUFFIX,italkbbtv.com
 DOMAIN-SUFFIX,itv.com
 DOMAIN-SUFFIX,itvstatic.com
 DOMAIN-SUFFIX,iwara.tv
+DOMAIN-SUFFIX,jable.tv
 DOMAIN-SUFFIX,japonx.com
 DOMAIN-SUFFIX,japonx.net
 DOMAIN-SUFFIX,japonx.tv
@@ -676,6 +680,8 @@ DOMAIN-SUFFIX,japronx.com
 DOMAIN-SUFFIX,japronx.net
 DOMAIN-SUFFIX,japronx.tv
 DOMAIN-SUFFIX,japronx.vip
+DOMAIN-SUFFIX,javbus.com
+DOMAIN-SUFFIX,javdb.com
 DOMAIN-SUFFIX,joeswall.com
 DOMAIN-SUFFIX,joinmaidez.com
 DOMAIN-SUFFIX,kakao.co.kr
@@ -720,6 +726,12 @@ DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,meridian.net
 DOMAIN-SUFFIX,mewatch.sg
 DOMAIN-SUFFIX,mickey.tv
+DOMAIN-SUFFIX,missav.ai
+DOMAIN-SUFFIX,missav.com
+DOMAIN-SUFFIX,missav.live
+DOMAIN-SUFFIX,missav.uno
+DOMAIN-SUFFIX,missav.vip
+DOMAIN-SUFFIX,missav.ws
 DOMAIN-SUFFIX,moov.hk
 DOMAIN-SUFFIX,moviesanywhere.com
 DOMAIN-SUFFIX,msnbc.com
@@ -777,6 +789,7 @@ DOMAIN-SUFFIX,nbcuni.com
 DOMAIN-SUFFIX,nbys.tv
 DOMAIN-SUFFIX,nbys1.tv
 DOMAIN-SUFFIX,nbyy.tv
+DOMAIN-SUFFIX,netflav.com
 DOMAIN-SUFFIX,netflix.ca
 DOMAIN-SUFFIX,netflix.com
 DOMAIN-SUFFIX,netflix.com.edgesuite.net
@@ -916,6 +929,7 @@ DOMAIN-SUFFIX,realamericanstories.org
 DOMAIN-SUFFIX,realamericanstories.tv
 DOMAIN-SUFFIX,realmilwaukeenow.com
 DOMAIN-SUFFIX,recode.net
+DOMAIN-SUFFIX,redtube.com
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,rprimelab.com
 DOMAIN-SUFFIX,rthk.hk
@@ -941,6 +955,7 @@ DOMAIN-SUFFIX,socdm.com
 DOMAIN-SUFFIX,sorcerersarena.com
 DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,spaindisney.com
+DOMAIN-SUFFIX,spankbang.com
 DOMAIN-SUFFIX,speeddreamride.com
 DOMAIN-SUFFIX,speedfantasybid.com
 DOMAIN-SUFFIX,speedracegear.com
@@ -954,6 +969,7 @@ DOMAIN-SUFFIX,static-qobuz.com
 DOMAIN-SUFFIX,staticasiafox.akamaized.net
 DOMAIN-SUFFIX,streaks.jp
 DOMAIN-SUFFIX,streamingdisney.net
+DOMAIN-SUFFIX,supjav.com
 DOMAIN-SUFFIX,syfy.com
 DOMAIN-SUFFIX,teenchoice.com
 DOMAIN-SUFFIX,telemundo.com
@@ -1072,7 +1088,11 @@ DOMAIN-SUFFIX,wofl.tv
 DOMAIN-SUFFIX,woflthenewsstation.com
 DOMAIN-SUFFIX,wogx.com
 DOMAIN-SUFFIX,wwwhuluplus.com
+DOMAIN-SUFFIX,xhamster.com
+DOMAIN-SUFFIX,xnxx.com
+DOMAIN-SUFFIX,xvideos.com
 DOMAIN-SUFFIX,yb.uncn.jp
+DOMAIN-SUFFIX,youporn.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.co
