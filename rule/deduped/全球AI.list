@@ -2,6 +2,7 @@
 # Deduped from original subscription, 879 -> 694 rules
 # Meta AI / Muse domains moved to Muse set
 # No policy in file; assign policy when subscribing in Loon
+# Updated 2026-12-28 daily check, deduped
 
 DOMAIN,agent.xfyun.cn
 DOMAIN,ai-gateway.vercel.sh
@@ -655,8 +656,6 @@ PROCESS-NAME,claude
 PROCESS-NAME,codex
 PROCESS-NAME,cursor
 PROCESS-NAME,windsurf
-
-# Updated 2026-12-28 daily check, deduped
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
@@ -665,5 +664,8 @@ DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
-DOMAIN,stitch.googleapis.com
-DOMAIN-SUFFIX,stitch.google.com
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,jetski-webchannel.googleapis.com
+DOMAIN,lh3.googleusercontent.com
+DOMAIN-SUFFIX,doubao.link
+PROCESS-NAME,agy

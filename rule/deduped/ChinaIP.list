@@ -1,6 +1,7 @@
 # NAME: ChinaIP
 # Deduped from original subscription, 21081 -> 10628 rules
 # No policy in file; assign policy when subscribing in Loon
+# Loyalsoldier cncidr merged 2026-12-28, deduped
 
 IP-CIDR,1.1.10.0/23,no-resolve
 IP-CIDR,1.1.12.0/22,no-resolve
@@ -10626,7 +10627,6 @@ IP-ASN,9819,no-resolve
 IP-ASN,9886,no-resolve
 IP-ASN,9929,no-resolve
 IP-ASN,9939,no-resolve
-# Loyalsoldier cncidr merged 2026-12-28, deduped
 IP-CIDR,27.0.132.0/22,no-resolve
 IP-CIDR,36.51.224.0/23,no-resolve
 IP-CIDR,36.51.226.0/24,no-resolve
@@ -11710,3 +11710,4 @@ IP-CIDR6,240b:e002::/31,no-resolve
 IP-CIDR6,240b:e004::/30,no-resolve
 IP-CIDR6,240b:e008::/29,no-resolve
 IP-CIDR6,240b:e010::/32,no-resolve
+IP-CIDR,211.91.0.0/17,no-resolve

@@ -1,6 +1,8 @@
 # NAME: Google
 # Deduped from original subscription, 1244 -> 1104 rules
 # No policy in file; assign policy when subscribing in Loon
+# Loyalsoldier google merged 2026-12-28, deduped
+# Updated 2026-12-28 daily check, deduped
 
 DOMAIN,2mdn.net
 DOMAIN,aicode.clients.google.com
@@ -705,7 +707,6 @@ DOMAIN-SUFFIX,google.vg
 DOMAIN-SUFFIX,google.vu
 DOMAIN-SUFFIX,google.ws
 DOMAIN-SUFFIX,googleacquisitionmigration.com
-DOMAIN-SUFFIX,googleadapis.l.google.com
 DOMAIN-SUFFIX,googleads-cn.com
 DOMAIN-SUFFIX,googleads.com
 DOMAIN-SUFFIX,googleadservices-cn.com
@@ -1096,10 +1097,7 @@ PROCESS-NAME,com.android.vending
 PROCESS-NAME,com.google.android.gms
 PROCESS-NAME,com.google.android.gsf
 PROCESS-NAME,com.google.android.play.games
-# Loyalsoldier google merged 2026-12-28, deduped
 DOMAIN-SUFFIX,redirector.c.youtubeeducation.com
-
-# Updated 2026-12-28 daily check, deduped
 DOMAIN,aicode.googleapis.com
 DOMAIN,aida.googleapis.com
 DOMAIN,aisandbox-pa.googleapis.com
@@ -1112,3 +1110,5 @@ DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.google.dev
+DOMAIN,stitch.googleapis.com
+DOMAIN-SUFFIX,stitch.google.com
