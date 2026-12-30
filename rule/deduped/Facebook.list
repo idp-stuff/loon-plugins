@@ -91,6 +91,7 @@ DOMAIN-SUFFIX,facebookdevelopers.com
 DOMAIN-SUFFIX,internalfb.com
 DOMAIN,fbexternal-a.akamaihd.net
 DOMAIN,fbstatic-a.akamaihd.net
+DOMAIN,graph.facebook.com
 DOMAIN,instagramstatic-a.akamaihd.net
 DOMAIN-SUFFIX,facebook.at
 DOMAIN-SUFFIX,facebook.be
