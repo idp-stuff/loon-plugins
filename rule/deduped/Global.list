@@ -2,6 +2,8 @@
 # Source: Loyalsoldier/clash-rules proxy.txt
 # Deduped against existing sets, 26944 -> 20237 rules
 # No policy in file; assign policy when subscribing in Loon
+# Loyalsoldier gfw merged 2026-12-28, deduped
+# Loyalsoldier tld-not-cn merged 2026-12-28, deduped
 
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
@@ -6040,7 +6042,6 @@ DOMAIN-SUFFIX,erosberry.com
 DOMAIN-SUFFIX,eroshiko.net
 DOMAIN-SUFFIX,erotelki.org
 DOMAIN-SUFFIX,erotera.blogo.jp
-DOMAIN-SUFFIX,eroterest.net
 DOMAIN-SUFFIX,erothots.co
 DOMAIN-SUFFIX,erotic-artsites.com
 DOMAIN-SUFFIX,erotic-hentai.com
@@ -6311,7 +6312,6 @@ DOMAIN-SUFFIX,fanza.jp
 DOMAIN-SUFFIX,fap-xxx.com
 DOMAIN-SUFFIX,fap18.net
 DOMAIN-SUFFIX,fap666.com
-DOMAIN-SUFFIX,fapality.com
 DOMAIN-SUFFIX,fapdude.com
 DOMAIN-SUFFIX,fapello.com
 DOMAIN-SUFFIX,faperoni.com
@@ -6696,7 +6696,6 @@ DOMAIN-SUFFIX,free.com.tw
 DOMAIN-SUFFIX,free00.com
 DOMAIN-SUFFIX,free18.net
 DOMAIN-SUFFIX,free64all.com
-DOMAIN-SUFFIX,freeadultcomix.com
 DOMAIN-SUFFIX,freeadultgames.tv
 DOMAIN-SUFFIX,freeanimalporn.net
 DOMAIN-SUFFIX,freearabsexx.com
@@ -8846,7 +8845,6 @@ DOMAIN-SUFFIX,immidio.com
 DOMAIN-SUFFIX,immoral.jp
 DOMAIN-SUFFIX,immxd.com
 DOMAIN-SUFFIX,imod.com
-DOMAIN-SUFFIX,impact-ad.jp
 DOMAIN-SUFFIX,impactdesignhub.com
 DOMAIN-SUFFIX,imperiodefamosas.com
 DOMAIN-SUFFIX,improd.works
@@ -13513,7 +13511,6 @@ DOMAIN-SUFFIX,porn.com
 DOMAIN-SUFFIX,porn.to
 DOMAIN-SUFFIX,porn.xxx
 DOMAIN-SUFFIX,porn2012.com
-DOMAIN-SUFFIX,porn300.com
 DOMAIN-SUFFIX,porn300.online
 DOMAIN-SUFFIX,porn34.me
 DOMAIN-SUFFIX,porn3dgalleries.com
@@ -13567,7 +13564,6 @@ DOMAIN-SUFFIX,porndoe.com
 DOMAIN-SUFFIX,porndoepremium.com
 DOMAIN-SUFFIX,porndork.com
 DOMAIN-SUFFIX,porndr.com
-DOMAIN-SUFFIX,porndroids.com
 DOMAIN-SUFFIX,porndude2.com
 DOMAIN-SUFFIX,porndudecasting.com
 DOMAIN-SUFFIX,pornelephant.com
@@ -13786,7 +13782,6 @@ DOMAIN-SUFFIX,porntn.com
 DOMAIN-SUFFIX,porntop.com
 DOMAIN-SUFFIX,porntoplinks.com
 DOMAIN-SUFFIX,porntrex.com
-DOMAIN-SUFFIX,porntry.com
 DOMAIN-SUFFIX,porntsunami.com
 DOMAIN-SUFFIX,porntube.com
 DOMAIN-SUFFIX,porntubent.com
@@ -15176,7 +15171,6 @@ DOMAIN-SUFFIX,sexxxxfilms.com
 DOMAIN-SUFFIX,sexy-babe-pics.com
 DOMAIN-SUFFIX,sexy-beauties.com
 DOMAIN-SUFFIX,sexy-models.net
-DOMAIN-SUFFIX,sexy-more.com
 DOMAIN-SUFFIX,sexy-older-women.com
 DOMAIN-SUFFIX,sexy-photos.net
 DOMAIN-SUFFIX,sexy-torrents.com
@@ -18298,7 +18292,6 @@ DOMAIN-SUFFIX,vot.org
 DOMAIN-SUFFIX,vovo2000.com
 DOMAIN-SUFFIX,voxer.com
 DOMAIN-SUFFIX,voyeureye.com
-DOMAIN-SUFFIX,voyeurhit.com
 DOMAIN-SUFFIX,voyeurhouse.com
 DOMAIN-SUFFIX,voyeurmonkey.com
 DOMAIN-SUFFIX,voyeurpapa.com
@@ -20220,7 +20213,6 @@ DOMAIN-SUFFIX,zzdh808.com
 DOMAIN-SUFFIX,zzdh99.com
 DOMAIN-SUFFIX,zzgays.com
 DOMAIN-SUFFIX,zzycdz.com
-# Loyalsoldier gfw merged 2026-12-28, deduped
 DOMAIN-SUFFIX,a248.e.akamai.net
 DOMAIN-SUFFIX,about.gitlab.com
 DOMAIN-SUFFIX,addons.mozilla.org
@@ -20348,7 +20340,6 @@ DOMAIN-SUFFIX,www3.nhk.or.jp
 DOMAIN-SUFFIX,xijie.wordpress.com
 DOMAIN-SUFFIX,zh.ecdm.wikia.com
 DOMAIN-SUFFIX,zh.wikiquote.org
-# Loyalsoldier tld-not-cn merged 2026-12-28, deduped
 DOMAIN-SUFFIX,aaa
 DOMAIN-SUFFIX,aarp
 DOMAIN-SUFFIX,abb
