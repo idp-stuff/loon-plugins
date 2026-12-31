@@ -71,6 +71,14 @@
       const text = (location.href + '\n' + logs.join('\n')).slice(-3500);
       window.open('https://t.me/idpmusebot?text=' + encodeURIComponent(text), '_blank');
     });
+    mk('导出', () => {
+      const blob = new Blob([location.href + '\n' + logs.join('\n')], { type: 'text/plain' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'log-' + Date.now() + '.txt';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+    });
     mk('清空', () => { logs.length = 0; pre.textContent = ''; btn.textContent = '日志 0'; });
     mk('✕ 关闭', () => { panel.style.display = 'none'; btn.style.display = 'block'; }, 'margin-left:auto;background:rgba(255,59,48,.55);color:#fff;border-color:rgba(255,255,255,.4)');
     panel.appendChild(bar); panel.appendChild(pre);
@@ -79,7 +87,14 @@
       pre.textContent = logs.join('\n') || '(暂无日志)';
       panel.style.display = 'flex'; btn.style.display = 'none'; pre.scrollTop = pre.scrollHeight;
     };
-    document.body.appendChild(btn); document.body.appendChild(panel);
+    const sendBtn = document.createElement('button');
+    sendBtn.textContent = '发给肉包';
+    sendBtn.style.cssText = 'position:fixed;right:16px;bottom:150px;z-index:2147483647;background:rgba(10,132,255,.45);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 8px 32px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.4)';
+    sendBtn.onclick = () => {
+      const text = (location.href + '\n' + logs.join('\n')).slice(-3500);
+      window.open('https://t.me/idpmusebot?text=' + encodeURIComponent(text), '_blank');
+    };
+    document.body.appendChild(btn); document.body.appendChild(sendBtn); document.body.appendChild(panel);
   };
   if (document.body) build();
   else document.addEventListener('DOMContentLoaded', build);
