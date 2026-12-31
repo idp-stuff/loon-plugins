@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         日志查看器
 // @namespace    local.logviewer
-// @version      1.5
+// @version      1.6
 // @description  捕获 console 日志、JS 错误和 fetch/XHR 请求，页面右下角按钮查看
 // @match        *://*/*
 // @run-at       document-start
@@ -90,7 +90,7 @@
       setTimeout(() => URL.revokeObjectURL(a.href), 3000);
     });
     mk('清空', () => { logs.length = 0; pre.textContent = ''; btn.textContent = '日志 0'; });
-    mk('✕ 关闭', () => { panel.style.display = 'none'; btn.style.display = 'block'; }, '');
+    mk('关闭', () => { panel.style.display = 'none'; btn.style.display = 'block'; }, '');
     panel.appendChild(bar); panel.appendChild(pre);
     btn.onclick = () => {
       if (panel.style.display === 'flex') { panel.style.display = 'none'; return; }
