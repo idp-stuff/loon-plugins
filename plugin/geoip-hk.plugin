@@ -1,0 +1,9 @@
+#!name=GEOIP 分流·香港节点
+#!desc=GEOIP 全国家分流之香港节点部分（2个国家/地区），导入后在插件页策略选择绑定「香港节点」。插件规则排在订阅前，GEOIP 为 IP 兜底。
+#!author=肉包
+#!system=iOS,iPadOS
+#!tag=GEOIP,分流
+
+[Rule]
+GEOIP,HK,PROXY # 香港
+GEOIP,MO,PROXY # 澳门

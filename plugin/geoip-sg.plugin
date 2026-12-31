@@ -1,0 +1,54 @@
+#!name=GEOIP 分流·狮城节点
+#!desc=GEOIP 全国家分流之狮城节点部分（47个国家/地区），导入后在插件页策略选择绑定「狮城节点」。插件规则排在订阅前，GEOIP 为 IP 兜底。
+#!author=肉包
+#!system=iOS,iPadOS
+#!tag=GEOIP,分流
+
+[Rule]
+GEOIP,SG,PROXY # 新加坡
+GEOIP,MY,PROXY # 马来西亚
+GEOIP,TH,PROXY # 泰国
+GEOIP,VN,PROXY # 越南
+GEOIP,PH,PROXY # 菲律宾
+GEOIP,ID,PROXY # 印度尼西亚
+GEOIP,BN,PROXY # 文莱
+GEOIP,KH,PROXY # 柬埔寨
+GEOIP,LA,PROXY # 老挝
+GEOIP,MM,PROXY # 缅甸
+GEOIP,TL,PROXY # 东帝汶
+GEOIP,IN,PROXY # 印度
+GEOIP,PK,PROXY # 巴基斯坦
+GEOIP,BD,PROXY # 孟加拉国
+GEOIP,LK,PROXY # 斯里兰卡
+GEOIP,NP,PROXY # 尼泊尔
+GEOIP,BT,PROXY # 不丹
+GEOIP,MV,PROXY # 马尔代夫
+GEOIP,AF,PROXY # 阿富汗
+GEOIP,AU,PROXY # 澳大利亚
+GEOIP,NZ,PROXY # 新西兰
+GEOIP,PG,PROXY # 巴布亚新几内亚
+GEOIP,FJ,PROXY # 斐济
+GEOIP,SB,PROXY # 所罗门群岛
+GEOIP,VU,PROXY # 瓦努阿图
+GEOIP,NC,PROXY # 新喀里多尼亚
+GEOIP,PF,PROXY # 法属波利尼西亚
+GEOIP,WS,PROXY # 萨摩亚
+GEOIP,TO,PROXY # 汤加
+GEOIP,KI,PROXY # 基里巴斯
+GEOIP,FM,PROXY # 密克罗尼西亚
+GEOIP,MH,PROXY # 马绍尔群岛
+GEOIP,PW,PROXY # 帕劳
+GEOIP,NR,PROXY # 瑙鲁
+GEOIP,TV,PROXY # 图瓦卢
+GEOIP,CK,PROXY # 库克群岛
+GEOIP,NU,PROXY # 纽埃
+GEOIP,AS,PROXY # 美属萨摩亚
+GEOIP,GU,PROXY # 关岛
+GEOIP,MP,PROXY # 北马里亚纳群岛
+GEOIP,WF,PROXY # 瓦利斯和富图纳
+GEOIP,TK,PROXY # 托克劳
+GEOIP,NF,PROXY # 诺福克岛
+GEOIP,PN,PROXY # 皮特凯恩群岛
+GEOIP,CC,PROXY # 科科斯群岛
+GEOIP,CX,PROXY # 圣诞岛
+GEOIP,HM,PROXY # 赫德岛和麦克唐纳群岛

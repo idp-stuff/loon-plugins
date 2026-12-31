@@ -1,0 +1,10 @@
+#!name=GEOIP 分流·日本节点
+#!desc=GEOIP 全国家分流之日本节点部分（3个国家/地区），导入后在插件页策略选择绑定「日本节点」。插件规则排在订阅前，GEOIP 为 IP 兜底。
+#!author=肉包
+#!system=iOS,iPadOS
+#!tag=GEOIP,分流
+
+[Rule]
+GEOIP,JP,PROXY # 日本
+GEOIP,MN,PROXY # 蒙古
+GEOIP,KP,PROXY # 朝鲜

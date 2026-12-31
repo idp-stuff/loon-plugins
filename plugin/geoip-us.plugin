@@ -1,0 +1,63 @@
+#!name=GEOIP 分流·美国节点
+#!desc=GEOIP 全国家分流之美国节点部分（56个国家/地区），导入后在插件页策略选择绑定「美国节点」。插件规则排在订阅前，GEOIP 为 IP 兜底。
+#!author=肉包
+#!system=iOS,iPadOS
+#!tag=GEOIP,分流
+
+[Rule]
+GEOIP,US,PROXY # 美国
+GEOIP,CA,PROXY # 加拿大
+GEOIP,MX,PROXY # 墨西哥
+GEOIP,GT,PROXY # 危地马拉
+GEOIP,BZ,PROXY # 伯利兹
+GEOIP,HN,PROXY # 洪都拉斯
+GEOIP,SV,PROXY # 萨尔瓦多
+GEOIP,NI,PROXY # 尼加拉瓜
+GEOIP,CR,PROXY # 哥斯达黎加
+GEOIP,PA,PROXY # 巴拿马
+GEOIP,CU,PROXY # 古巴
+GEOIP,DO,PROXY # 多米尼加
+GEOIP,HT,PROXY # 海地
+GEOIP,JM,PROXY # 牙买加
+GEOIP,BS,PROXY # 巴哈马
+GEOIP,TT,PROXY # 特立尼达和多巴哥
+GEOIP,BB,PROXY # 巴巴多斯
+GEOIP,LC,PROXY # 圣卢西亚
+GEOIP,GD,PROXY # 格林纳达
+GEOIP,VC,PROXY # 圣文森特和格林纳丁斯
+GEOIP,AG,PROXY # 安提瓜和巴布达
+GEOIP,DM,PROXY # 多米尼克
+GEOIP,KN,PROXY # 圣基茨和尼维斯
+GEOIP,PR,PROXY # 波多黎各
+GEOIP,VI,PROXY # 美属维尔京群岛
+GEOIP,VG,PROXY # 英属维尔京群岛
+GEOIP,KY,PROXY # 开曼群岛
+GEOIP,BM,PROXY # 百慕大
+GEOIP,GL,PROXY # 格陵兰
+GEOIP,AW,PROXY # 阿鲁巴
+GEOIP,CW,PROXY # 库拉索
+GEOIP,SX,PROXY # 圣马丁
+GEOIP,MF,PROXY # 法属圣马丁
+GEOIP,BL,PROXY # 圣巴泰勒米
+GEOIP,GP,PROXY # 瓜德罗普
+GEOIP,MQ,PROXY # 马提尼克
+GEOIP,TC,PROXY # 特克斯和凯科斯群岛
+GEOIP,AI,PROXY # 安圭拉
+GEOIP,MS,PROXY # 蒙特塞拉特
+GEOIP,BQ,PROXY # 荷兰加勒比
+GEOIP,BR,PROXY # 巴西
+GEOIP,AR,PROXY # 阿根廷
+GEOIP,CL,PROXY # 智利
+GEOIP,CO,PROXY # 哥伦比亚
+GEOIP,PE,PROXY # 秘鲁
+GEOIP,VE,PROXY # 委内瑞拉
+GEOIP,EC,PROXY # 厄瓜多尔
+GEOIP,BO,PROXY # 玻利维亚
+GEOIP,PY,PROXY # 巴拉圭
+GEOIP,UY,PROXY # 乌拉圭
+GEOIP,GY,PROXY # 圭亚那
+GEOIP,SR,PROXY # 苏里南
+GEOIP,GF,PROXY # 法属圭亚那
+GEOIP,FK,PROXY # 福克兰群岛
+GEOIP,UM,PROXY # 美国本土外小岛屿
+GEOIP,GS,PROXY # 南乔治亚和南桑威奇群岛
