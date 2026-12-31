@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         日志查看器
 // @namespace    local.logviewer
-// @version      1.2
+// @version      1.3
 // @description  捕获 console 日志、JS 错误和 fetch/XHR 请求，页面右下角按钮查看
 // @match        *://*/*
 // @run-at       document-start
@@ -69,9 +69,17 @@
     const pre = document.createElement('pre');
     pre.style.cssText = 'white-space:pre-wrap;word-break:break-all;margin:0;padding:12px;overflow:auto;flex:1';
     mk('复制', () => navigator.clipboard && navigator.clipboard.writeText(logs.join('\n')));
-    mk('发送给 Muse', () => {
-      const text = (location.href + '\n' + logs.join('\n')).slice(-3500);
-      window.open('https://t.me/idpmusebot?text=' + encodeURIComponent(text), '_blank');
+    mk('发送给 Muse', async () => {
+      const text = location.href + '\n' + logs.join('\n');
+      const file = new File([text], 'log-' + Date.now() + '.txt', { type: 'text/plain' });
+      if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
+        try { await navigator.share({ files: [file], title: '浏览器日志' }); return; } catch (e) { if (e.name === 'AbortError') return; }
+      }
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(file);
+      a.download = file.name;
+      a.click();
+      setTimeout(() => { URL.revokeObjectURL(a.href); location.href = 'hatch://'; }, 500);
     });
     mk('导出', () => {
       const blob = new Blob([location.href + '\n' + logs.join('\n')], { type: 'text/plain' });
