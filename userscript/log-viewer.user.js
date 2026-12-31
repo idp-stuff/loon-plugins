@@ -1,11 +1,13 @@
 // ==UserScript==
 // @name         日志查看器
 // @namespace    local.logviewer
-// @version      1.0
+// @version      1.1
 // @description  捕获 console 日志、JS 错误和 fetch/XHR 请求，页面右下角按钮查看
 // @match        *://*/*
 // @run-at       document-start
 // @grant        none
+// @updateURL    https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/userscript/log-viewer.user.js
+// @downloadURL  https://raw.githubusercontent.com/idp-stuff/loon-plugins/main/userscript/log-viewer.user.js
 // ==/UserScript==
 
 (function () {
