@@ -10,7 +10,6 @@ DOMAIN,aicode.clients6.google.com
 DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
-DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,alt1-mtalk.google.com
 DOMAIN,alt2-mtalk.google.com
 DOMAIN,alt3-mtalk.google.com
@@ -218,7 +217,6 @@ DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
 DOMAIN-SUFFIX,adwordsexpress.com
 DOMAIN-SUFFIX,ai.studio
-DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,analytics-alv.google.com
 DOMAIN-SUFFIX,analytics.admob.com
 DOMAIN-SUFFIX,analytics.google.com
@@ -402,7 +400,6 @@ DOMAIN-SUFFIX,dataliberation.org
 DOMAIN-SUFFIX,debug.com
 DOMAIN-SUFFIX,debugproject.com
 DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,deja.com
 DOMAIN-SUFFIX,deps.dev
 DOMAIN-SUFFIX,deps.info
@@ -469,8 +466,6 @@ DOMAIN-SUFFIX,gateway.dev
 DOMAIN-SUFFIX,gcp.gvt2.com
 DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,gemini.google
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,geotargetly-1a441.appspot.com
@@ -1105,10 +1100,7 @@ DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
 DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,geller-pa.googleapis.com
-DOMAIN,generativelanguage.googleapis.com
 DOMAIN,labstailwind.pa.googleapis.com
-DOMAIN,proactivebackend-pa.googleapis.com
-DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN,stitch.googleapis.com
