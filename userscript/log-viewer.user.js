@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         日志查看器
 // @namespace    local.logviewer
-// @version      1.1
+// @version      1.2
 // @description  捕获 console 日志、JS 错误和 fetch/XHR 请求，页面右下角按钮查看
 // @match        *://*/*
 // @run-at       document-start
@@ -89,14 +89,7 @@
       pre.textContent = logs.join('\n') || '(暂无日志)';
       panel.style.display = 'flex'; btn.style.display = 'none'; pre.scrollTop = pre.scrollHeight;
     };
-    const sendBtn = document.createElement('button');
-    sendBtn.textContent = '发送给 Muse';
-    sendBtn.style.cssText = 'position:fixed;right:16px;bottom:150px;z-index:2147483647;background:rgba(10,132,255,.45);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 8px 32px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.4)';
-    sendBtn.onclick = () => {
-      const text = (location.href + '\n' + logs.join('\n')).slice(-3500);
-      window.open('https://t.me/idpmusebot?text=' + encodeURIComponent(text), '_blank');
-    };
-    document.body.appendChild(btn); document.body.appendChild(sendBtn); document.body.appendChild(panel);
+    document.body.appendChild(btn); document.body.appendChild(panel);
   };
   if (document.body) build();
   else document.addEventListener('DOMContentLoaded', build);
