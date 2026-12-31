@@ -58,12 +58,12 @@
     const btn = document.createElement('button');
     btn.id = 'lv-btn';
     btn.textContent = '日志 0';
-    btn.style.cssText = 'position:fixed;right:12px;bottom:80px;z-index:2147483647;background:#111;color:#0f0;border:1px solid #0f0;border-radius:8px;padding:8px 12px;font-size:14px';
+    btn.style.cssText = 'position:fixed;right:16px;bottom:96px;z-index:2147483647;background:rgba(255,255,255,.18);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 8px 32px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.4)';
     const panel = document.createElement('div');
-    panel.style.cssText = 'position:fixed;inset:0;z-index:2147483647;background:rgba(0,0,0,.96);color:#0f0;font:12px monospace;display:none;flex-direction:column';
+    panel.style.cssText = 'position:fixed;inset:12px;z-index:2147483647;background:rgba(20,20,25,.55);-webkit-backdrop-filter:blur(30px) saturate(180%);backdrop-filter:blur(30px) saturate(180%);color:#e8ffe8;font:12px ui-monospace,monospace;display:none;flex-direction:column;border:1px solid rgba(255,255,255,.25);border-radius:28px;box-shadow:0 20px 60px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.3);overflow:hidden';
     const bar = document.createElement('div');
-    bar.style.cssText = 'display:flex;gap:8px;align-items:center;padding:14px 12px;background:#111;border-bottom:1px solid #0f0;flex:none';
-    const mk = (t, fn, style) => { const b = document.createElement('button'); b.textContent = t; b.style.cssText = 'padding:10px 14px;font-size:15px;border-radius:8px;border:1px solid #0f0;background:#222;color:#0f0;' + (style || ''); b.onclick = fn; bar.appendChild(b); return b; };
+    bar.style.cssText = 'display:flex;gap:8px;align-items:center;padding:14px 14px;background:rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.15);flex:none';
+    const mk = (t, fn, style) => { const b = document.createElement('button'); b.textContent = t; b.style.cssText = 'padding:9px 15px;font-size:15px;font-weight:600;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.15);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35);' + (style || ''); b.onclick = fn; bar.appendChild(b); return b; };
     const pre = document.createElement('pre');
     pre.style.cssText = 'white-space:pre-wrap;word-break:break-all;margin:0;padding:12px;overflow:auto;flex:1';
     mk('复制', () => navigator.clipboard && navigator.clipboard.writeText(logs.join('\n')));
@@ -72,7 +72,7 @@
       window.open('https://t.me/idpmusebot?text=' + encodeURIComponent(text), '_blank');
     });
     mk('清空', () => { logs.length = 0; pre.textContent = ''; btn.textContent = '日志 0'; });
-    mk('✕ 关闭', () => { panel.style.display = 'none'; btn.style.display = 'block'; }, 'margin-left:auto;background:#500;color:#fff;border-color:#f00;font-weight:bold');
+    mk('✕ 关闭', () => { panel.style.display = 'none'; btn.style.display = 'block'; }, 'margin-left:auto;background:rgba(255,59,48,.55);color:#fff;border-color:rgba(255,255,255,.4)');
     panel.appendChild(bar); panel.appendChild(pre);
     btn.onclick = () => {
       if (panel.style.display === 'flex') { panel.style.display = 'none'; return; }
