@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         日志查看器
 // @namespace    local.logviewer
-// @version      1.6
+// @version      1.7
 // @description  捕获 console 日志、JS 错误和 fetch/XHR 请求，页面右下角按钮查看
 // @match        *://*/*
 // @run-at       document-start
@@ -64,7 +64,7 @@
     const panel = document.createElement('div');
     panel.style.cssText = 'position:fixed;inset:12px;z-index:2147483647;background:rgba(20,20,25,.55);-webkit-backdrop-filter:blur(30px) saturate(180%);backdrop-filter:blur(30px) saturate(180%);color:#e8ffe8;font:12px ui-monospace,monospace;display:none;flex-direction:column;border:1px solid rgba(255,255,255,.25);border-radius:28px;box-shadow:0 20px 60px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.3);overflow:hidden';
     const bar = document.createElement('div');
-    bar.style.cssText = 'display:flex;gap:8px;align-items:center;padding:14px 14px;background:rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.15);flex:none';
+    bar.style.cssText = 'display:flex;gap:8px;align-items:center;padding:14px 14px calc(14px + env(safe-area-inset-bottom));background:rgba(255,255,255,.08);border-top:1px solid rgba(255,255,255,.15);flex:none';
     const mk = (t, fn, style) => { const b = document.createElement('button'); b.textContent = t; b.style.cssText = 'flex:1;height:42px;padding:0 4px;font-size:14px;font-weight:600;white-space:nowrap;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.15);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35);' + (style || ''); b.onclick = fn; bar.appendChild(b); return b; };
     const pre = document.createElement('pre');
     pre.style.cssText = 'white-space:pre-wrap;word-break:break-all;margin:0;padding:12px;overflow:auto;flex:1';
@@ -90,8 +90,9 @@
       setTimeout(() => URL.revokeObjectURL(a.href), 3000);
     });
     mk('清空', () => { logs.length = 0; pre.textContent = ''; btn.textContent = '日志 0'; });
+    mk('更新', () => location.reload());
     mk('关闭', () => { panel.style.display = 'none'; btn.style.display = 'block'; }, '');
-    panel.appendChild(bar); panel.appendChild(pre);
+    panel.appendChild(pre); panel.appendChild(bar);
     btn.onclick = () => {
       if (panel.style.display === 'flex') { panel.style.display = 'none'; return; }
       pre.textContent = logs.join('\n') || '(暂无日志)';
