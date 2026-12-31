@@ -1939,3 +1939,4 @@ PROCESS-NAME,com.apple.geod
 PROCESS-NAME,findmydevice-user-agent
 PROCESS-NAME,fmfd
 PROCESS-NAME,mapspushd
+DOMAIN,device-config.pcms.apple.com

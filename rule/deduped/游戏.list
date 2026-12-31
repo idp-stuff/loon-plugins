@@ -1,6 +1,7 @@
 # NAME: 游戏
 # Deduped from original subscription, 1342 -> 1041 rules
 # No policy in file; assign policy when subscribing in Loon
+# merged 2026-12-28
 
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -1000,4 +1001,4 @@ IP-CIDR,54.207.107.12/32
 IP-CIDR,54.207.168.84/32
 IP-CIDR,54.248.64.192/32
 IP-CIDR,54.94.196.47/32
-# merged 2026-12-28
+DOMAIN-SUFFIX,blzstatic.com
