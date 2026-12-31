@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         日志查看器
 // @namespace    local.logviewer
-// @version      1.9
+// @version      2.0
 // @description  捕获 console 日志、JS 错误和 fetch/XHR 请求，页面右下角按钮查看
 // @match        *://*/*
 // @run-at       document-start
@@ -48,8 +48,14 @@
   const XHR = XMLHttpRequest.prototype;
   const oopen = XHR.open, osend = XHR.send;
   XHR.open = function (method, url) { this.__lv = method + ' ' + url; return oopen.apply(this, arguments); };
-  XHR.send = function () {
-    push('XHR→', this.__lv);
+  XHR.send = function (body) {
+    let extra = '';
+    try {
+      if (body instanceof FormData) {
+        for (const [k, v] of body.entries()) extra += ` [${k}=${v && v.name ? v.name + ' ' + v.size + 'B' : v}]`;
+      } else if (typeof body === 'string') extra = ' ' + body.slice(0, 300);
+    } catch (e) {}
+    push('XHR→', this.__lv + extra);
     this.addEventListener('load', () => push('XHR←', `${this.status} ${this.__lv} ${String(this.responseText || '').slice(0, 300)}`));
     this.addEventListener('error', () => push('XHR✗', this.__lv));
     return osend.apply(this, arguments);
