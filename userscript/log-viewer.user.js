@@ -67,7 +67,7 @@
     const pre = document.createElement('pre');
     pre.style.cssText = 'white-space:pre-wrap;word-break:break-all;margin:0;padding:12px;overflow:auto;flex:1';
     mk('复制', () => navigator.clipboard && navigator.clipboard.writeText(logs.join('\n')));
-    mk('发给肉包', () => {
+    mk('发送给 Muse', () => {
       const text = (location.href + '\n' + logs.join('\n')).slice(-3500);
       window.open('https://t.me/idpmusebot?text=' + encodeURIComponent(text), '_blank');
     });
@@ -88,7 +88,7 @@
       panel.style.display = 'flex'; btn.style.display = 'none'; pre.scrollTop = pre.scrollHeight;
     };
     const sendBtn = document.createElement('button');
-    sendBtn.textContent = '发给肉包';
+    sendBtn.textContent = '发送给 Muse';
     sendBtn.style.cssText = 'position:fixed;right:16px;bottom:150px;z-index:2147483647;background:rgba(10,132,255,.45);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 8px 32px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.4)';
     sendBtn.onclick = () => {
       const text = (location.href + '\n' + logs.join('\n')).slice(-3500);
