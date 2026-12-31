@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         日志查看器
 // @namespace    local.logviewer
-// @version      2.0
+// @version      2.1
 // @description  捕获 console 日志、JS 错误和 fetch/XHR 请求，页面右下角按钮查看
 // @match        *://*/*
 // @run-at       document-start
@@ -53,13 +53,24 @@
     try {
       if (body instanceof FormData) {
         for (const [k, v] of body.entries()) extra += ` [${k}=${v && v.name ? v.name + ' ' + v.size + 'B' : v}]`;
-      } else if (typeof body === 'string') extra = ' ' + body.slice(0, 300);
+      } else if (typeof body === 'string') extra = ' ' + body.slice(0, 1000);
     } catch (e) {}
     push('XHR→', this.__lv + extra);
-    this.addEventListener('load', () => push('XHR←', `${this.status} ${this.__lv} ${String(this.responseText || '').slice(0, 300)}`));
+    this.addEventListener('load', () => push('XHR←', `${this.status} ${this.__lv} ${String(this.responseText || '').slice(0, 2000)}`));
     this.addEventListener('error', () => push('XHR✗', this.__lv));
     return osend.apply(this, arguments);
   };
+
+  document.addEventListener('change', e => {
+    const t = e.target;
+    if (t && t.type === 'file' && t.files && t.files[0]) push('选文件', t.files[0].name + ' ' + t.files[0].size + 'B');
+  }, true);
+  document.addEventListener('click', e => {
+    const t = e.target.closest && e.target.closest('button,a,input[type=submit]');
+    if (t) push('点击', (t.textContent || t.value || t.tagName).trim().slice(0, 50));
+  }, true);
+  window.addEventListener('hashchange', () => push('路由', location.hash));
+  push('页面', location.href + ' UA=' + navigator.userAgent);
 
   const build = () => {
     if (document.getElementById('lv-btn')) return;
