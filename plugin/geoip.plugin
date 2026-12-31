@@ -6,265 +6,265 @@
 
 [Rule]
 # 亚洲（50）
-GEOIP,CN,大陆网址 # 中国
-GEOIP,HK,香港节点 # 香港
-GEOIP,TW,台湾节点 # 台湾
-GEOIP,JP,日本节点 # 日本
-GEOIP,KR,韩国节点 # 韩国
-GEOIP,SG,狮城节点 # 新加坡
-GEOIP,MN,日本节点 # 蒙古
-GEOIP,KP,日本节点 # 朝鲜
-GEOIP,MY,狮城节点 # 马来西亚
-GEOIP,TH,狮城节点 # 泰国
-GEOIP,VN,狮城节点 # 越南
-GEOIP,PH,狮城节点 # 菲律宾
-GEOIP,ID,狮城节点 # 印度尼西亚
-GEOIP,BN,狮城节点 # 文莱
-GEOIP,KH,狮城节点 # 柬埔寨
-GEOIP,LA,狮城节点 # 老挝
-GEOIP,MM,狮城节点 # 缅甸
-GEOIP,TL,狮城节点 # 东帝汶
-GEOIP,IN,狮城节点 # 印度
-GEOIP,PK,狮城节点 # 巴基斯坦
-GEOIP,BD,狮城节点 # 孟加拉国
-GEOIP,LK,狮城节点 # 斯里兰卡
-GEOIP,NP,狮城节点 # 尼泊尔
-GEOIP,BT,狮城节点 # 不丹
-GEOIP,MV,狮城节点 # 马尔代夫
-GEOIP,AF,狮城节点 # 阿富汗
-GEOIP,KZ,欧洲节点 # 哈萨克斯坦
-GEOIP,KG,欧洲节点 # 吉尔吉斯斯坦
-GEOIP,TJ,欧洲节点 # 塔吉克斯坦
-GEOIP,TM,欧洲节点 # 土库曼斯坦
-GEOIP,UZ,欧洲节点 # 乌兹别克斯坦
-GEOIP,AE,欧洲节点 # 阿联酋
-GEOIP,SA,欧洲节点 # 沙特阿拉伯
-GEOIP,QA,欧洲节点 # 卡塔尔
-GEOIP,KW,欧洲节点 # 科威特
-GEOIP,OM,欧洲节点 # 阿曼
-GEOIP,BH,欧洲节点 # 巴林
-GEOIP,IL,欧洲节点 # 以色列
-GEOIP,PS,欧洲节点 # 巴勒斯坦
-GEOIP,LB,欧洲节点 # 黎巴嫩
-GEOIP,SY,欧洲节点 # 叙利亚
-GEOIP,IQ,欧洲节点 # 伊拉克
-GEOIP,IR,欧洲节点 # 伊朗
-GEOIP,YE,欧洲节点 # 也门
-GEOIP,JO,欧洲节点 # 约旦
-GEOIP,CY,欧洲节点 # 塞浦路斯
-GEOIP,GE,欧洲节点 # 格鲁吉亚
-GEOIP,AM,欧洲节点 # 亚美尼亚
-GEOIP,AZ,欧洲节点 # 阿塞拜疆
-GEOIP,MO,香港节点 # 澳门
+GEOIP,CN,大陆网址
+GEOIP,HK,香港节点
+GEOIP,TW,台湾节点
+GEOIP,JP,日本节点
+GEOIP,KR,韩国节点
+GEOIP,SG,狮城节点
+GEOIP,MN,日本节点
+GEOIP,KP,日本节点
+GEOIP,MY,狮城节点
+GEOIP,TH,狮城节点
+GEOIP,VN,狮城节点
+GEOIP,PH,狮城节点
+GEOIP,ID,狮城节点
+GEOIP,BN,狮城节点
+GEOIP,KH,狮城节点
+GEOIP,LA,狮城节点
+GEOIP,MM,狮城节点
+GEOIP,TL,狮城节点
+GEOIP,IN,狮城节点
+GEOIP,PK,狮城节点
+GEOIP,BD,狮城节点
+GEOIP,LK,狮城节点
+GEOIP,NP,狮城节点
+GEOIP,BT,狮城节点
+GEOIP,MV,狮城节点
+GEOIP,AF,狮城节点
+GEOIP,KZ,欧洲节点
+GEOIP,KG,欧洲节点
+GEOIP,TJ,欧洲节点
+GEOIP,TM,欧洲节点
+GEOIP,UZ,欧洲节点
+GEOIP,AE,欧洲节点
+GEOIP,SA,欧洲节点
+GEOIP,QA,欧洲节点
+GEOIP,KW,欧洲节点
+GEOIP,OM,欧洲节点
+GEOIP,BH,欧洲节点
+GEOIP,IL,欧洲节点
+GEOIP,PS,欧洲节点
+GEOIP,LB,欧洲节点
+GEOIP,SY,欧洲节点
+GEOIP,IQ,欧洲节点
+GEOIP,IR,欧洲节点
+GEOIP,YE,欧洲节点
+GEOIP,JO,欧洲节点
+GEOIP,CY,欧洲节点
+GEOIP,GE,欧洲节点
+GEOIP,AM,欧洲节点
+GEOIP,AZ,欧洲节点
+GEOIP,MO,香港节点
 
 # 欧洲（53）
-GEOIP,GB,欧洲节点 # 英国
-GEOIP,DE,欧洲节点 # 德国
-GEOIP,TR,欧洲节点 # 土耳其
-GEOIP,IT,欧洲节点 # 意大利
-GEOIP,FR,欧洲节点 # 法国
-GEOIP,ES,欧洲节点 # 西班牙
-GEOIP,PT,欧洲节点 # 葡萄牙
-GEOIP,NL,欧洲节点 # 荷兰
-GEOIP,BE,欧洲节点 # 比利时
-GEOIP,LU,欧洲节点 # 卢森堡
-GEOIP,CH,欧洲节点 # 瑞士
-GEOIP,AT,欧洲节点 # 奥地利
-GEOIP,IE,欧洲节点 # 爱尔兰
-GEOIP,DK,欧洲节点 # 丹麦
-GEOIP,SE,欧洲节点 # 瑞典
-GEOIP,NO,欧洲节点 # 挪威
-GEOIP,FI,欧洲节点 # 芬兰
-GEOIP,IS,欧洲节点 # 冰岛
-GEOIP,PL,欧洲节点 # 波兰
-GEOIP,CZ,欧洲节点 # 捷克
-GEOIP,SK,欧洲节点 # 斯洛伐克
-GEOIP,HU,欧洲节点 # 匈牙利
-GEOIP,RO,欧洲节点 # 罗马尼亚
-GEOIP,BG,欧洲节点 # 保加利亚
-GEOIP,GR,欧洲节点 # 希腊
-GEOIP,HR,欧洲节点 # 克罗地亚
-GEOIP,SI,欧洲节点 # 斯洛文尼亚
-GEOIP,RS,欧洲节点 # 塞尔维亚
-GEOIP,BA,欧洲节点 # 波黑
-GEOIP,ME,欧洲节点 # 黑山
-GEOIP,MK,欧洲节点 # 北马其顿
-GEOIP,AL,欧洲节点 # 阿尔巴尼亚
-GEOIP,EE,欧洲节点 # 爱沙尼亚
-GEOIP,LV,欧洲节点 # 拉脱维亚
-GEOIP,LT,欧洲节点 # 立陶宛
-GEOIP,BY,欧洲节点 # 白俄罗斯
-GEOIP,UA,欧洲节点 # 乌克兰
-GEOIP,MD,欧洲节点 # 摩尔多瓦
-GEOIP,RU,欧洲节点 # 俄罗斯
-GEOIP,MT,欧洲节点 # 马耳他
-GEOIP,AD,欧洲节点 # 安道尔
-GEOIP,MC,欧洲节点 # 摩纳哥
-GEOIP,LI,欧洲节点 # 列支敦士登
-GEOIP,SM,欧洲节点 # 圣马力诺
-GEOIP,VA,欧洲节点 # 梵蒂冈
-GEOIP,GI,欧洲节点 # 直布罗陀
-GEOIP,FO,欧洲节点 # 法罗群岛
-GEOIP,IM,欧洲节点 # 马恩岛
-GEOIP,JE,欧洲节点 # 泽西
-GEOIP,GG,欧洲节点 # 根西
-GEOIP,AX,欧洲节点 # 奥兰群岛
-GEOIP,SJ,欧洲节点 # 斯瓦尔巴和扬马延
-GEOIP,XK,欧洲节点 # 科索沃
+GEOIP,GB,欧洲节点
+GEOIP,DE,欧洲节点
+GEOIP,TR,欧洲节点
+GEOIP,IT,欧洲节点
+GEOIP,FR,欧洲节点
+GEOIP,ES,欧洲节点
+GEOIP,PT,欧洲节点
+GEOIP,NL,欧洲节点
+GEOIP,BE,欧洲节点
+GEOIP,LU,欧洲节点
+GEOIP,CH,欧洲节点
+GEOIP,AT,欧洲节点
+GEOIP,IE,欧洲节点
+GEOIP,DK,欧洲节点
+GEOIP,SE,欧洲节点
+GEOIP,NO,欧洲节点
+GEOIP,FI,欧洲节点
+GEOIP,IS,欧洲节点
+GEOIP,PL,欧洲节点
+GEOIP,CZ,欧洲节点
+GEOIP,SK,欧洲节点
+GEOIP,HU,欧洲节点
+GEOIP,RO,欧洲节点
+GEOIP,BG,欧洲节点
+GEOIP,GR,欧洲节点
+GEOIP,HR,欧洲节点
+GEOIP,SI,欧洲节点
+GEOIP,RS,欧洲节点
+GEOIP,BA,欧洲节点
+GEOIP,ME,欧洲节点
+GEOIP,MK,欧洲节点
+GEOIP,AL,欧洲节点
+GEOIP,EE,欧洲节点
+GEOIP,LV,欧洲节点
+GEOIP,LT,欧洲节点
+GEOIP,BY,欧洲节点
+GEOIP,UA,欧洲节点
+GEOIP,MD,欧洲节点
+GEOIP,RU,欧洲节点
+GEOIP,MT,欧洲节点
+GEOIP,AD,欧洲节点
+GEOIP,MC,欧洲节点
+GEOIP,LI,欧洲节点
+GEOIP,SM,欧洲节点
+GEOIP,VA,欧洲节点
+GEOIP,GI,欧洲节点
+GEOIP,FO,欧洲节点
+GEOIP,IM,欧洲节点
+GEOIP,JE,欧洲节点
+GEOIP,GG,欧洲节点
+GEOIP,AX,欧洲节点
+GEOIP,SJ,欧洲节点
+GEOIP,XK,欧洲节点
 
 # 北美洲（40）
-GEOIP,US,美国节点 # 美国
-GEOIP,CA,美国节点 # 加拿大
-GEOIP,MX,美国节点 # 墨西哥
-GEOIP,GT,美国节点 # 危地马拉
-GEOIP,BZ,美国节点 # 伯利兹
-GEOIP,HN,美国节点 # 洪都拉斯
-GEOIP,SV,美国节点 # 萨尔瓦多
-GEOIP,NI,美国节点 # 尼加拉瓜
-GEOIP,CR,美国节点 # 哥斯达黎加
-GEOIP,PA,美国节点 # 巴拿马
-GEOIP,CU,美国节点 # 古巴
-GEOIP,DO,美国节点 # 多米尼加
-GEOIP,HT,美国节点 # 海地
-GEOIP,JM,美国节点 # 牙买加
-GEOIP,BS,美国节点 # 巴哈马
-GEOIP,TT,美国节点 # 特立尼达和多巴哥
-GEOIP,BB,美国节点 # 巴巴多斯
-GEOIP,LC,美国节点 # 圣卢西亚
-GEOIP,GD,美国节点 # 格林纳达
-GEOIP,VC,美国节点 # 圣文森特和格林纳丁斯
-GEOIP,AG,美国节点 # 安提瓜和巴布达
-GEOIP,DM,美国节点 # 多米尼克
-GEOIP,KN,美国节点 # 圣基茨和尼维斯
-GEOIP,PR,美国节点 # 波多黎各
-GEOIP,VI,美国节点 # 美属维尔京群岛
-GEOIP,VG,美国节点 # 英属维尔京群岛
-GEOIP,KY,美国节点 # 开曼群岛
-GEOIP,BM,美国节点 # 百慕大
-GEOIP,GL,美国节点 # 格陵兰
-GEOIP,AW,美国节点 # 阿鲁巴
-GEOIP,CW,美国节点 # 库拉索
-GEOIP,SX,美国节点 # 圣马丁
-GEOIP,MF,美国节点 # 法属圣马丁
-GEOIP,BL,美国节点 # 圣巴泰勒米
-GEOIP,GP,美国节点 # 瓜德罗普
-GEOIP,MQ,美国节点 # 马提尼克
-GEOIP,TC,美国节点 # 特克斯和凯科斯群岛
-GEOIP,AI,美国节点 # 安圭拉
-GEOIP,MS,美国节点 # 蒙特塞拉特
-GEOIP,BQ,美国节点 # 荷兰加勒比
+GEOIP,US,美国节点
+GEOIP,CA,美国节点
+GEOIP,MX,美国节点
+GEOIP,GT,美国节点
+GEOIP,BZ,美国节点
+GEOIP,HN,美国节点
+GEOIP,SV,美国节点
+GEOIP,NI,美国节点
+GEOIP,CR,美国节点
+GEOIP,PA,美国节点
+GEOIP,CU,美国节点
+GEOIP,DO,美国节点
+GEOIP,HT,美国节点
+GEOIP,JM,美国节点
+GEOIP,BS,美国节点
+GEOIP,TT,美国节点
+GEOIP,BB,美国节点
+GEOIP,LC,美国节点
+GEOIP,GD,美国节点
+GEOIP,VC,美国节点
+GEOIP,AG,美国节点
+GEOIP,DM,美国节点
+GEOIP,KN,美国节点
+GEOIP,PR,美国节点
+GEOIP,VI,美国节点
+GEOIP,VG,美国节点
+GEOIP,KY,美国节点
+GEOIP,BM,美国节点
+GEOIP,GL,美国节点
+GEOIP,AW,美国节点
+GEOIP,CW,美国节点
+GEOIP,SX,美国节点
+GEOIP,MF,美国节点
+GEOIP,BL,美国节点
+GEOIP,GP,美国节点
+GEOIP,MQ,美国节点
+GEOIP,TC,美国节点
+GEOIP,AI,美国节点
+GEOIP,MS,美国节点
+GEOIP,BQ,美国节点
 
 # 南美洲（14）
-GEOIP,BR,美国节点 # 巴西
-GEOIP,AR,美国节点 # 阿根廷
-GEOIP,CL,美国节点 # 智利
-GEOIP,CO,美国节点 # 哥伦比亚
-GEOIP,PE,美国节点 # 秘鲁
-GEOIP,VE,美国节点 # 委内瑞拉
-GEOIP,EC,美国节点 # 厄瓜多尔
-GEOIP,BO,美国节点 # 玻利维亚
-GEOIP,PY,美国节点 # 巴拉圭
-GEOIP,UY,美国节点 # 乌拉圭
-GEOIP,GY,美国节点 # 圭亚那
-GEOIP,SR,美国节点 # 苏里南
-GEOIP,GF,美国节点 # 法属圭亚那
-GEOIP,FK,美国节点 # 福克兰群岛
+GEOIP,BR,美国节点
+GEOIP,AR,美国节点
+GEOIP,CL,美国节点
+GEOIP,CO,美国节点
+GEOIP,PE,美国节点
+GEOIP,VE,美国节点
+GEOIP,EC,美国节点
+GEOIP,BO,美国节点
+GEOIP,PY,美国节点
+GEOIP,UY,美国节点
+GEOIP,GY,美国节点
+GEOIP,SR,美国节点
+GEOIP,GF,美国节点
+GEOIP,FK,美国节点
 
 # 大洋洲（25）
-GEOIP,AU,狮城节点 # 澳大利亚
-GEOIP,NZ,狮城节点 # 新西兰
-GEOIP,PG,狮城节点 # 巴布亚新几内亚
-GEOIP,FJ,狮城节点 # 斐济
-GEOIP,SB,狮城节点 # 所罗门群岛
-GEOIP,VU,狮城节点 # 瓦努阿图
-GEOIP,NC,狮城节点 # 新喀里多尼亚
-GEOIP,PF,狮城节点 # 法属波利尼西亚
-GEOIP,WS,狮城节点 # 萨摩亚
-GEOIP,TO,狮城节点 # 汤加
-GEOIP,KI,狮城节点 # 基里巴斯
-GEOIP,FM,狮城节点 # 密克罗尼西亚
-GEOIP,MH,狮城节点 # 马绍尔群岛
-GEOIP,PW,狮城节点 # 帕劳
-GEOIP,NR,狮城节点 # 瑙鲁
-GEOIP,TV,狮城节点 # 图瓦卢
-GEOIP,CK,狮城节点 # 库克群岛
-GEOIP,NU,狮城节点 # 纽埃
-GEOIP,AS,狮城节点 # 美属萨摩亚
-GEOIP,GU,狮城节点 # 关岛
-GEOIP,MP,狮城节点 # 北马里亚纳群岛
-GEOIP,WF,狮城节点 # 瓦利斯和富图纳
-GEOIP,TK,狮城节点 # 托克劳
-GEOIP,NF,狮城节点 # 诺福克岛
-GEOIP,PN,狮城节点 # 皮特凯恩群岛
+GEOIP,AU,狮城节点
+GEOIP,NZ,狮城节点
+GEOIP,PG,狮城节点
+GEOIP,FJ,狮城节点
+GEOIP,SB,狮城节点
+GEOIP,VU,狮城节点
+GEOIP,NC,狮城节点
+GEOIP,PF,狮城节点
+GEOIP,WS,狮城节点
+GEOIP,TO,狮城节点
+GEOIP,KI,狮城节点
+GEOIP,FM,狮城节点
+GEOIP,MH,狮城节点
+GEOIP,PW,狮城节点
+GEOIP,NR,狮城节点
+GEOIP,TV,狮城节点
+GEOIP,CK,狮城节点
+GEOIP,NU,狮城节点
+GEOIP,AS,狮城节点
+GEOIP,GU,狮城节点
+GEOIP,MP,狮城节点
+GEOIP,WF,狮城节点
+GEOIP,TK,狮城节点
+GEOIP,NF,狮城节点
+GEOIP,PN,狮城节点
 
-GEOIP,CC,狮城节点 # 科科斯群岛
-GEOIP,CX,狮城节点 # 圣诞岛
-GEOIP,HM,狮城节点 # 赫德岛和麦克唐纳群岛
-GEOIP,UM,美国节点 # 美国本土外小岛屿
+GEOIP,CC,狮城节点
+GEOIP,CX,狮城节点
+GEOIP,HM,狮城节点
+GEOIP,UM,美国节点
 
 # 非洲（59）
-GEOIP,EG,欧洲节点 # 埃及
-GEOIP,LY,欧洲节点 # 利比亚
-GEOIP,TN,欧洲节点 # 突尼斯
-GEOIP,DZ,欧洲节点 # 阿尔及利亚
-GEOIP,MA,欧洲节点 # 摩洛哥
-GEOIP,EH,欧洲节点 # 西撒哈拉
-GEOIP,SD,欧洲节点 # 苏丹
-GEOIP,SS,欧洲节点 # 南苏丹
-GEOIP,ET,欧洲节点 # 埃塞俄比亚
-GEOIP,ER,欧洲节点 # 厄立特里亚
-GEOIP,DJ,欧洲节点 # 吉布提
-GEOIP,SO,欧洲节点 # 索马里
-GEOIP,KE,欧洲节点 # 肯尼亚
-GEOIP,TZ,欧洲节点 # 坦桑尼亚
-GEOIP,UG,欧洲节点 # 乌干达
-GEOIP,RW,欧洲节点 # 卢旺达
-GEOIP,BI,欧洲节点 # 布隆迪
-GEOIP,NG,欧洲节点 # 尼日利亚
-GEOIP,GH,欧洲节点 # 加纳
-GEOIP,CI,欧洲节点 # 科特迪瓦
-GEOIP,SN,欧洲节点 # 塞内加尔
-GEOIP,ML,欧洲节点 # 马里
-GEOIP,BF,欧洲节点 # 布基纳法索
-GEOIP,NE,欧洲节点 # 尼日尔
-GEOIP,TD,欧洲节点 # 乍得
-GEOIP,CM,欧洲节点 # 喀麦隆
-GEOIP,GA,欧洲节点 # 加蓬
-GEOIP,CG,欧洲节点 # 刚果共和国
-GEOIP,CD,欧洲节点 # 刚果民主共和国
-GEOIP,AO,欧洲节点 # 安哥拉
-GEOIP,ZM,欧洲节点 # 赞比亚
-GEOIP,ZW,欧洲节点 # 津巴布韦
-GEOIP,MZ,欧洲节点 # 莫桑比克
-GEOIP,ZA,欧洲节点 # 南非
-GEOIP,NA,欧洲节点 # 纳米比亚
-GEOIP,BW,欧洲节点 # 博茨瓦纳
-GEOIP,LS,欧洲节点 # 莱索托
-GEOIP,SZ,欧洲节点 # 斯威士兰
-GEOIP,MG,欧洲节点 # 马达加斯加
-GEOIP,MU,欧洲节点 # 毛里求斯
-GEOIP,SC,欧洲节点 # 塞舌尔
-GEOIP,KM,欧洲节点 # 科摩罗
-GEOIP,CV,欧洲节点 # 佛得角
-GEOIP,ST,欧洲节点 # 圣多美和普林西比
-GEOIP,GQ,欧洲节点 # 赤道几内亚
-GEOIP,CF,欧洲节点 # 中非共和国
-GEOIP,MR,欧洲节点 # 毛里塔尼亚
-GEOIP,GM,欧洲节点 # 冈比亚
-GEOIP,GW,欧洲节点 # 几内亚比绍
-GEOIP,GN,欧洲节点 # 几内亚
-GEOIP,SL,欧洲节点 # 塞拉利昂
-GEOIP,LR,欧洲节点 # 利比里亚
-GEOIP,BJ,欧洲节点 # 贝宁
-GEOIP,TG,欧洲节点 # 多哥
-GEOIP,MW,欧洲节点 # 马拉维
-GEOIP,IO,欧洲节点 # 英属印度洋领地
-GEOIP,YT,欧洲节点 # 马约特
-GEOIP,RE,欧洲节点 # 留尼汪
-GEOIP,SH,欧洲节点 # 圣赫勒拿
+GEOIP,EG,欧洲节点
+GEOIP,LY,欧洲节点
+GEOIP,TN,欧洲节点
+GEOIP,DZ,欧洲节点
+GEOIP,MA,欧洲节点
+GEOIP,EH,欧洲节点
+GEOIP,SD,欧洲节点
+GEOIP,SS,欧洲节点
+GEOIP,ET,欧洲节点
+GEOIP,ER,欧洲节点
+GEOIP,DJ,欧洲节点
+GEOIP,SO,欧洲节点
+GEOIP,KE,欧洲节点
+GEOIP,TZ,欧洲节点
+GEOIP,UG,欧洲节点
+GEOIP,RW,欧洲节点
+GEOIP,BI,欧洲节点
+GEOIP,NG,欧洲节点
+GEOIP,GH,欧洲节点
+GEOIP,CI,欧洲节点
+GEOIP,SN,欧洲节点
+GEOIP,ML,欧洲节点
+GEOIP,BF,欧洲节点
+GEOIP,NE,欧洲节点
+GEOIP,TD,欧洲节点
+GEOIP,CM,欧洲节点
+GEOIP,GA,欧洲节点
+GEOIP,CG,欧洲节点
+GEOIP,CD,欧洲节点
+GEOIP,AO,欧洲节点
+GEOIP,ZM,欧洲节点
+GEOIP,ZW,欧洲节点
+GEOIP,MZ,欧洲节点
+GEOIP,ZA,欧洲节点
+GEOIP,NA,欧洲节点
+GEOIP,BW,欧洲节点
+GEOIP,LS,欧洲节点
+GEOIP,SZ,欧洲节点
+GEOIP,MG,欧洲节点
+GEOIP,MU,欧洲节点
+GEOIP,SC,欧洲节点
+GEOIP,KM,欧洲节点
+GEOIP,CV,欧洲节点
+GEOIP,ST,欧洲节点
+GEOIP,GQ,欧洲节点
+GEOIP,CF,欧洲节点
+GEOIP,MR,欧洲节点
+GEOIP,GM,欧洲节点
+GEOIP,GW,欧洲节点
+GEOIP,GN,欧洲节点
+GEOIP,SL,欧洲节点
+GEOIP,LR,欧洲节点
+GEOIP,BJ,欧洲节点
+GEOIP,TG,欧洲节点
+GEOIP,MW,欧洲节点
+GEOIP,IO,欧洲节点
+GEOIP,YT,欧洲节点
+GEOIP,RE,欧洲节点
+GEOIP,SH,欧洲节点
 
 # 南极洲（1）
-GEOIP,AQ,海外网址 # 南极洲
-GEOIP,BV,欧洲节点 # 布韦岛
-GEOIP,GS,美国节点 # 南乔治亚和南桑威奇群岛
-GEOIP,TF,欧洲节点 # 法属南部领地
+GEOIP,AQ,海外网址
+GEOIP,BV,欧洲节点
+GEOIP,GS,美国节点
+GEOIP,TF,欧洲节点
