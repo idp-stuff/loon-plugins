@@ -107,7 +107,6 @@ DOMAIN,gsp4-cn.ls.apple.com
 DOMAIN,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
 DOMAIN,gsp5-cn.ls.apple.com
 DOMAIN,gsp85-cn-ssl.ls.apple.com
-DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,gspe19-2-cn-ssl.ls-apple.com.akadns.net
 DOMAIN,gspe19-cn.ls-apple.com.akadns.net
 DOMAIN,gspe19-cn.ls.apple.com
@@ -159,10 +158,8 @@ DOMAIN,km.support.apple.com
 DOMAIN,lookup-api.apple.com
 DOMAIN,maps.apple.com
 DOMAIN,mask-canary.icloud.com
-DOMAIN,mask-h2.icloud.com
 DOMAIN,mask-t.apple-dns.net
 DOMAIN,mask.apple-dns.net
-DOMAIN,mask.icloud.com
 DOMAIN,mensura.cdn-apple.com
 DOMAIN,mesu-cdn.apple.com.akadns.net
 DOMAIN,mesu-china.apple.com.akadns.net
@@ -221,7 +218,6 @@ DOMAIN,sh-pod1-smp-device.apple.com
 DOMAIN,sh-pod2-smp-device.apple.com
 DOMAIN,sh-pod3-smp-device.apple.com
 DOMAIN,shazam-insights.cdn-apple.com
-DOMAIN,smp-device-content.apple.com
 DOMAIN,sp.itunes.apple.com
 DOMAIN,speedysub.music.apple.com
 DOMAIN,static.gc.apple.com
@@ -1626,8 +1622,6 @@ DOMAIN-SUFFIX,macruby.net
 DOMAIN-SUFFIX,macruby.org
 DOMAIN-SUFFIX,mail.me.com.akadns.net
 DOMAIN-SUFFIX,mairbeats.com
-DOMAIN-SUFFIX,mask-h2.icloud.com
-DOMAIN-SUFFIX,mask.icloud.com
 DOMAIN-SUFFIX,mbeats-tech.com
 DOMAIN-SUFFIX,me.com.akadns.net
 DOMAIN-SUFFIX,mensura.cdn-apple.com
@@ -1805,7 +1799,6 @@ DOMAIN-SUFFIX,shopmonsterbeats.com
 DOMAIN-SUFFIX,simplyipod.com
 DOMAIN-SUFFIX,siri.com
 DOMAIN-SUFFIX,skl.apple.com
-DOMAIN-SUFFIX,smp-device-content.apple.com
 DOMAIN-SUFFIX,solostudioksale.com
 DOMAIN-SUFFIX,spektral.cc
 DOMAIN-SUFFIX,static.gc.apple.com
@@ -1940,3 +1933,5 @@ PROCESS-NAME,findmydevice-user-agent
 PROCESS-NAME,fmfd
 PROCESS-NAME,mapspushd
 DOMAIN,device-config.pcms.apple.com
+DOMAIN-SUFFIX,siri.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
