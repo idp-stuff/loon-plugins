@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         日志查看器
 // @namespace    local.logviewer
-// @version      1.7
+// @version      1.8
 // @description  捕获 console 日志、JS 错误和 fetch/XHR 请求，页面右下角按钮查看
 // @match        *://*/*
 // @run-at       document-start
@@ -69,7 +69,7 @@
     const pre = document.createElement('pre');
     pre.style.cssText = 'white-space:pre-wrap;word-break:break-all;margin:0;padding:12px;overflow:auto;flex:1';
     mk('复制', () => navigator.clipboard && navigator.clipboard.writeText(logs.join('\n')));
-    mk('发送给 Muse', async () => {
+    mk('Muse', async () => {
       const text = location.href + '\n' + logs.join('\n');
       const file = new File([text], 'log-' + Date.now() + '.txt', { type: 'text/plain' });
       if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
@@ -90,7 +90,6 @@
       setTimeout(() => URL.revokeObjectURL(a.href), 3000);
     });
     mk('清空', () => { logs.length = 0; pre.textContent = ''; btn.textContent = '日志 0'; });
-    mk('更新', () => location.reload());
     mk('关闭', () => { panel.style.display = 'none'; btn.style.display = 'block'; }, '');
     panel.appendChild(pre); panel.appendChild(bar);
     btn.onclick = () => {
