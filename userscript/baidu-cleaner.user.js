@@ -2,9 +2,9 @@
 // @name         百度净化（整合版）
 // @name:zh-CN   百度净化（整合版）
 // @namespace    idp-stuff/loon-plugins
-// @version      1.2.0
+// @version      1.3.0
 // @description  百度搜索去推广/右侧广告/百家号 + 网盘/贴吧/地图/文库/知道/百科/翻译/图片/经验/一刻相册/游戏/爱采购/宝宝知道/好看视频/视频等子站去广告整合
-// @author       hoothin, AC, Jacob, YIU, CodeLumos, evgo2017, rocky2171, Hunlongyu, LanluZ, SFKgroup, 黄瓜战神（整合版）
+// @author       hoothin, AC, Jacob, YIU, CodeLumos, evgo2017, rocky2171, Hunlongyu, LanluZ, SFKgroup, 黄瓜战神, Anran（整合版）
 // @match        *://www.baidu.com/*
 // @match        *://m.baidu.com/*
 // @match        *://map.baidu.com/*
@@ -75,6 +75,14 @@
  *    —— 只取广告类选择器（union/slideAd/百家号侧栏/热点），删视频/图册等内容精简未整合
  * 百度贴吧优化摸鱼体验（567827）广告选择器与现有重叠且为 Excel 伪装模式专用，未整合；
  * 网盘倍速/下载/会员破解、文库 VIP 复制、贴吧签到等非去广告功能一律未整合。
+ * v1.3.0 补充来源：
+ * 12. 老娘就是不用百度App，也容不下一丢丢的广告 v4.6.0 by Anran
+ *     https://greasyfork.org/scripts/414408 —— 移动端 m.baidu.com 去广告：
+ *     只取独有选择器 .ec_wise_pp、.na-like-container、#page-relative、
+ *     div[srcid='34689'] 并入 removeEcAd/clearOneAD（MutationObserver 驱动）；
+ *     其 .ec_wise_ad 已被 hoothin 主体覆盖；.animation 类名过泛易误删未整合；
+ *     1ms 轮询 60 秒的检测方式未采用（现有 Observer 已覆盖且更省电）。
+ *     原脚本未标注许可证，保留署名。
  */
 
 // ---------- GM 降级垫片 ----------
@@ -330,7 +338,7 @@ if (__baiduHost === 'www.baidu.com' || __baiduHost === 'm.baidu.com') {
     }
 
     function removeEcAd(ele) {
-        var mAds = ele.querySelectorAll(".ec_wise_ad,.ec_youxuan_card,.page-banner");
+        var mAds = ele.querySelectorAll(".ec_wise_ad,.ec_wise_pp,.ec_youxuan_card,.page-banner,.na-like-container,#page-relative,div[srcid='34689']");
         for (let i = 0; i < mAds.length; i++) {
             let mAd = mAds[i];
             mAd.remove();
@@ -369,7 +377,7 @@ if (__baiduHost === 'www.baidu.com' || __baiduHost === 'm.baidu.com') {
 
     function clearOneAD(ele) {
         if (ele.nodeType != 1) return;
-        if (ele.classList.contains("ec-tuiguang") || ele.classList.contains("ec_wise_ad") || ele.classList.contains("ec_youxuan_card") || ele.classList.contains("page-banner")) {
+        if (ele.classList.contains("ec-tuiguang") || ele.classList.contains("ec_wise_ad") || ele.classList.contains("ec_wise_pp") || ele.classList.contains("ec_youxuan_card") || ele.classList.contains("page-banner") || ele.classList.contains("na-like-container") || ele.id === "page-relative" || ele.getAttribute("srcid") === "34689") {
             ele.remove();
             return;
         }
