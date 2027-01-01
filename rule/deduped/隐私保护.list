@@ -2,8 +2,8 @@
 # Deduped from original subscription, 15 -> 14 rules
 # No policy in file; assign policy when subscribing in Loon
 
-DOMAIN,fzapp.chanct.cn
-DOMAIN,oss.chanct.cn
+DOMAIN-SUFFIX,gjfzpt.cn
+DOMAIN-SUFFIX,chanct.cn
 DOMAIN-KEYWORD,96110
 DOMAIN-KEYWORD,fzapp
 DOMAIN-SUFFIX,gjfzzx.gov.cn
