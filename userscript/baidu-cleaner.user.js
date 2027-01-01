@@ -2,12 +2,19 @@
 // @name         百度净化（整合版）
 // @name:zh-CN   百度净化（整合版）
 // @namespace    idp-stuff/loon-plugins
-// @version      1.0.0
+// @version      1.1.0
 // @description  百度搜索去推广/右侧广告/百家号 + 百度地图去登录弹窗 + 百度贴吧去插入广告，四脚本整合去重
-// @author       hoothin, AC, Jacob, YIU（整合版）
+// @author       hoothin, AC, Jacob, YIU, CodeLumos, evgo2017（整合版）
 // @match        *://www.baidu.com/*
 // @match        *://m.baidu.com/*
 // @match        *://map.baidu.com/*
+// @match        *://baike.baidu.com/*
+// @match        *://zhidao.baidu.com/*
+// @match        *://wenku.baidu.com/*
+// @match        *://image.baidu.com/*
+// @match        *://jingyan.baidu.com/*
+// @match        *://fanyi.baidu.com/*
+// @match        *://pan.baidu.com/*
 // @match        *://tieba.baidu.com/f*
 // @match        *://tieba.baidu.com/p/*
 // @match        *://tieba.baidu.com/home/*
@@ -39,6 +46,14 @@
  *    —— 贴吧 CSS 隐藏规则整合为 tieba 模块，去掉 jQuery @require 改原生注入
  * iOS Userscripts 无 GM 环境时自动降级：存储退回 localStorage、菜单静默、
  * GM_xmlhttpRequest 退回 fetch（百家号检测可能受跨域限制而失效，不影响去广告主体）。
+ * v1.1.0 补充来源：
+ * 5. 百度系网站去广告 v5.4 by CodeLumos https://greasyfork.org/scripts/394099
+ *    —— 百科/知道/文库/图片/经验/翻译/网盘/贴吧/地图的广告选择器整合为 CSS 隐藏模块；
+ *       其「无ID/无class的DIV即广告」、官网置顶、安全下载按钮改写等激进逻辑未整合
+ * 6. 极致净化百度百科页 v0.11 by evgo2017 (GPLv2) https://greasyfork.org/scripts/457436
+ *    —— 只取右侧广告/搜索发现选择器，删顶部导航等激进阅读模式未整合
+ * 其余搜到的百度去广告脚本（436512/406336/447814/31642/458243/520018 等）
+ * 与 hoothin 主体重叠，未重复整合。
  */
 
 // ---------- GM 降级垫片 ----------
@@ -690,3 +705,37 @@ if (__baiduHost === 'www.baidu.com' || __baiduHost === 'm.baidu.com') {
     }
 })();
 }
+
+// ---------- v1.1.0 百度系子站广告隐藏（CodeLumos 394099 / evgo2017 457436） ----------
+(function () {
+    'use strict';
+    var host = location.hostname.split('.')[0];
+    var rules = {
+        www: ["[tpl='feed-ad']", "#top-ad", ".ec-pc_comp_banner_cc_float_video-fwc",
+              "[tpl='sp_hot_sale']", "[tpl='sp_rank']", "[tpl*='game-page']", "[tpl*='b2b_prod']", ".ecom_pingzhuan"],
+        baike: [".J-search-ad", "#side_box_unionAd", ".bottom-recommend-wrapper", ".right-ad", ".after-content"],
+        zhidao: ["div[id*='_canvas']", ".leftup", ".bannerdown", ".task-list-button",
+                 ".question-number-text-chain", "#knowledge-answer", ".wgt-ads",
+                 ".businessvip-wrapper", "#qbleftdown-container", ".wgt-bottom-union"],
+        wenku: [".adlist-wrap", ".fc-product-result-wrap", ".fc-first-result-wrap", ".vip-guide-test",
+                ".fc-result-container", ".vip-activity-wrap-new", ".vip-privilege-card-wrap",
+                ".vip-pay-pop-v2-wrap", ".inner-vip", ".vip-layer-inner", ".fold-page-tip",
+                ".hx-right-wrapper", ".vip-member-pop-content"],
+        image: ["#pnlBeforeContent", ".newfcImgli"],
+        tieba: ["div[id*='aside_ad']", "div[id*='aside-ad']", "div[id*='mediago-tb']",
+                ".fengchao-wrap-feed", ".bus-top-activity-wrap", "#plat_recom_carousel"],
+        map: [".leadDownloadCard", "#activity-banner-panel"],
+        jingyan: [".ec_ad", ".right-fixed-related-wrap", "#bottom-ads-container", "#bottom-pic-ads-wrap"],
+        fanyi: [".vip-btn", "#transOtherRight", "#app-read"],
+        pan: [".phone-banner", "#web-single-bottom", "#web-multi-bottom", "#web-right-view"]
+    };
+    var list = rules[host];
+    if (!list) return;
+    var css = list.join(',') + '{display:none !important;}';
+    try {
+        if (typeof GM_addStyle !== 'undefined') { GM_addStyle(css); return; }
+    } catch (e) {}
+    var st = document.createElement('style');
+    st.textContent = css;
+    (document.head || document.documentElement).appendChild(st);
+})();
