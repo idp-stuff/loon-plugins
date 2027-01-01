@@ -2,7 +2,7 @@
 // @name               链接净化（整合版）
 // @namespace          https://github.com/idp-stuff/loon-plugins
 // @author             cilxe, jkfujr（整合）
-// @version            1.3.2
+// @version            1.4.0
 // @description        净化所有网站上的跟踪链接和事件，整合精简链接的跟踪代码独有规则，并补充通用点击/邮件跟踪ID、utm全族及小红书/微信/头条等分享参数（参考ClearURLs/AdGuard URL Tracking）
 // @match              *://*/*
 // @exclude            /^https?:\/\/([a-z0-9-.]{0,52})(hdslb.com|csdnimg.cn)\/.*$/
@@ -33,6 +33,10 @@ v1.3.0 反追踪/隐私关键词补充：
 11. Disable Disqus URL Tracking disq.us 跳转直达
 隐私类激进功能（指纹噪声/伪装、清cookie、noreferrer、WebRTC禁用、visibility伪装、
 sendBeacon禁用、百度PRY cookie）未默认开启，待用户决定。
+v1.4.0 隐私补充：
+12. 不要获取我的IP 472375 (MIT, Jhon Pérgon) IP/地理位置查询API拦截思路
+    只拦精确的IP查询主机（fetch/XHR返回空JSON），原脚本过宽规则
+    （/ip、/location、maps、typekit等）及改写addEventListener/innerText未整合。
 */
 
 /*
@@ -102,6 +106,45 @@ sendBeacon禁用、百度PRY cookie）未默认开启，待用户决定。
       document.querySelectorAll('a[ping]').forEach((a) => a.removeAttribute('ping'));
     } catch {}
   });
+  // v1.4.0 IP/地理位置查询 API 拦截（不要获取我的IP 472375 思路，MIT, Jhon Pérgon）
+  // 只拦精确主机，返回空 JSON 不让页面报错；正在访问该主机本身时不拦
+  try {
+    const w = (typeof unsafeWindow !== 'undefined') ? unsafeWindow : window;
+    const IP_API_HOSTS = new Set([
+      'api.ipify.org', 'geo.ipify.org', 'ipinfo.io', 'api.ipapi.com',
+      'api.iplocation.net', 'api.ip-api.com', 'ipapi.co',
+      'extreme-ip-lookup.com', 'freeipapi.com', 'freegeoip.io',
+      'api.ip2location.com', 'ipstack.com', 'geolocation.onetrust.com',
+      'api.ipbase.com', 'ipwho.is', 'api.myip.com',
+    ]);
+    const isIpApi = (url) => {
+      try {
+        const u = new URL(url, window.location.href);
+        return IP_API_HOSTS.has(u.hostname) && u.hostname !== window.location.hostname;
+      } catch { return false; }
+    };
+    if (typeof w.fetch === 'function') {
+      const origFetch = w.fetch;
+      w.fetch = function (input, init) {
+        const url = (typeof input === 'string') ? input : (input && input.url);
+        if (url && isIpApi(url)) {
+          return Promise.resolve(new Response('{}', {
+            status: 200, headers: { 'Content-Type': 'application/json' },
+          }));
+        }
+        return origFetch.apply(this, arguments);
+      };
+    }
+    if (w.XMLHttpRequest && w.XMLHttpRequest.prototype) {
+      const origOpen = w.XMLHttpRequest.prototype.open;
+      w.XMLHttpRequest.prototype.open = function (method, url) {
+        if (url && isIpApi(String(url))) {
+          arguments[1] = 'data:application/json,{}';
+        }
+        return origOpen.apply(this, arguments);
+      };
+    }
+  } catch {}
   // v1.2.0 虾皮商品链接规范化（Remove shopee tracker 482027, GPL-3.0, Pixmi）
   try {
     if (/^shopee\./.test(window.location.hostname)) {
