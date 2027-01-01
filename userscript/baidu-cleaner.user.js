@@ -2,31 +2,13 @@
 // @name         百度净化（整合版）
 // @name:zh-CN   百度净化（整合版）
 // @namespace    idp-stuff/loon-plugins
-// @version      1.3.0
-// @description  百度搜索去推广/右侧广告/百家号 + 网盘/贴吧/地图/文库/知道/百科/翻译/图片/经验/一刻相册/游戏/爱采购/宝宝知道/好看视频/视频等子站去广告整合
+// @version      1.4.0
+// @description  全范围覆盖百度移动端+网页端（*.baidu.com/*.baidu.cn，各模块按子域名生效）；百度搜索去推广/右侧广告/百家号 + 网盘/贴吧/地图/文库/知道/百科/翻译/图片/经验/一刻相册/游戏/爱采购/宝宝知道/好看视频/视频等子站去广告整合
 // @author       hoothin, AC, Jacob, YIU, CodeLumos, evgo2017, rocky2171, Hunlongyu, LanluZ, SFKgroup, 黄瓜战神, Anran（整合版）
-// @match        *://www.baidu.com/*
-// @match        *://m.baidu.com/*
-// @match        *://map.baidu.com/*
-// @match        *://baike.baidu.com/*
-// @match        *://zhidao.baidu.com/*
-// @match        *://wenku.baidu.com/*
-// @match        *://image.baidu.com/*
-// @match        *://jingyan.baidu.com/*
-// @match        *://fanyi.baidu.com/*
-// @match        *://pan.baidu.com/*
-// @match        *://photo.baidu.com/*
-// @match        *://wan.baidu.com/*
-// @match        *://b2b.baidu.com/*
-// @match        *://baobao.baidu.com/*
-// @match        *://haokan.baidu.com/*
-// @match        *://v.baidu.com/*
-// @match        *://tieba.baidu.com/f*
-// @match        *://tieba.baidu.com/p/*
-// @match        *://tieba.baidu.com/home/*
-// @match        *://*.tieba.baidu.com/f*
-// @match        *://*.tieba.baidu.com/p/*
-// @match        *://*.tieba.baidu.com/home/*
+// @match        *://*.baidu.com/*
+// @match        *://baidu.com/*
+// @match        *://*.baidu.cn/*
+// @match        *://baidu.cn/*
 // @grant        GM_xmlhttpRequest
 // @grant        GM_addStyle
 // @grant        GM_getValue
