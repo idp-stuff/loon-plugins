@@ -2,7 +2,7 @@
 // @name               链接净化（整合版）
 // @namespace          https://github.com/idp-stuff/loon-plugins
 // @author             cilxe, jkfujr（整合）
-// @version            1.2.0
+// @version            1.3.0
 // @description        净化所有网站上的跟踪链接和事件，整合精简链接的跟踪代码独有规则，并补充通用点击/邮件跟踪ID、utm全族及小红书/微信/头条等分享参数（参考ClearURLs/AdGuard URL Tracking）
 // @match              *://*/*
 // @exclude            /^https?:\/\/([a-z0-9-.]{0,52})(hdslb.com|csdnimg.cn)\/.*$/
@@ -29,6 +29,12 @@ v1.2.0 整合 Greasyfork 跟踪相关脚本独有安全规则：
 7. De-Tracker 546156 链接 ping 属性移除思路
 8. Bilibili 去跟踪参数 609718 (MIT) trackid/bcut_ 参数
 其余同类脚本（spm/阿里/B站/百度tn/抖音分享/Amazon等）规则已被本脚本覆盖，未重复整合。
+v1.3.0 反追踪/隐私关键词补充：
+9. 网址净化助手 611356 (MIT, zhiqiangme) Google搜索/B站直播独有参数
+10. X分享链接净化 612100 ref_src/ref_url/a（仅X站内）
+11. Disable Disqus URL Tracking disq.us 跳转直达
+隐私类激进功能（指纹噪声/伪装、清cookie、noreferrer、WebRTC禁用、visibility伪装、
+sendBeacon禁用、百度PRY cookie）未默认开启，待用户决定。
 */
 
 /*
@@ -115,6 +121,7 @@ v1.2.0 整合 Greasyfork 跟踪相关脚本独有安全规则：
       [/^(www\.)?youtube\.com$/, 'q'],
       [/^out\.reddit\.com$/, 'url'],
       [/^steamcommunity\.com$/, 'u'],
+      [/^disq\.us$/, 'url'],
     ];
     document.querySelectorAll('a[href]').forEach((a) => {
       try {
@@ -122,7 +129,8 @@ v1.2.0 整合 Greasyfork 跟踪相关脚本独有安全规则：
         const isWrapperPath = u.pathname.includes('sinaurl')
           || u.pathname.includes('l.php') || u.pathname.includes('redirect')
           || u.pathname.includes('linkfilter') || u.hostname === 'link.zhihu.com'
-          || u.hostname === 'out.reddit.com' || u.hostname === 'l.instagram.com';
+          || u.hostname === 'out.reddit.com' || u.hostname === 'l.instagram.com'
+          || u.hostname === 'disq.us';
         if (!isWrapperPath) return;
         for (const [hostRe, key] of wrappers) {
           if (!hostRe.test(u.hostname)) continue;
@@ -173,7 +181,7 @@ v1.2.0 整合 Greasyfork 跟踪相关脚本独有安全规则：
     'buvid', 'up_id', 'is_story_h5', 'hybrid_set_header', 'lottery_id', 'seid',
     '-Abrowser', 'from', 'pagefrom', 'schema', 'preUrl', 'jumpLinkType',
     'referfrom', 'spm_id', 'plat_id', 'p2p_type', 'broadcast_type',
-    'event_source_type', 'trackid'];
+    'event_source_type', 'trackid', 'live_from'];
   // 'share_medium', 'share_plat', 'share_source', 'share_tag'
   // 'from_source', 'from_spmid', 'goFrom', 'sourceFrom', 'share_session_id'
   // 'refer_from', 'spm_id_from',  'dynamicspm_id_from', 'extra_jump_from'
@@ -553,7 +561,9 @@ v1.2.0 整合 Greasyfork 跟踪相关脚本独有安全规则：
           'ei',
           'prev',
           'sig',
-          'sca_esv',
+          'sca_esv', 'sxsrf', 'sei', 'oq', 'uact', 'gs_lcrp', 'gs_lp', 'gs_lcp',
+          'sclient', 'aqs', 'sourceid', 'rlz', 'iflsig', 'biw', 'bih',
+          'fbs', 'sstk', 'cshid', 'opi',
           'visit_id',
           'dest_src',
         );
@@ -574,7 +584,7 @@ v1.2.0 整合 Greasyfork 跟踪相关脚本独有安全规则：
         );
         break;
       case /(twitter|x)\.com$/.test(pageHost):
-        commonParams.push('screen_name', 's', 't'); // s=分享来源 t=分享者标识（仅X站内）
+        commonParams.push('screen_name', 's', 't', 'a', 'ref_src', 'ref_url'); // s/a=分享来源 t=分享者标识（仅X站内）
         break;
       case pageHost.endsWith('reddit.com'):
         commonParams.push('embed_host_url', 'actionSource', 'shreddit');
