@@ -2,7 +2,7 @@
 // @name               链接净化（整合版）
 // @namespace          https://github.com/idp-stuff/loon-plugins
 // @author             cilxe, jkfujr（整合）
-// @version            1.1.0
+// @version            1.2.0
 // @description        净化所有网站上的跟踪链接和事件，整合精简链接的跟踪代码独有规则，并补充通用点击/邮件跟踪ID、utm全族及小红书/微信/头条等分享参数（参考ClearURLs/AdGuard URL Tracking）
 // @match              *://*/*
 // @exclude            /^https?:\/\/([a-z0-9-.]{0,52})(hdslb.com|csdnimg.cn)\/.*$/
@@ -21,6 +21,14 @@
 重叠部分（淘宝/天猫 spm、B站 vd_source/vt/spm_id_from/from_source/search_source、
 百度 rsv_pq/rsv_t/rsv_spt/rsv_enter、Bing FORM/form）已由脚本1覆盖，只保留一份；
 脚本2独有规则已补入。无 GM 环境（iOS Userscripts）自动降级不报错。
+v1.2.0 整合 Greasyfork 跟踪相关脚本独有安全规则：
+3. Google Analytics 禁用计数器 401801 / Yandex.Metrika 禁用计数器 403035 (MIT, stomaks)
+4. Remove Douban Tracker 440195 (MIT, Konnyaku) 豆瓣隐藏标识
+5. Remove shopee tracker 482027 (GPL-3.0, Pixmi) 虾皮链接规范化
+6. 移除联盟跟踪链接参数 559790 / AFF链接清理 546118 联盟标识参数
+7. De-Tracker 546156 链接 ping 属性移除思路
+8. Bilibili 去跟踪参数 609718 (MIT) trackid/bcut_ 参数
+其余同类脚本（spm/阿里/B站/百度tn/抖音分享/Amazon等）规则已被本脚本覆盖，未重复整合。
 */
 
 /*
@@ -72,6 +80,31 @@
     if (u.searchParams.get('type') === 'web') { u.searchParams.delete('type'); changed = true; }
     if (changed) window.history.replaceState({}, '', u.href);
   }
+
+  // v1.2.0 跟踪计数器禁用（GA 401801 / Yandex.Metrika 403035, MIT, stomaks）
+  // 官方 opt-out 标志，不拦请求、不影响功能
+  try {
+    const w = (typeof unsafeWindow !== 'undefined') ? unsafeWindow : window;
+    w._gaUserPrefs = { ioo: () => true };
+    w.Ya = w.Ya || {}; w.Ya._metrika = w.Ya._metrika || {}; w.Ya._metrika.oo = true;
+  } catch {}
+  // v1.2.0 豆瓣隐藏跟踪标识移除（Remove Douban Tracker 440195, MIT, Konnyaku）
+  // v1.2.0 链接 ping 属性移除（De-Tracker 546156 思路）
+  document.addEventListener('DOMContentLoaded', () => {
+    try {
+      if (/(^|\.)douban\.com$/.test(window.location.hostname)) {
+        document.querySelectorAll('div.track').forEach((el) => el.remove());
+      }
+      document.querySelectorAll('a[ping]').forEach((a) => a.removeAttribute('ping'));
+    } catch {}
+  });
+  // v1.2.0 虾皮商品链接规范化（Remove shopee tracker 482027, GPL-3.0, Pixmi）
+  try {
+    if (/^shopee\./.test(window.location.hostname)) {
+      const m = window.location.pathname.match(/-i\.(\d+)\.(\d+)/);
+      if (m) window.history.replaceState({}, '', `/product/${m[1]}/${m[2]}`);
+    }
+  } catch {}
   // v1.1.0 跳转中间页直达提取（只改页面内链接href，不发网络请求、不展开短链）
   document.addEventListener('DOMContentLoaded', () => {
     const wrappers = [
@@ -127,7 +160,10 @@
     'oly_anon_id', 'oly_enc_id', 'ml_subscriber', 'ml_subscriber_hash',
     'elqTrackId', 'elqTrack', 's_cid', '_openstat', 'gs_l',
     'tracking_source', 'Echobox', 'adobe_mc_ref', 'adobe_mc_sdid',
-    'pjclid', 'awc', 'wt_mc', '_clde', '_cldee'];
+    'pjclid', 'awc', 'wt_mc', '_clde', '_cldee',
+    // v1.2.0 联盟/点击标识（移除联盟跟踪链接参数559790/AFF546118）
+    'aff', 'affa', 'affiliate', 'aff_id', 'affid', 'click_id', 'clickid',
+    'visitor_id', 'trackid'];
 
   // Tracking or other params for certain sites
   const bilibiliParams = ['vd_source', 'hotRank', 'launch_id', 'popular_rank',
@@ -137,13 +173,13 @@
     'buvid', 'up_id', 'is_story_h5', 'hybrid_set_header', 'lottery_id', 'seid',
     '-Abrowser', 'from', 'pagefrom', 'schema', 'preUrl', 'jumpLinkType',
     'referfrom', 'spm_id', 'plat_id', 'p2p_type', 'broadcast_type',
-    'event_source_type'];
+    'event_source_type', 'trackid'];
   // 'share_medium', 'share_plat', 'share_source', 'share_tag'
   // 'from_source', 'from_spmid', 'goFrom', 'sourceFrom', 'share_session_id'
   // 'refer_from', 'spm_id_from',  'dynamicspm_id_from', 'extra_jump_from'
   // 'search_source', 'bsource', 'msource', 'csource'
   // 'p2p_type', 'broadcast_type', 'event_source_type'
-  const biliParamsReg = /^(utm_|share_|spm|from_)|(From|_from|source)$/;
+  const biliParamsReg = /^(utm_|share_|spm|from_|bcut_|track)|(From|_from|source)$/;
 
   const baiduParams = ['rsv_idx', 'hisfilter', 'rsf', 'rsv_pq', 'rsv_t', 'qid', // baidu
     'rsv_dl', 'oq', 'gpc', 'usm', 'tfflag', 'bs', 'rqlang', 'tn',
