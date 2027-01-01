@@ -665,7 +665,6 @@ DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN,lh3.googleusercontent.com
-DOMAIN-SUFFIX,doubao.link
 PROCESS-NAME,agy
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chatgpt.com
@@ -696,6 +695,7 @@ DOMAIN,rh-hk-canvas-files.xiaoyaoyou.com
 DOMAIN,rh-hk-images.xiaoyaoyou.com
 DOMAIN,rh-images.xiaoyaoyou.com
 DOMAIN,updream.bilibili.com
+DOMAIN-SUFFIX,updream.cn
 DOMAIN,weave.figma.com
 DOMAIN-SUFFIX,acestudio.ai
 DOMAIN-SUFFIX,akool.com
