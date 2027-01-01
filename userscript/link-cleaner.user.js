@@ -2,8 +2,8 @@
 // @name               链接净化（整合版）
 // @namespace          https://github.com/idp-stuff/loon-plugins
 // @author             cilxe, jkfujr（整合）
-// @version            1.0.0
-// @description        净化所有网站上的跟踪链接和事件，整合精简链接的跟踪代码的独有规则（百度 rsv_iqid/rsv_sug、Bing pq/qs/sc/FPIG/toWww/redig/cvid、闲鱼、淘宝聊天页）
+// @version            1.1.0
+// @description        净化所有网站上的跟踪链接和事件，整合精简链接的跟踪代码独有规则，并补充通用点击/邮件跟踪ID、utm全族及小红书/微信/头条等分享参数（参考ClearURLs/AdGuard URL Tracking）
 // @match              *://*/*
 // @exclude            /^https?:\/\/([a-z0-9-.]{0,52})(hdslb.com|csdnimg.cn)\/.*$/
 // @run-at             document-start
@@ -72,6 +72,33 @@
     if (u.searchParams.get('type') === 'web') { u.searchParams.delete('type'); changed = true; }
     if (changed) window.history.replaceState({}, '', u.href);
   }
+  // v1.1.0 跳转中间页直达提取（只改页面内链接href，不发网络请求、不展开短链）
+  document.addEventListener('DOMContentLoaded', () => {
+    const wrappers = [
+      [/^link\.zhihu\.com$/, 'target'],
+      [/^weibo\.cn$/, 'u'], [/^weibo\.cn$/, 'url'],
+      [/^l(m)?\.facebook\.com$/, 'u'],
+      [/^l\.instagram\.com$/, 'u'],
+      [/^(www\.)?youtube\.com$/, 'q'],
+      [/^out\.reddit\.com$/, 'url'],
+      [/^steamcommunity\.com$/, 'u'],
+    ];
+    document.querySelectorAll('a[href]').forEach((a) => {
+      try {
+        const u = new URL(a.href);
+        const isWrapperPath = u.pathname.includes('sinaurl')
+          || u.pathname.includes('l.php') || u.pathname.includes('redirect')
+          || u.pathname.includes('linkfilter') || u.hostname === 'link.zhihu.com'
+          || u.hostname === 'out.reddit.com' || u.hostname === 'l.instagram.com';
+        if (!isWrapperPath) return;
+        for (const [hostRe, key] of wrappers) {
+          if (!hostRe.test(u.hostname)) continue;
+          const target = u.searchParams.get(key);
+          if (target && /^https?:\/\//.test(target)) { a.href = target; break; }
+        }
+      } catch {}
+    });
+  });
   const DELAY_TIME = { fast: 600, normal: 1000, slow: 3000 };
   const doc = document;
   const pageHost = window.location.hostname;
@@ -81,7 +108,7 @@
   let isLogin = false;
   const hostRegex = /[a-z0-9-]{1,128}\.[a-z]{2,15}$/;
   // Matches all tracking parameters *contains/starts/ends* with the name
-  const paramsRegStr = '^(spm|from_|ref_|track|trk|share_|embeds_|refer_)|'
+  const paramsRegStr = '^(spm|utm_|mtm_|pk_|hsa_|itm_|from_|ref_|track|trk|share_|embeds_|refer_|fb_action_)|'
   + '_from$|scm|referrer';
   let paramsReg = new RegExp(paramsRegStr);
 
@@ -89,7 +116,18 @@
     'vd_source', 'brand', 'curator_clanid', 'snr', 'redir', 'sprefix',
     'utm_id', 'utm_content', 'utm_source', 'utm_medium', 'utm_sources',
     'utm_term', 'utm_campaign', 'utm_referrer', 'utm_keyword', 'ref',
-    'feature'];
+    'feature',
+    // v1.1.0 通用点击ID/邮件/分析跟踪（ClearURLs/AdGuard URL Tracking，删了不影响功能）
+    'fbclid', 'gclid', 'gbraid', 'wbraid', 'dclid', 'gclsrc', 'msclkid',
+    'ttclid', 'twclid', 'yclid', 'li_fat_id', 'rdt_cid', 'srsltid',
+    'gad_source', 'gad_campaignid', 'igshid', 'igsh', 'igsi',
+    '_ga', '_gl', '_gid', 'mc_eid', 'mc_cid', 'mc_tc',
+    '_hsenc', '_hsmi', '__hssc', '__hstc', '__hsfp', 'hsCtaTracking',
+    'mkt_tok', 'vero_id', 'vero_conv', 'wickedid', 'rb_clickid',
+    'oly_anon_id', 'oly_enc_id', 'ml_subscriber', 'ml_subscriber_hash',
+    'elqTrackId', 'elqTrack', 's_cid', '_openstat', 'gs_l',
+    'tracking_source', 'Echobox', 'adobe_mc_ref', 'adobe_mc_sdid',
+    'pjclid', 'awc', 'wt_mc', '_clde', '_cldee'];
 
   // Tracking or other params for certain sites
   const bilibiliParams = ['vd_source', 'hotRank', 'launch_id', 'popular_rank',
@@ -127,7 +165,9 @@
 
   const douyinParams = ['rsv_idx', 'hisfilter', 'source', 'aid', 'enter_from',
     'focus_method', 'previous_page', 'extra_params', 'gid', 'enter_method', // douyin
-    'is_from_webapp', 'sender_device', 'web_id']; // tiktok
+    'is_from_webapp', 'sender_device', 'web_id',
+    '_t', '_r', 'u_code', 'sec_user_id', 'sec_uid', 'share_app_id',
+    'share_link_id', 'share_token', 'checksum']; // tiktok/douyin share
 
   // 'from_wecom', 'source', 
   const csdnParams = commonParams.concat(['ops_request_misc', 'request_id',
@@ -148,13 +188,14 @@
 
   const amaznParams = ['content-id', 'qid', 'crid', 'isAmazonFulfilled',
     'sbo', 'plattr', 'sprefix', 'ld', '_encoding', 'ie', 'ds',
+    'tag', 'linkCode', 'linkId', 'ascsubtag', 'camp', 'creative',
   ];
   const amznParamsRegStr = '_ref|^(utm_|ref|pd_rd_|pf_rd_|track|sc_)';
   const amznParamsReg = new RegExp(amznParamsRegStr, 'i');
 
   const ytParams = commonParams.concat(['embeds_referring_euri', 'embeds_euri',
     'source_ve_path', 'feature', 'embeds_referring_origin', 'redir_token',
-    'pp', 'origin', 'ab_channel', 'enablejsapi', 'widgetid']);
+    'pp', 'origin', 'ab_channel', 'enablejsapi', 'widgetid', 'si']);
 
   // If <true> block [Lucky Draw (The Selection)] popups on live.bilibili.com.
   const BlockLivePopups = true;
@@ -497,7 +538,7 @@
         );
         break;
       case /(twitter|x)\.com$/.test(pageHost):
-        commonParams.push('screen_name');
+        commonParams.push('screen_name', 's', 't'); // s=分享来源 t=分享者标识（仅X站内）
         break;
       case pageHost.endsWith('reddit.com'):
         commonParams.push('embed_host_url', 'actionSource', 'shreddit');
@@ -637,9 +678,9 @@
         );
         break;
       case /(163|126|yeah)\.(com|net)$/.test(pageHost):
-        commonParams.push('scene', 'session_id', 'fromDlpro', 'dltype');
+        commonParams.push('scene', 'session_id', 'fromDlpro', 'dltype', 'uct', 'uct2', 'userid');
         break;
-      case pageHost.endsWith('weibo.com'):
+      case /weibo\.(com|cn)$/.test(pageHost):
         commonParams.push(
           'mark_id',
           'entry',
@@ -649,6 +690,7 @@
           'band_rank',
           'gid',
           'ua',
+          'wm', 'luicode', 's_trans', 'feature',
         );
         break;
       case pageHost.endsWith('qq.com'):
@@ -822,6 +864,12 @@
         paramsReg = /^device_|(_version|utm_campaign)$/;
         break;
       case pageHost.endsWith('xiaohongshu.com'):
+        // 保留 xsec_token（访问凭证，删了打不开）；删分享身份/来源参数
+        commonParams.push(
+          'app_platform', 'app_version', 'xsec_source', 'author_share',
+          'xhsshare', 'shareRedId', 'apptime', 'share_id', 'track_code',
+          'appuid', 'share_from', 'share_time',
+        );
         autoClose(
           '.login-container',
           '.close-button',
@@ -836,6 +884,26 @@
           'site',
           'pos',
         );
+        break;
+      case pageHost === 'mp.weixin.qq.com':
+        // 保留 __biz/mid/idx/sn（定位文章）；删场景/身份临时参数
+        commonParams.push(
+          'scene', 'srcid', 'mpshare', 'chksm', 'key', 'pass_ticket',
+          'uin', 'sharer_shareid', 'sharer_username', 'exportkey',
+          'ascene',
+        );
+        break;
+      case pageHost.endsWith('toutiao.com'):
+        commonParams.push(
+          'share_did', 'share_uid', 'share_token', 'tt_from',
+          'upstream_biz', 'module_name',
+        );
+        break;
+      case pageHost.endsWith('spotify.com'):
+        commonParams.push('si', 'nd');
+        break;
+      case pageHost.endsWith('kuaishou.com'):
+        commonParams.push('share_token', 'share_id', 'share_from');
         break;
       default: break;
     }
