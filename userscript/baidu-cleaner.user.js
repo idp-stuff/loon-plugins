@@ -2,7 +2,7 @@
 // @name         百度净化（整合版）
 // @name:zh-CN   百度净化（整合版）
 // @namespace    idp-stuff/loon-plugins
-// @version      1.4.0
+// @version      1.4.1
 // @description  全范围覆盖百度移动端+网页端（*.baidu.com/*.baidu.cn，各模块按子域名生效）；百度搜索去推广/右侧广告/百家号 + 网盘/贴吧/地图/文库/知道/百科/翻译/图片/经验/一刻相册/游戏/爱采购/宝宝知道/好看视频/视频等子站去广告整合
 // @author       hoothin, AC, Jacob, YIU, CodeLumos, evgo2017, rocky2171, Hunlongyu, LanluZ, SFKgroup, 黄瓜战神, Anran（整合版）
 // @match        *://*.baidu.com/*
@@ -13,7 +13,6 @@
 // @grant        GM_addStyle
 // @grant        GM_getValue
 // @grant        GM_setValue
-// @grant        GM_openInTab
 // @grant        GM_registerMenuCommand
 // @grant        GM_unregisterMenuCommand
 // @connect      *
@@ -24,42 +23,42 @@
 /*
  * 整合来源（去重说明）：
  * 1. 百度广告(首尾推广及右侧广告)清理 v1.23.12 by hoothin (MIT)
- *    https://greasyfork.org/scripts/24192 —— 搜索去广告主体，完整保留
- * 2. AC-百度去广告 v5.0 by AC https://greasyfork.org/scripts/17848
+ *    （Greasyfork 24192） —— 搜索去广告主体，完整保留
+ * 2. AC-百度去广告 v5.0 by AC （Greasyfork 17848）
  *    —— 功能（删 content_right、删带「广告」标记结果）已被 hoothin 版覆盖，
  *       且其「无ID的DIV即广告」规则在现版百度易误删正常结果，故不重复整合，仅保留署名
- * 3. Remove Baidu Map Login v0.1 by Jacob https://greasyfork.org/scripts/15531
+ * 3. Remove Baidu Map Login v0.1 by Jacob （Greasyfork 15531）
  *    —— 地图登录弹窗移除，整合为 map.baidu.com 模块
- * 4. 清理百度贴吧插入广告 v1.3.3 by YIU https://greasyfork.org/scripts/21315
+ * 4. 清理百度贴吧插入广告 v1.3.3 by YIU （Greasyfork 21315）
  *    —— 贴吧 CSS 隐藏规则整合为 tieba 模块，去掉 jQuery @require 改原生注入
  * iOS Userscripts 无 GM 环境时自动降级：存储退回 localStorage、菜单静默、
  * GM_xmlhttpRequest 退回 fetch（百家号检测可能受跨域限制而失效，不影响去广告主体）。
  * v1.1.0 补充来源：
- * 5. 百度系网站去广告 v5.4 by CodeLumos https://greasyfork.org/scripts/394099
+ * 5. 百度系网站去广告 v5.4 by CodeLumos （Greasyfork 394099）
  *    —— 百科/知道/文库/图片/经验/翻译/网盘/贴吧/地图的广告选择器整合为 CSS 隐藏模块；
  *       其「无ID/无class的DIV即广告」、官网置顶、安全下载按钮改写等激进逻辑未整合
- * 6. 极致净化百度百科页 v0.11 by evgo2017 (GPLv2) https://greasyfork.org/scripts/457436
+ * 6. 极致净化百度百科页 v0.11 by evgo2017 (GPLv2) （Greasyfork 457436）
  *    —— 只取右侧广告/搜索发现选择器，删顶部导航等激进阅读模式未整合
  * 其余搜到的百度去广告脚本（436512/406336/447814/31642/458243/520018 等）
  * 与 hoothin 主体重叠，未重复整合。
  * v1.2.0 子站深化补充来源：
- * 7. 百度系网站去广告 v5.6 by rocky2171 (MIT) https://greasyfork.org/scripts/610992
+ * 7. 百度系网站去广告 v5.6 by rocky2171 (MIT) （Greasyfork 610992）
  *    —— 394099 的 2026-12 更新版：新版搜索推广卡片选择器、知道/文库/地图/贴吧
  *       延迟广告移除、一刻相册/游戏/爱采购/宝宝知道/好看视频/视频子站规则；
  *       其官网置顶、安全下载改写、无id无class顶层div隐藏等激进逻辑未整合
- * 8. 『净网卫士』网盘净化 v0.0.1 by Hunlongyu (MIT) https://greasyfork.org/scripts/485619
+ * 8. 『净网卫士』网盘净化 v0.0.1 by Hunlongyu (MIT) （Greasyfork 485619）
  *    —— 只取百度网盘分享页侧栏广告/页脚规则，其余网盘不在本脚本范围
- * 9. Tieba Purification v1.0.0 by LanluZ (GPLv3) https://greasyfork.org/scripts/444337
+ * 9. Tieba Purification v1.0.0 by LanluZ (GPLv3) （Greasyfork 444337）
  *    —— 贴吧首页/吧页/帖子页广告 id 选择器（2022 年，部分可能失效，失效不误删）
- * 10. 百度页面净化 v0.5 by SFKgroup (LGPL) https://greasyfork.org/scripts/458243
+ * 10. 百度页面净化 v0.5 by SFKgroup (LGPL) （Greasyfork 458243）
  *    —— 只取贴吧登录弹窗/APP下载框等安全选择器，热搜/首页信息流删除未整合
- * 11. 百度百科精简【电脑端】 v1.1 by 黄瓜战神 (AGPL-3.0) https://greasyfork.org/scripts/532450
+ * 11. 百度百科精简【电脑端】 v1.1 by 黄瓜战神 (AGPL-3.0) （Greasyfork 532450）
  *    —— 只取广告类选择器（union/slideAd/百家号侧栏/热点），删视频/图册等内容精简未整合
  * 百度贴吧优化摸鱼体验（567827）广告选择器与现有重叠且为 Excel 伪装模式专用，未整合；
  * 网盘倍速/下载/会员破解、文库 VIP 复制、贴吧签到等非去广告功能一律未整合。
  * v1.3.0 补充来源：
  * 12. 老娘就是不用百度App，也容不下一丢丢的广告 v4.6.0 by Anran
- *     https://greasyfork.org/scripts/414408 —— 移动端 m.baidu.com 去广告：
+ *     （Greasyfork 414408） —— 移动端 m.baidu.com 去广告：
  *     只取独有选择器 .ec_wise_pp、.na-like-container、#page-relative、
  *     div[srcid='34689'] 并入 removeEcAd/clearOneAD（MutationObserver 驱动）；
  *     其 .ec_wise_ad 已被 hoothin 主体覆盖；.animation 类名过泛易误删未整合；
@@ -91,8 +90,7 @@
         };
     }
     if (typeof GM_registerMenuCommand === 'undefined') g.GM_registerMenuCommand = function () { return 0; };
-    if (typeof GM_unregisterMenuCommand === 'undefined') g.GM_unregisterMenuCommand = function () {};
-    if (typeof GM_openInTab === 'undefined') g.GM_openInTab = function (url) { window.open(url, '_blank'); };
+    if (typeof GM_unregisterMenuCommand === 'undefined') g.GM_unregisterMenuCommand = function () {}; 
     if (typeof GM_xmlhttpRequest === 'undefined') {
         g.GM_xmlhttpRequest = function (opt) {
             var ctrl = { abort: function () {} };
@@ -598,108 +596,10 @@ if (__baiduHost === 'www.baidu.com' || __baiduHost === 'm.baidu.com') {
 
     function run() {
         try {
-            if (location.host === "greasyfork.org") {
-                function initConfig() {
-                    let parent = document.querySelector('#additional-info');
-                    let baseCon = document.createElement('div');
-                    baseCon.style.margin = '20px';
-                    parent.insertBefore(baseCon, parent.children[0]);
-                    let checkIndex = 0;
-                    let createCheckbox = (name, defaultValue) => {
-                        let box = document.createElement('div');
-                        let checkbox = document.createElement('input');
-                        checkbox.type = 'checkbox';
-                        checkbox.checked = defaultValue;
-                        let id = 'stcnsc-checkbox' + checkIndex++;
-                        checkbox.id = id;
-                        let label = document.createElement('label');
-                        label.setAttribute('for', id);
-                        label.innerText = name;
-                        box.appendChild(checkbox);
-                        box.appendChild(label);
-                        baseCon.appendChild(box);
-                        return checkbox;
-                    };
-                    let hidePictureInput = createCheckbox('隐藏图片并简化样式', hidePicture);
-                    let killRightInput = createCheckbox('隐藏右边栏并多列显示', killRight);
-                    let keepBaijiaInput = createCheckbox('保留百家号', keepBaijia);
-                    let importInput = document.createElement('textarea');
-                    importInput.placeholder = '订阅 uBlacklist 规则：如 https://git.io/ublacklist';
-                    importInput.style.width = '100%';
-                    importInput.style.marginBottom = '10px';
-                    baseCon.appendChild(importInput);
-                    let blackListInput = document.createElement('textarea');
-                    blackListInput.placeholder = '*://*.12345.cn/*\n*://*.54321.com/*\n一行一条';
-                    blackListInput.style.width = '100%';
-                    blackListInput.style.minHeight = "60px";
-                    blackListInput.value = blackList.join("\n");
-                    baseCon.appendChild(blackListInput);
-                    function saveBlackList() {
-                        GM_setValue("blackList", blackList);
-                    }
-                    let saveBtn = document.createElement('button');
-                    saveBtn.innerText = '保存';
-                    saveBtn.style.display = 'block';
-                    saveBtn.style.fontSize = 'x-large';
-                    saveBtn.style.fontWeight = 'bold';
-                    saveBtn.style.pointerEvents = 'all';
-                    saveBtn.style.cursor = 'pointer';
-                    saveBtn.addEventListener("click", function(e) {
-                        hidePicture = hidePictureInput.checked;
-                        killRight = killRightInput.checked;
-                        keepBaijia = keepBaijiaInput.checked;
-                        GM_setValue("hidePicture", hidePicture);
-                        GM_setValue("killRight", killRight);
-                        GM_setValue("keepBaijia", keepBaijia);
-                        if (importInput.value) {
-                            alert("读取规则中……");
-                            let importUrls = importInput.value.trim().split("\n");
-                            importUrls.forEach(url => {
-                                url = url && url.trim();
-                                if (!url) return;
-                                GM_xmlhttpRequest({
-                                    url: url,
-                                    onload: function(res) {
-                                        let result = res.response || res.responseText;
-                                        if (!result) return;
-                                        blackList = blackList.concat(result.split("\n"));
-                                        blackList = blackList.filter((value, index) => blackList.indexOf(value) === index);
-                                        saveBlackList();
-                                        blackListInput.value = blackList.join("\n");
-                                    },
-                                    onerror: function(e) {
-                                        console.log(e);
-                                        alert("网络错误，导入失败");
-                                    }
-                                });
-                            });
-                        } else {
-                            blackList = blackListInput.value.split("\n");
-                            saveBlackList();
-                        }
-                        alert("设置完毕");
-                    });
-                    baseCon.appendChild(saveBtn);
-                    baseCon.appendChild(document.createElement("hr"));
-                }
-                if (document.readyState == "complete") {
-                    initConfig();
-                } else {
-                    document.addEventListener("readystatechange", e => {
-                        if (document.readyState == "complete") {
-                            initConfig();
-                        }
-                    });
-                }
-                return;
-            }
             registerMenuCommand();
             GM_registerMenuCommand("👁️ 检查屏蔽元素", () => {
                 alert(`屏蔽元素数量：${document.body.querySelectorAll(".blocked").length}`)
                 document.body.classList.toggle("showBlocked");
-            });
-            GM_registerMenuCommand("🔧 打开设置页", () => {
-                GM_openInTab("https://greasyfork.org/scripts/24192", {active: true});
             });
         } catch(e) {}
         clearAD();

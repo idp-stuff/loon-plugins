@@ -2,7 +2,7 @@
 // @name               链接净化（整合版）
 // @namespace          https://github.com/idp-stuff/loon-plugins
 // @author             cilxe, jkfujr（整合）
-// @version            1.3.0
+// @version            1.3.1
 // @description        净化所有网站上的跟踪链接和事件，整合精简链接的跟踪代码独有规则，并补充通用点击/邮件跟踪ID、utm全族及小红书/微信/头条等分享参数（参考ClearURLs/AdGuard URL Tracking）
 // @match              *://*/*
 // @exclude            /^https?:\/\/([a-z0-9-.]{0,52})(hdslb.com|csdnimg.cn)\/.*$/
@@ -14,10 +14,8 @@
 // ==/UserScript==
 /*
 整合来源（去重叠）：
-1. 跟踪链接净化 v0.7.8 by cilxe (MIT)
-   https://update.greasyfork.org/scripts/456881/%E8%B7%9F%E8%B8%AA%E9%93%BE%E6%8E%A5%E5%87%80%E5%8C%96.user.js
-2. 精简链接的跟踪代码 v1.5.1 by jkfujr (GNU GPLv3)
-   https://update.greasyfork.org/scripts/536553/%E7%B2%BE%E7%AE%80%E9%93%BE%E6%8E%A5%E7%9A%84%E8%B7%9F%E8%B8%AA%E4%BB%A3%E7%A0%81.user.js
+1. 跟踪链接净化 v0.7.8 by cilxe (MIT)（Greasyfork 456881）
+2. 精简链接的跟踪代码 v1.5.1 by jkfujr (GNU GPLv3)（Greasyfork 536553）
 重叠部分（淘宝/天猫 spm、B站 vd_source/vt/spm_id_from/from_source/search_source、
 百度 rsv_pq/rsv_t/rsv_spt/rsv_enter、Bing FORM/form）已由脚本1覆盖，只保留一份；
 脚本2独有规则已补入。无 GM 环境（iOS Userscripts）自动降级不报错。
@@ -245,7 +243,7 @@ sendBeacon禁用、百度PRY cookie）未默认开启，待用户决定。
   const BlockLivePopups = true;
 
   // Add a custom 'urlchange' event to pushState and replaceState
-  (() => { //  [https://stackoverflow.com/a/52809105]
+  (() => { 
     const originalPushState = window.history.pushState;
     const originalReplaceState = window.history.replaceState;
     window.history.pushState = function pushState(...args) {
