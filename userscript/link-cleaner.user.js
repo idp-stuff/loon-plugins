@@ -2,7 +2,7 @@
 // @name               链接净化（整合版）
 // @namespace          https://github.com/idp-stuff/loon-plugins
 // @author             cilxe, jkfujr（整合）
-// @version            1.3.1
+// @version            1.3.2
 // @description        净化所有网站上的跟踪链接和事件，整合精简链接的跟踪代码独有规则，并补充通用点击/邮件跟踪ID、utm全族及小红书/微信/头条等分享参数（参考ClearURLs/AdGuard URL Tracking）
 // @match              *://*/*
 // @exclude            /^https?:\/\/([a-z0-9-.]{0,52})(hdslb.com|csdnimg.cn)\/.*$/
@@ -190,17 +190,17 @@ sendBeacon禁用、百度PRY cookie）未默认开启，待用户决定。
   const baiduParams = ['rsv_idx', 'hisfilter', 'rsf', 'rsv_pq', 'rsv_t', 'qid', // baidu
     'rsv_dl', 'oq', 'gpc', 'usm', 'tfflag', 'bs', 'rqlang', 'tn',
     'sc_us', 'wfr', 'fenlei', 'platform', 'rqid', 'base_query', 'entry', 'qbl',
-    'for', 'from', 'topic_pn', 'rsp', 'rs_src', 'f', 'rsv_page', 'dyTabStr',
-    'ct', 'lm', 'site', 'sites', 'fr', 'cl', 'bsst', 'lid', 'rsv_spt',
+    'for', 'from', 'topic_pn', 'rsp', 'rs_src', 'rsv_page', 'dyTabStr',
+    'site', 'sites', 'fr', 'bsst', 'lid', 'rsv_spt',
     'rsv_bp', 'src', 'sfrom', 'refer', 'zp_fr', 'channel', 'p_from', 'n_type',
-    'eqid', '_at_', 'sa', 'pd', 'source', 'tag_key', 'uname', 'uid',
-    'fromModule', 'lemmaFrom', 'structureId', 'structureClickId', 'ie',
+    'eqid', '_at_', 'sa', 'pd', 'source', 'tag_key',
+    'fromModule', 'lemmaFrom', 'structureId', 'structureClickId',
     'structureItemId', 'xzhid', 'rsv_enter', 'rsv_btype', 'prefixsug', 'rsv_iqid', 'rsv_sug3', 'rsv_sug4',
-    'client_type', 'task', 'locate', 'page', 'type', 'is_new_user', 'frwh', // tieba
-    'obj_id', 'fid', 'fname', '_t', 'topic_name', 'frs', 'share_from', 'tpl',
-    'u', 'tb_mod', 'tb_fr', 'share', 'sfc', 'idfrom', 'client_version', 'st',
+    'client_type', 'task', 'locate', 'is_new_user', 'frwh', // tieba
+    'obj_id', '_t', 'topic_name', 'frs', 'share_from',
+    'tb_mod', 'tb_fr', 'share', 'sfc', 'idfrom', 'client_version',
     'qq-pf-to',
-    'unique', 'is_video', '_wkts_', 'ai', 'ck', 'shh', // wenku
+    'unique', 'is_video', '_wkts_', 'shh', // wenku
     'utm_source', 'utm_medium', 'utm_term', 'utm_campaign', 'utm_content',
     'utm_id',
   ];
@@ -1263,7 +1263,7 @@ sendBeacon禁用、百度PRY cookie）未默认开启，待用户决定。
           if (links[i].hostname.endsWith('zhidao.baidu.com') && links[i].pathname === '/q') {
             links[i].pathname = '/search';
           }
-          links[i].href = links[i].href.replace('from=', '');
+          // v1.3.2: removed unguarded href rewrite (from already cleaned by cleanLinks); assigning href during click can cancel navigation in Safari
         }
       }
       if (doc.querySelector('area')) {
@@ -1276,16 +1276,9 @@ sendBeacon禁用、百度PRY cookie）未默认开启，待用户决定。
       }
     }
     function blockBDTrackingEvents() {
-      doc.addEventListener('DOMContentLoaded', () => {
-        const links = doc.getElementsByTagName('a');
-        for (let i = 0; i < links.length; i += 1) {
-          if (links[i].href !== '') {
-            links[i].addEventListener('click', () => {
-              cleanBDLinks(baiduParams);
-            }, true);
-          }
-        }
-      });
+      // v1.3.2: no longer rewrite all link hrefs in click capture phase;
+      // modifying href during click dispatch can cancel navigation (Safari),
+      // making Baidu links unopenable. Cleaning already runs on load/scroll/pointermove.
     }
     cleanBDLinks(baiduParams); blockBDTrackingEvents();
     if (pagePath === '/s') removeBDAds();
@@ -1664,10 +1657,11 @@ sendBeacon禁用、百度PRY cookie）未默认开启，待用户决定。
     // eslint-disable-next-line no-undef
     GM_registerMenuCommand(addedParamsMenu, showCustomParams);
 
+    let clickEventsBlocked = false;
     window.addEventListener('urlchange', () => {
       restoreState(siteParams);
       cleanLinks(siteParams);
-      blockClickEvents(siteParams, 0);
+      if (!clickEventsBlocked) { clickEventsBlocked = true; blockClickEvents(siteParams, 0); }
     });
     window.addEventListener('keydown', (e) => { // [Alt + Shift + X]
       if (e.key === 'X' && e.altKey && e.shiftKey) {
