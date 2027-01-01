@@ -2,9 +2,9 @@
 // @name         百度净化（整合版）
 // @name:zh-CN   百度净化（整合版）
 // @namespace    idp-stuff/loon-plugins
-// @version      1.1.0
-// @description  百度搜索去推广/右侧广告/百家号 + 百度地图去登录弹窗 + 百度贴吧去插入广告，四脚本整合去重
-// @author       hoothin, AC, Jacob, YIU, CodeLumos, evgo2017（整合版）
+// @version      1.2.0
+// @description  百度搜索去推广/右侧广告/百家号 + 网盘/贴吧/地图/文库/知道/百科/翻译/图片/经验/一刻相册/游戏/爱采购/宝宝知道/好看视频/视频等子站去广告整合
+// @author       hoothin, AC, Jacob, YIU, CodeLumos, evgo2017, rocky2171, Hunlongyu, LanluZ, SFKgroup, 黄瓜战神（整合版）
 // @match        *://www.baidu.com/*
 // @match        *://m.baidu.com/*
 // @match        *://map.baidu.com/*
@@ -15,6 +15,12 @@
 // @match        *://jingyan.baidu.com/*
 // @match        *://fanyi.baidu.com/*
 // @match        *://pan.baidu.com/*
+// @match        *://photo.baidu.com/*
+// @match        *://wan.baidu.com/*
+// @match        *://b2b.baidu.com/*
+// @match        *://baobao.baidu.com/*
+// @match        *://haokan.baidu.com/*
+// @match        *://v.baidu.com/*
 // @match        *://tieba.baidu.com/f*
 // @match        *://tieba.baidu.com/p/*
 // @match        *://tieba.baidu.com/home/*
@@ -54,6 +60,21 @@
  *    —— 只取右侧广告/搜索发现选择器，删顶部导航等激进阅读模式未整合
  * 其余搜到的百度去广告脚本（436512/406336/447814/31642/458243/520018 等）
  * 与 hoothin 主体重叠，未重复整合。
+ * v1.2.0 子站深化补充来源：
+ * 7. 百度系网站去广告 v5.6 by rocky2171 (MIT) https://greasyfork.org/scripts/610992
+ *    —— 394099 的 2026-12 更新版：新版搜索推广卡片选择器、知道/文库/地图/贴吧
+ *       延迟广告移除、一刻相册/游戏/爱采购/宝宝知道/好看视频/视频子站规则；
+ *       其官网置顶、安全下载改写、无id无class顶层div隐藏等激进逻辑未整合
+ * 8. 『净网卫士』网盘净化 v0.0.1 by Hunlongyu (MIT) https://greasyfork.org/scripts/485619
+ *    —— 只取百度网盘分享页侧栏广告/页脚规则，其余网盘不在本脚本范围
+ * 9. Tieba Purification v1.0.0 by LanluZ (GPLv3) https://greasyfork.org/scripts/444337
+ *    —— 贴吧首页/吧页/帖子页广告 id 选择器（2022 年，部分可能失效，失效不误删）
+ * 10. 百度页面净化 v0.5 by SFKgroup (LGPL) https://greasyfork.org/scripts/458243
+ *    —— 只取贴吧登录弹窗/APP下载框等安全选择器，热搜/首页信息流删除未整合
+ * 11. 百度百科精简【电脑端】 v1.1 by 黄瓜战神 (AGPL-3.0) https://greasyfork.org/scripts/532450
+ *    —— 只取广告类选择器（union/slideAd/百家号侧栏/热点），删视频/图册等内容精简未整合
+ * 百度贴吧优化摸鱼体验（567827）广告选择器与现有重叠且为 Excel 伪装模式专用，未整合；
+ * 网盘倍速/下载/会员破解、文库 VIP 复制、贴吧签到等非去广告功能一律未整合。
  */
 
 // ---------- GM 降级垫片 ----------
@@ -712,22 +733,41 @@ if (__baiduHost === 'www.baidu.com' || __baiduHost === 'm.baidu.com') {
     var host = location.hostname.split('.')[0];
     var rules = {
         www: ["[tpl='feed-ad']", "#top-ad", ".ec-pc_comp_banner_cc_float_video-fwc",
-              "[tpl='sp_hot_sale']", "[tpl='sp_rank']", "[tpl*='game-page']", "[tpl*='b2b_prod']", ".ecom_pingzhuan"],
-        baike: [".J-search-ad", "#side_box_unionAd", ".bottom-recommend-wrapper", ".right-ad", ".after-content"],
+              "[tpl='sp_hot_sale']", "[tpl='sp_rank']", "[tpl*='game-page']", "[tpl*='b2b_prod']", ".ecom_pingzhuan",
+              "[tpl='short_video']", ".pc-btn-des",
+              "#content_left .EC_result", "#content_left .c-recomm-wrap",
+              "#content_left .ec-tuiguang", "#content_left [class*='ec-pc-huanxin']"],
+        baike: [".J-search-ad", "#side_box_unionAd", ".bottom-recommend-wrapper", ".right-ad", ".after-content",
+                "#J-union-wrapper", "#side > div[class^='slideAdBox_']", "#side > div[class^='bjhWrapper_']",
+                "#J-hotspot", "#J-bottom-recommend-wrapper"],
         zhidao: ["div[id*='_canvas']", ".leftup", ".bannerdown", ".task-list-button",
                  ".question-number-text-chain", "#knowledge-answer", ".wgt-ads",
-                 ".businessvip-wrapper", "#qbleftdown-container", ".wgt-bottom-union"],
+                 ".businessvip-wrapper", "#qbleftdown-container", ".wgt-bottom-union",
+                 "#qb-side", ".new-icon", ".phone-icon", ".wgt-target-mask", ".wgt-best-mask", ".wgt-answers-mask"],
         wenku: [".adlist-wrap", ".fc-product-result-wrap", ".fc-first-result-wrap", ".vip-guide-test",
                 ".fc-result-container", ".vip-activity-wrap-new", ".vip-privilege-card-wrap",
                 ".vip-pay-pop-v2-wrap", ".inner-vip", ".vip-layer-inner", ".fold-page-tip",
-                ".hx-right-wrapper", ".vip-member-pop-content"],
+                ".hx-right-wrapper", ".vip-member-pop-content", ".hx-warp", ".hx-recom-wrapper",
+                ".hx-bottom-wrapper", ".xpage-special-card-wrap"],
         image: ["#pnlBeforeContent", ".newfcImgli"],
         tieba: ["div[id*='aside_ad']", "div[id*='aside-ad']", "div[id*='mediago-tb']",
-                ".fengchao-wrap-feed", ".bus-top-activity-wrap", "#plat_recom_carousel"],
-        map: [".leadDownloadCard", "#activity-banner-panel"],
+                ".fengchao-wrap-feed", ".bus-top-activity-wrap", "#plat_recom_carousel",
+                ".tb_poster_placeholder", "#fc-lu-ad", ".fengchao-wrap-box",
+                "#spage_liveshow_slide", "#lu-home-aside", "#notice_item", "#spage_game_tab_wrapper",
+                "#passport-login-pop", ".aside_region.app_download_box", ".app_download_box",
+                "[id^='mediago']", ".tb_appdl_interstitial"],
+        map: [".leadDownloadCard", "#activity-banner-panel", ".damoce-search-item-nopoi"],
         jingyan: [".ec_ad", ".right-fixed-related-wrap", "#bottom-ads-container", "#bottom-pic-ads-wrap"],
         fanyi: [".vip-btn", "#transOtherRight", "#app-read"],
-        pan: [".phone-banner", "#web-single-bottom", "#web-multi-bottom", "#web-right-view"]
+        pan: [".phone-banner", "#web-single-bottom", "#web-multi-bottom", "#web-right-view",
+              "[node-type='header-union']", ".module-sidebar-business-ad", ".module-share-footer"],
+        photo: [".yk-header__link", ".yk-side__footer"],
+        wan: [".game-home-accover-box"],
+        b2b: [".gg-content"],
+        baobao: [".bottom_back", ".wgt-ads", ".gold-plan", ".circle-right-word"],
+        haokan: [".landrightbanner", ".land-recommend-ad", ".player-pause-code"],
+        v: ["#sidebarADRightWrap", "#qzfcadid", "[id*='adframe_wrap']", ".section-ad",
+            "[id*='FeedAdSys']", "#pallcommoncolumnad", "#playerRightInnerList"]
     };
     var list = rules[host];
     if (!list) return;
@@ -738,4 +778,40 @@ if (__baiduHost === 'www.baidu.com' || __baiduHost === 'm.baidu.com') {
     var st = document.createElement('style');
     st.textContent = css;
     (document.head || document.documentElement).appendChild(st);
+})();
+
+// ---------- v1.2.0 子站延迟广告移除（610992 rocky2171，安全子集） ----------
+(function () {
+    'use strict';
+    var host = location.hostname.split('.')[0];
+    var sels = {
+        wenku: ['.user-vip'],
+        map: ['.damoce-search-item-nopoi', '.leadDownloadCard', '#activity-banner-panel'],
+        tieba: ['.tb_poster_placeholder'],
+        pan: ["[node-type='header-union']"],
+        photo: ['.yk-side__footer'],
+        v: ['#qzfcadid']
+    }[host];
+    var zhidaoExpand = host === 'zhidao';
+    if (!sels && !zhidaoExpand) return;
+    var run = function () {
+        if (sels) sels.forEach(function (sel) {
+            document.querySelectorAll(sel).forEach(function (el) { el.remove(); });
+        });
+        if (zhidaoExpand) {
+            // 知道回答自动展开（去遮罩，不改内容）
+            ["div[id*='target-content']", "div[id*='best-content']", "div[id*='answer-content']"].forEach(function (sel) {
+                document.querySelectorAll(sel).forEach(function (el) { el.removeAttribute('style'); });
+            });
+        }
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+    else run();
+    if (window.MutationObserver) {
+        var t = null;
+        new MutationObserver(function () {
+            if (t) return;
+            t = setTimeout(function () { t = null; run(); }, 500);
+        }).observe(document.documentElement, { childList: true, subtree: true });
+    }
 })();
