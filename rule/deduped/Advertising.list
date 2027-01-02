@@ -110149,6 +110149,8 @@ DOMAIN-SUFFIX,in-weather.com
 DOMAIN-SUFFIX,in.5.p2l.info
 DOMAIN-SUFFIX,in.aikan6.com
 DOMAIN-SUFFIX,in.applicationinsights.azure.com
+DOMAIN,dc.applicationinsights.azure.com
+DOMAIN,live.applicationinsights.azure.com
 DOMAIN-SUFFIX,in.brilliant.org
 DOMAIN-SUFFIX,in.cuebiq.com
 DOMAIN-SUFFIX,in.fuckhardclips.com
