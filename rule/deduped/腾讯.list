@@ -2702,3 +2702,4 @@ USER-AGENT,qqlive4iphone*
 IP-CIDR,103.7.28.0/22,no-resolve
 DOMAIN-SUFFIX,tencentcloudmaas.com
 DOMAIN-SUFFIX,tencentmeeting.cn
+DOMAIN-SUFFIX,tencentmaas.com

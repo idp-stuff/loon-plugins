@@ -20,7 +20,6 @@ DOMAIN,collaborate.download.prss.microsoft.com
 DOMAIN,collaborateppe.download.prss.microsoft.com
 DOMAIN,crl.microsoft.com
 DOMAIN,ctldl.windowsupdate.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,default.exp-tas.com
 DOMAIN,dotnetcli.trafficmanager.net
@@ -38,7 +37,6 @@ DOMAIN,itacademy.download.prss.microsoft.com
 DOMAIN,itacademyuat.download.prss.microsoft.com
 DOMAIN,lex.download.prss.microsoft.com
 DOMAIN,lexuat.download.prss.microsoft.com
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,location.microsoft.com
 DOMAIN,mbs.download.prss.microsoft.com
 DOMAIN,mpnbenefits.download.prss.microsoft.com
